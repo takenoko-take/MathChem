@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="ja" data-layout="wide">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="数学・化学の大学入試問題を、大学・年度・分野・難易度などで複合検索し、TeX・mhchem の数式で読めるオフライン問題管理サイト。">
+  <title>入試問題ライブラリ｜数学・化学</title>
+  <link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/vendor/katex/katex.min.js"></script>
+  <script defer src="assets/vendor/katex/mhchem.min.js"></script>
+  <script defer src="assets/vendor/katex/auto-render.min.js"></script>
+  <script defer src="assets/js/core.js"></script>
+  <script defer src="assets/js/drive.js"></script>
+  <script defer src="assets/js/uee.js"></script>
+  <script defer src="assets/js/chem-univ.js"></script>
+  <script defer src="assets/js/chem-center.js"></script>
+  <script defer src="assets/js/komon.js"></script>
+  <script defer src="assets/js/print-crops.js"></script>
+  <script defer src="assets/js/testpdf.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#resultsPanel">検索結果へスキップ</a>
+
+  <!-- アイコン（インラインSVG。画像ファイルは一切使用しない） -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 4v6h6"/><path d="M5.5 15a7.5 7.5 0 1 0 1.2-7.8L4 10"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V4h10v5"/><path d="M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="6" rx="1"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14"/><path d="M9 7V4h6v3"/><path d="m7 7 .8 12a1 1 0 0 0 1 1h6.4a1 1 0 0 0 1-1L17 7"/><path d="M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m8 11 4 4 4-4"/><path d="M5 19h14"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5"/><path d="m8 9 4-4 4 4"/><path d="M5 19h14"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.4 2.4c-.8.4-1 .9-1 1.9"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 3 20h18L12 4Z"/><path d="M12 10v4"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20"/><path d="M8 7h8M8 11h5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5"/><path d="M16 3h5v5"/><path d="M8 21H3v-5"/><path d="M16 21h5v-5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5"/><path d="M19 5 10 14"/><path d="M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/><path d="M11 8v6M8 11h6"/></symbol>
+    <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/><path d="M8 11h6"/></symbol>
+  </svg>
+
+  <div class="app-shell" id="appShell">
+    <header class="app-header" id="appHeader">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true"><span>問</span></div>
+        <div class="brand__text">
+          <p class="brand__eyebrow">EXAM QUESTION LIBRARY</p>
+          <h1 class="brand__title">入試問題ライブラリ</h1>
+          <p class="brand__sub">数学・化学 ／ 問題演習アーカイブ</p>
+        </div>
+      </div>
+      <div class="app-header__actions">
+        <p class="header-stat" aria-live="polite">収録 <strong id="headerCount">0</strong> 件</p>
+        <button class="btn btn--header-ghost" id="listBtn" type="button" aria-label="リストを管理">
+          <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+          <span class="btn__label-long">リスト</span>
+        </button>
+        <button class="btn btn--header-ghost" id="helpBtn" type="button" aria-label="使い方を見る">
+          <svg class="icon" aria-hidden="true"><use href="#i-help"></use></svg>
+          <span class="btn__label-long">使い方</span>
+        </button>
+        <button class="btn btn--header-primary" id="newQuestionBtn" type="button" aria-label="問題を登録">
+          <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+          <span class="label-long">問題を登録</span>
+          <span class="label-short" aria-hidden="true">登録</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="drive-bar">
+      <span id="driveStatus" role="status">保存先を確認中…</span>
+      <button type="button" id="driveConnect" disabled>OneDriveを設定</button>
+      <button type="button" id="drivePick" hidden>再選択</button>
+    </div>
+    <div class="notice-bar" id="storageNotice" role="status" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+      <p id="storageNoticeText"></p>
+    </div>
+
+    <div class="workspace" id="workspace" data-view="list">
+      <!-- 左：検索条件 -->
+      <aside class="search-panel" id="searchPanel" aria-label="検索条件">
+        <div class="search-panel__head">
+          <div>
+            <p class="eyebrow">FILTERS</p>
+            <h2 class="panel-title">検索条件</h2>
+          </div>
+          <div class="search-panel__head-actions">
+            <span class="active-count" id="activeCount" hidden></span>
+            <button class="btn-text" id="resetFiltersBtn" type="button" disabled>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-reset"></use></svg>
+              <span>リセット</span>
+            </button>
+            <button class="icon-btn search-close" id="closeSearchBtn" type="button" aria-label="検索条件を閉じる">
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="search-panel__scroll" id="searchScroll">
+          <div class="search-panel__body">
+            <section class="filter-group filter-group--keyword" aria-labelledby="keywordLabel">
+              <label class="filter-label" id="keywordLabel" for="keywordInput">キーワード</label>
+              <div class="search-input-wrap">
+                <svg class="icon search-input-wrap__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+                <input id="keywordInput" class="text-input text-input--keyword" type="text" placeholder="例：平衡、ベンゼン" autocomplete="off" spellcheck="false" maxlength="100" aria-describedby="keywordHelp">
+                <button class="input-clear" id="keywordClearBtn" type="button" aria-label="キーワードを消去" hidden>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-close"></use></svg>
+                </button>
+              </div>
+              <div class="keyword-row">
+                <span class="hint" id="keywordHelp">スペース区切りで複数語</span>
+                <div class="segmented" role="group" aria-label="複数キーワードの条件">
+                  <button type="button" class="segmented__btn is-active" data-keyword-mode="and" aria-pressed="true">すべて</button>
+                  <button type="button" class="segmented__btn" data-keyword-mode="or" aria-pressed="false">いずれか</button>
+                </div>
+              </div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="subjectFilterLabel">
+              <div class="filter-label" id="subjectFilterLabel">教科</div>
+              <div class="chip-group" id="subjectFilters" role="group" aria-labelledby="subjectFilterLabel"></div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="courseLabel">
+              <div class="filter-label" id="courseLabel">数学の科目</div>
+              <div class="chip-group" id="courseFilters" role="group" aria-labelledby="courseLabel"></div>
+              <p class="hint hint--block">いずれかの科目を含む問題を表示します。複合問題は複数の科目に含まれます。</p>
+            </section>
+            <section class="filter-group" aria-labelledby="universityFilterLabel">
+              <div class="filter-label" id="universityFilterLabel">大学</div>
+              <div class="chip-group" id="universityFilters" role="group" aria-labelledby="universityFilterLabel"></div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="yearFilterLabel">
+              <div class="filter-label" id="yearFilterLabel">年度範囲</div>
+              <div class="year-range">
+                <label class="sr-only" for="yearFrom">開始年度</label>
+                <select id="yearFrom" class="select-input" aria-label="開始年度"></select>
+                <span class="year-range__sep" aria-hidden="true">〜</span>
+                <label class="sr-only" for="yearTo">終了年度</label>
+                <select id="yearTo" class="select-input" aria-label="終了年度"></select>
+              </div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="facultyFilterLabel">
+              <div class="filter-label" id="facultyFilterLabel">学部・日程</div>
+              <div class="chip-group" id="facultyFilters" role="group" aria-labelledby="facultyFilterLabel"></div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="fieldFilterLabel">
+              <div class="filter-label" id="fieldFilterLabel">分野</div>
+              <div id="fieldFilters" class="field-filters"></div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="difficultyFilterLabel">
+              <div class="filter-label" id="difficultyFilterLabel">難易度</div>
+              <div class="chip-group chip-group--difficulty" id="difficultyFilters" role="group" aria-labelledby="difficultyFilterLabel"></div>
+            </section>
+
+            <section class="filter-group" aria-labelledby="kindFilterLabel">
+              <div class="filter-label" id="kindFilterLabel">問題の種別</div>
+              <div class="chip-group" id="kindFilters" role="group" aria-labelledby="kindFilterLabel"></div>
+              <label class="chip chip--only-komon">
+                <input type="checkbox" id="onlyKomonFilter" data-filter-key="onlyKomon">
+                <span class="chip__label">小問集合のみ</span>
+              </label>
+              <p class="hint hint--block">実在の過去問は、出典を確認できるものだけを「実在過去問」として登録してください。</p>
+            </section>
+          </div>
+
+          <div class="search-panel__foot">
+            <p class="data-title">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-book"></use></svg>
+              データ管理
+            </p>
+            <div class="data-actions">
+              <button id="backupBtn" class="btn btn--soft btn--sm" type="button">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+                JSONバックアップ
+              </button>
+              <button id="restoreBtn" class="btn btn--soft btn--sm" type="button">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-upload"></use></svg>
+                JSON復元
+              </button>
+            </div>
+            <input type="file" id="restoreFileInput" accept=".json,application/json" hidden>
+            <p class="data-note">OneDriveの自動保存状況は画面上部に表示されます。大切なデータは定期的にJSONバックアップを保存してください。</p>
+          </div>
+        </div>
+
+        <div class="drawer-apply">
+          <button class="btn btn--primary btn--block" id="drawerApplyBtn" type="button">検索結果を見る <span id="drawerApplyCount"></span></button>
+        </div>
+      </aside>
+
+      <button class="drawer-overlay" id="drawerOverlay" type="button" aria-label="検索条件を閉じる" tabindex="-1"></button>
+
+      <main class="workspace__main">
+        <!-- 中央：結果一覧 -->
+        <section class="results-panel" id="resultsPanel" aria-labelledby="resultsHeading">
+          <div class="results-head">
+            <div class="results-head__title">
+              <p class="eyebrow">RESULTS</p>
+              <h2 class="panel-title" id="resultsHeading">検索結果 <span class="results-count" id="resultsCount">0</span><span class="results-count__unit">件</span></h2>
+            </div>
+            <div class="results-head__tools">
+              <button class="btn btn--filter-toggle" id="openSearchBtn" type="button" aria-controls="searchPanel" aria-expanded="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-filter"></use></svg>
+                <span>検索条件</span>
+                <span class="filter-count" id="filterToggleCount" hidden></span>
+              </button>
+              <label class="sort-control">
+                <span class="sr-only">並び順</span>
+                <select id="sortSelect" class="select-input select-input--sm">
+                  <option value="year-desc">年度の新しい順</option>
+                  <option value="year-asc">年度の古い順</option>
+                  <option value="difficulty-asc">難易度の低い順</option>
+                  <option value="difficulty-desc">難易度の高い順</option>
+                  <option value="updated-desc">更新が新しい順</option>
+                  <option value="title-asc">タイトル順</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="results-scroll" id="resultsScroll">
+            <div class="catalog-notice" id="catalogNotice" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+              <p id="catalogNoticeText"></p>
+            </div>
+            <div class="active-filters" id="activeFilters" aria-label="適用中の検索条件"></div>
+            <p class="sr-only" id="resultsAnnouncer" role="status" aria-live="polite"></p>
+            <ol class="results-list" id="resultsList" aria-label="検索結果一覧"></ol>
+
+            <div class="empty-state" id="resultsEmpty" hidden>
+              <div class="empty-state__mark" aria-hidden="true">
+                <svg class="icon"><use href="#i-search"></use></svg>
+              </div>
+              <h3 class="empty-state__title" id="emptyTitle">該当する問題がありません</h3>
+              <p class="empty-state__text" id="emptyText">条件をゆるめるか、検索条件をリセットしてみてください。</p>
+              <div class="empty-state__actions">
+                <button class="btn btn--primary" id="emptyNewBtn" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  <span id="emptyNewLabel">問題を登録</span>
+                </button>
+                <button class="btn btn--ghost" id="emptyResetBtn" type="button">条件をリセット</button>
+              </div>
+            </div>
+
+            <div class="load-more-wrap" id="loadMoreWrap" hidden>
+              <button class="btn btn--soft btn--block" id="loadMoreBtn" type="button">さらに表示</button>
+            </div>
+            <p class="results-footnote" id="resultsFootnote">数式はローカルの KaTeX と mhchem でオフライン描画しています。</p>
+          </div>
+        </section>
+
+        <!-- 右：問題詳細 -->
+        <section class="detail-panel" id="detailPanel" aria-label="問題詳細" tabindex="-1">
+          <div class="detail-scroll" id="detailScroll">
+            <button class="btn-text detail-back" id="detailBackBtn" type="button">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+              <span>結果一覧に戻る</span>
+            </button>
+            <div id="detailContent"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- 問題の登録・編集モーダル -->
+  <div class="modal-backdrop modal-backdrop--form" id="formModal" hidden>
+    <div class="modal modal--wide" role="dialog" aria-modal="true" aria-labelledby="formModalTitle">
+      <div class="modal__head">
+        <div>
+          <p class="eyebrow" id="formModalEyebrow">NEW QUESTION</p>
+          <h2 class="modal__title" id="formModalTitle">問題を登録</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-form aria-label="登録画面を閉じる">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <form id="questionForm" class="question-form" novalidate>
+        <div class="modal__body" id="formBody">
+          <div class="form-layout">
+            <div class="form-fields">
+              <div class="form-error-summary" id="formErrorSummary" role="alert" tabindex="-1" hidden></div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label class="form-label" for="qSubject">教科 <span class="req">必須</span></label>
+                  <select id="qSubject" name="subject" class="select-input" aria-describedby="err-subject">
+                    <option value="math">数学</option>
+                    <option value="chemistry">化学</option>
+                  </select>
+                  <p class="field-error" id="err-subject" data-error-for="subject" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qKind">問題の種別 <span class="req">必須</span></label>
+                  <select id="qKind" name="kind" class="select-input" aria-describedby="err-kind kindHelp">
+                    <option value="past" selected>実在過去問</option>
+                    <option value="adapted">改題・類題</option>
+                    <option value="original">自作例題</option>
+                  </select>
+                  <p class="field-error" id="err-kind" data-error-for="kind" hidden></p>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="qTitle">問題タイトル <span class="req">必須</span></label>
+                  <input id="qTitle" name="title" class="text-input" type="text" maxlength="120" autocomplete="off" placeholder="例：放物線の接線と面積" aria-describedby="err-title">
+                  <p class="field-error" id="err-title" data-error-for="title" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qUniversity">大学 <span class="req">必須</span></label>
+                  <input id="qUniversity" name="university" class="text-input" type="text" maxlength="60" autocomplete="off" list="universityList" placeholder="例：京都大学" aria-describedby="err-university universityHelp">
+                  <p class="field-error" id="err-university" data-error-for="university" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qYear">年度（西暦） <span class="req">必須</span></label>
+                  <input id="qYear" name="year" class="text-input" type="number" inputmode="numeric" min="1900" max="2100" step="1" placeholder="例：2026" aria-describedby="err-year">
+                  <p class="field-error" id="err-year" data-error-for="year" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qFaculty">学部・日程 <span class="req">必須</span></label>
+                  <input id="qFaculty" name="faculty" class="text-input" type="text" maxlength="60" autocomplete="off" list="facultyList" placeholder="例：工学部・前期" aria-describedby="err-faculty">
+                  <p class="field-error" id="err-faculty" data-error-for="faculty" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qField">分野 <span class="req">必須</span></label>
+                  <input id="qField" name="field" class="text-input" type="text" maxlength="40" autocomplete="off" list="fieldList" placeholder="例：微分積分" aria-describedby="err-field">
+                  <p class="field-error" id="err-field" data-error-for="field" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qDifficulty">難易度 <span class="req">必須</span></label>
+                  <select id="qDifficulty" name="difficulty" class="select-input" aria-describedby="err-difficulty">
+                    <option value="1">1　基礎</option>
+                    <option value="2">2　標準</option>
+                    <option value="3" selected>3　応用</option>
+                    <option value="4">4　発展</option>
+                    <option value="5">5　難関</option>
+                  </select>
+                  <p class="field-error" id="err-difficulty" data-error-for="difficulty" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="qSource">出典・備考 <span class="req" id="sourceReq" hidden>必須</span></label>
+                  <input id="qSource" name="source" class="text-input" type="text" maxlength="200" autocomplete="off" placeholder="例：2024年度 ○○大学 前期 数学 大問2（出典確認済み）" aria-describedby="err-source sourceHelp">
+                  <p class="field-error" id="err-source" data-error-for="source" hidden></p>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="qTags">タグ</label>
+                  <input id="qTags" name="tags" class="text-input" type="text" maxlength="240" autocomplete="off" placeholder="例：因数分解, 対称式（カンマ区切り）" aria-describedby="err-tags">
+                  <p class="field-error" id="err-tags" data-error-for="tags" hidden></p>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="qQuestion">問題文 <span class="req">必須</span></label>
+                  <textarea id="qQuestion" name="question" class="textarea-input" rows="8" maxlength="20000" placeholder="問題文を入力してください。&#10;例：$x^2-3x+2=0$ の解を求めよ。" aria-describedby="err-question texHelp"></textarea>
+                  <p class="field-error" id="err-question" data-error-for="question" hidden></p>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="qAnswer">解答・解説</label>
+                  <textarea id="qAnswer" name="answer" class="textarea-input" rows="8" maxlength="30000" placeholder="解答と解説を入力してください。&#10;化学式は $\ce{2H2 + O2 -> 2H2O}$ のように書けます。" aria-describedby="err-answer"></textarea>
+                  <p class="field-error" id="err-answer" data-error-for="answer" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-help">
+                <p id="universityHelp"><strong>大学名：</strong>実在の過去問では、正式な大学名を入力してください。自作例題を登録する場合は、実在の過去問と区別できる名称を使えます。</p>
+                <p id="sourceHelp"><strong>出典・備考：</strong>「実在過去問」「改題・類題」を選んだ場合は出典を必須にしています。自作例題は空欄なら「自作例題」として保存します。</p>
+                <p id="texHelp"><strong>数式の書き方：</strong><code>$...$</code> または <code>\(...\)</code> でインライン、<code>$$...$$</code> または <code>\[...\]</code> で別行の数式、<code>\ce{...}</code> で化学式（mhchem）を描画します。HTML は文字としてそのまま表示されます。</p>
+                <p id="kindHelp" class="sr-only">種別は、自作例題、実在過去問、改題・類題から選びます。</p>
+              </div>
+            </div>
+
+            <aside class="form-preview" aria-label="プレビュー">
+              <div class="form-preview__head">
+                <div>
+                  <p class="eyebrow">LIVE PREVIEW</p>
+                  <h3 class="form-preview__title">プレビュー</h3>
+                </div>
+                <span class="hint">入力に合わせて更新</span>
+              </div>
+              <div class="preview-card">
+                <div class="preview-meta" id="previewMeta"></div>
+                <p class="preview-title" id="previewTitle"></p>
+                <div class="preview-block">
+                  <p class="preview-block__label">問題</p>
+                  <div class="math-body preview-question" id="previewQuestion"></div>
+                </div>
+                <div class="preview-answer">
+                  <p class="preview-block__label">解答・解説</p>
+                  <div class="math-body preview-answer-body" id="previewAnswer"></div>
+                </div>
+              </div>
+              <p class="hint form-preview__note">本文はテキストとして安全に表示し、数式部分だけを描画します。HTML やスクリプトは実行されません。</p>
+            </aside>
+          </div>
+        </div>
+
+        <div class="modal__foot">
+          <p class="form-foot-note" id="formFootNote">入力内容は「登録する」を押すまで保存されません。</p>
+          <div class="modal__foot-actions">
+            <button type="button" class="btn btn--ghost" data-close-form>キャンセル</button>
+            <button type="submit" class="btn btn--primary" id="formSubmitBtn">登録する</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 確認モーダル -->
+  <div class="modal-backdrop modal-backdrop--confirm" id="confirmModal" hidden>
+    <div class="modal modal--sm" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+      <div class="confirm-body">
+        <div class="confirm-icon" id="confirmIcon" aria-hidden="true">
+          <svg class="icon"><use href="#i-alert"></use></svg>
+        </div>
+        <h2 class="confirm-title" id="confirmTitle">確認</h2>
+        <div class="confirm-message" id="confirmMessage"></div>
+        <div class="modal__foot-actions confirm-actions">
+          <button type="button" class="btn btn--ghost" id="confirmCancelBtn">キャンセル</button>
+          <button type="button" class="btn btn--danger" id="confirmOkBtn">OK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 使い方モーダル -->
+  <div class="modal-backdrop modal-backdrop--help" id="helpModal" hidden>
+    <div class="modal modal--help" role="dialog" aria-modal="true" aria-labelledby="helpModalTitle">
+      <div class="modal__head">
+        <div>
+          <p class="eyebrow">QUICK GUIDE</p>
+          <h2 class="modal__title" id="helpModalTitle">使い方</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-help aria-label="使い方を閉じる">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="modal__body help-body">
+        <ol class="help-steps">
+          <li>
+            <span class="help-step__num">1</span>
+            <div><h3>条件を組み合わせて検索</h3><p>左の検索パネルで、教科・大学・年度範囲・学部／日程・分野・難易度・種別・キーワードを組み合わせると、結果がすぐに絞り込まれます。「小問集合のみ」にチェックを入れると、独立した小問だけを集めた大問（小問集合）と、タグに「小問集合」を付けた登録問題だけが表示されます。「リセット」で全条件を解除できます。</p></div>
+          </li>
+          <li>
+            <span class="help-step__num">2</span>
+            <div><h3>問題を読む・解答を確認・印刷</h3><p>結果を選ぶと詳細が開きます。「解答・解説を見る」で開閉でき、印刷時は解答も自動的に開いて出力されます。</p></div>
+          </li>
+          <li>
+            <span class="help-step__num">3</span>
+            <div><h3>登録・編集・削除</h3><p>右上の「問題を登録」から追加できます。入力中はプレビューで数式を確認できます。編集・削除は詳細画面から行い、削除前には確認画面が表示されます。</p></div>
+          </li>
+          <li>
+            <span class="help-step__num">4</span>
+            <div><h3>保存とバックアップ</h3><p>Chromeで「OneDriveを設定」を押し、OneDrive内の「入試問題ライブラリ」フォルダを選んで編集を許可してください。登録済みの問題も含め、変更のたびに同フォルダの questions.json に自動保存します。ブラウザ内にも控えが残ります。再許可の表示が出たら押してください。「保存済み」を確認してから閉じ、別端末へ移る前にOneDriveの同期完了を確認してください。同時編集は避けてください。検索パネル下部の「JSONバックアップ」で書き出し、「JSON復元」で読み込めます。ブラウザのデータ消去などに備え、定期的にバックアップしてください。</p></div>
+          </li>
+        </ol>
+        <div class="help-note">
+          <h3>数式の書き方</h3>
+          <ul>
+            <li><code>$x^2+y^2$</code> または <code>\(x^2+y^2\)</code>：インライン数式</li>
+            <li><code>$$\int_0^1 x\,dx$$</code> または <code>\[...\]</code>：別行の数式</li>
+            <li><code>\ce{2H2 + O2 -> 2H2O}</code>：化学式・反応式（mhchem）</li>
+          </ul>
+          <p>KaTeX と mhchem は同梱しているため、インターネット接続なしで描画できます。HTML タグやスクリプトは実行されず、文字として表示されます。</p>
+        </div>
+        <div class="help-note help-note--catalog">
+          <h3>過去問カタログ（数学・化学）</h3>
+          <p>U-mathDBの数学過去問と、化学の過去問カタログは<strong>読み取り専用</strong>で、解答・解説は含まれていません。個人データとは分けて扱い、OneDriveへの保存やJSONバックアップには含まれません。数学は <code>assets/uee/</code>、化学は <code>assets/chem-univ/</code> または <code>assets/chem-center/</code> のSVG画像を表示します。化学の大学過去問は大問ごとに分割して収録し、冊子（大学・年度・試験区分）と大問番号・分野・キーワードを大問単位で検索・表示できます。同一ページ内の大問境界はSVGのviewBoxで分割し、表紙・白紙・問題訂正・解答上の注意などは除外しています。化学の複数ページ問題はページ移動・拡大表示・全ページ印刷に対応し、ページ画像が未登録の場合は出典ページと問題PDFのリンクのみ利用できる旨を表示します。「小問集合のみ」で絞り込む対象（独立した小問だけで構成された大問）は <code>assets/js/komon.js</code> にID一覧として保持しています。</p>
+        </div>
+      </div>
+      <div class="modal__foot modal__foot--end">
+        <button type="button" class="btn btn--primary" data-close-help>閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- リスト管理モーダル -->
+  <div class="modal-backdrop modal-backdrop--lists" id="listModal" hidden>
+    <div class="modal modal--lists" role="dialog" aria-modal="true" aria-labelledby="listModalTitle">
+      <div class="modal__head">
+        <div>
+          <p class="eyebrow" id="listModalEyebrow">QUESTION LISTS</p>
+          <h2 class="modal__title" id="listModalTitle">リスト</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-lists aria-label="リストを閉じる">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="modal__body lists-body">
+        <p class="hint" id="listModalIntro">問題をまとめたリストを作成できます。リストはブラウザと OneDrive（lists.json）に保存され、テストPDFの印刷に使えます。</p>
+        <div class="lists-layout">
+          <section class="lists-pane" aria-label="リスト一覧">
+            <div class="lists-pane__head">
+              <h3 class="lists-pane__title">リスト一覧</h3>
+              <button type="button" class="btn btn--soft btn--sm" id="listCreateBtn">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"></use></svg>
+                <span>新規作成</span>
+              </button>
+            </div>
+            <ul class="lists-select" id="listSelect"></ul>
+            <div class="lists-pane__actions">
+              <button type="button" class="btn btn--ghost btn--sm" id="listRenameBtn" disabled>名前を変更</button>
+              <button type="button" class="btn btn--danger-ghost btn--sm" id="listDeleteBtn" disabled>削除</button>
+            </div>
+            <div class="lists-rename" id="listRenameBox" hidden>
+              <label class="sr-only" for="listRenameInput">リスト名</label>
+              <input id="listRenameInput" class="text-input" type="text" maxlength="60" autocomplete="off">
+              <div class="lists-rename__actions">
+                <button type="button" class="btn btn--ghost btn--sm" id="listRenameCancelBtn">キャンセル</button>
+                <button type="button" class="btn btn--primary btn--sm" id="listRenameSaveBtn">保存</button>
+              </div>
+            </div>
+            <button type="button" class="btn btn--soft btn--sm lists-bulk" id="listBulkAddBtn">現在の検索結果をすべて追加</button>
+          </section>
+          <section class="lists-pane lists-pane--items" aria-label="リストの内容">
+            <h3 class="lists-pane__title" id="listItemsHeading">リストの内容</h3>
+            <p class="hint" id="listItemsCount"></p>
+            <ul class="lists-items" id="listItems"></ul>
+            <p class="hint" id="listItemsEmpty">まだ問題がありません。下の検索で追加するか、問題詳細の「リストに追加」から入れられます。</p>
+          </section>
+        </div>
+        <section class="lists-add" aria-label="リストに問題を追加">
+          <h3 class="lists-pane__title">検索して追加</h3>
+          <div class="search-input-wrap">
+            <svg class="icon search-input-wrap__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <input id="listSearchInput" class="text-input text-input--keyword" type="text" placeholder="キーワードで検索（例：ベクトル、平衡）" autocomplete="off" spellcheck="false" maxlength="100">
+          </div>
+          <ul class="lists-search-results" id="listSearchResults"></ul>
+        </section>
+      </div>
+      <div class="modal__foot">
+        <p class="form-foot-note" id="listModalFoot">変更は自動保存されます。</p>
+        <div class="modal__foot-actions">
+          <button type="button" class="btn btn--primary" id="listPrintBtn" disabled>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-printer"></use></svg>
+            <span>テストPDFを作成</span>
+          </button>
+          <button type="button" class="btn btn--ghost" data-close-lists>閉じる</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- テストPDF 出力オプションモーダル -->
+  <div class="modal-backdrop modal-backdrop--testpdf" id="testPdfModal" hidden>
+    <div class="modal modal--sm" role="dialog" aria-modal="true" aria-labelledby="testPdfModalTitle">
+      <div class="modal__head">
+        <div>
+          <p class="eyebrow">TEST PDF</p>
+          <h2 class="modal__title" id="testPdfModalTitle">テストPDFの設定</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-testpdf aria-label="テストPDFの設定を閉じる">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <form id="testPdfForm" novalidate>
+        <div class="modal__body">
+          <div class="form-grid">
+            <div class="form-field form-field--full">
+              <label class="form-label" for="tpTitle">表紙タイトル</label>
+              <input id="tpTitle" class="text-input" type="text" maxlength="60" value="入試数学演習" autocomplete="off">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="tpRound">回</label>
+              <input id="tpRound" class="text-input" type="text" maxlength="20" placeholder="例：第28回" autocomplete="off">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="tpPoints">配点</label>
+              <input id="tpPoints" class="text-input" type="text" maxlength="20" placeholder="例：80" autocomplete="off" inputmode="numeric">
+            </div>
+            <div class="form-field form-field--full">
+              <label class="form-label" for="tpTime">試験時間</label>
+              <input id="tpTime" class="text-input" type="text" maxlength="60" placeholder="例：17時30分—19時10分（100分）" autocomplete="off">
+            </div>
+            <div class="form-field form-field--full tp-checkboxes">
+              <label class="chip"><input type="checkbox" id="tpCalc" checked><span class="chip__label">各問題のあとに計算用紙を入れる</span></label>
+              <label class="chip"><input type="checkbox" id="tpAnswers"><span class="chip__label">登録問題の解答・解説も印刷する</span></label>
+              <label class="chip"><input type="checkbox" id="tpMei" checked><span class="chip__label">表紙にクラス・氏名欄を入れる</span></label>
+            </div>
+          </div>
+          <p class="hint hint--block">印刷ダイアログで「PDFとして保存」を選ぶとテストPDFとして出力されます。用紙はA4・余白なし（アプリが管理）で固定です。</p>
+        </div>
+        <div class="modal__foot">
+          <p class="form-foot-note">出力設定は保存されません。</p>
+          <div class="modal__foot-actions">
+            <button type="button" class="btn btn--ghost" id="testPdfCancelBtn">キャンセル</button>
+            <button type="submit" class="btn btn--primary" id="testPdfSubmitBtn">ブラウザで印刷</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 問題画像（SVG）の拡大表示モーダル -->
+  <div class="modal-backdrop modal-backdrop--viewer" id="viewerModal" hidden>    <div class="modal viewer-modal" role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+      <div class="viewer-modal__head">
+        <div class="viewer-modal__heading">
+          <p class="eyebrow">QUESTION VIEWER</p>
+          <h2 class="modal__title viewer-modal__title" id="viewerTitle">問題を拡大表示</h2>
+        </div>
+        <div class="viewer-toolbar" role="group" aria-label="ページ移動と表示の拡大縮小">
+          <div class="viewer-pager" role="group" aria-label="ページ移動">
+            <button class="icon-btn viewer-toolbar__btn" id="viewerPrevBtn" type="button" aria-label="前のページ" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+            </button>
+            <span class="viewer-page-label" id="viewerPageLabel" role="status" aria-live="polite" hidden></span>
+            <button class="icon-btn viewer-toolbar__btn" id="viewerNextBtn" type="button" aria-label="次のページ" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+            </button>
+          </div>
+          <div class="viewer-zoom" role="group" aria-label="表示の拡大縮小">
+            <button class="icon-btn viewer-toolbar__btn" id="viewerZoomOutBtn" type="button" aria-label="縮小">
+              <svg class="icon" aria-hidden="true"><use href="#i-zoom-out"></use></svg>
+            </button>
+            <span class="viewer-zoom-label" id="viewerZoomLabel" role="status" aria-live="polite">100%</span>
+            <button class="icon-btn viewer-toolbar__btn" id="viewerZoomInBtn" type="button" aria-label="拡大">
+              <svg class="icon" aria-hidden="true"><use href="#i-zoom-in"></use></svg>
+            </button>
+            <button class="btn btn--ghost btn--sm viewer-toolbar__reset" id="viewerZoomResetBtn" type="button">全体表示</button>
+          </div>
+          <button class="icon-btn viewer-toolbar__close" type="button" data-close-viewer aria-label="拡大表示を閉じる">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+      </div>
+      <div class="viewer-modal__body" id="viewerBody" tabindex="0" aria-label="問題画像の表示領域">
+        <div class="viewer-stage" id="viewerStage">
+          <img class="viewer-image" id="viewerImage" alt="" hidden>
+        </div>
+        <p class="viewer-error" id="viewerError" hidden>問題画像を読み込めませんでした。</p>
+      </div>
+      <div class="viewer-modal__foot">
+        <p class="viewer-hint">拡大した画像はスクロールして閲覧できます。</p>
+        <div class="viewer-links" id="viewerLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- テストPDF印刷ルート（画面には非表示。印刷時のみ出力） -->
+  <div class="testpdf-root" id="testPdfRoot" aria-hidden="true"></div>
+
+  <datalist id="universityList"></datalist>
+  <datalist id="facultyList"></datalist>
+  <datalist id="fieldList"></datalist>
+
+  <noscript>
+    <div class="noscript-message">このサイトを利用するには JavaScript を有効にしてください。</div>
+  </noscript>
+</body>
+</html>

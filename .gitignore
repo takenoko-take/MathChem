@@ -1,0 +1,8 @@
+.DS_Store
+questions.json
+lists.json
+*.pdf
+*.report.txt
+tex/
+__pycache__/
+*.pyc

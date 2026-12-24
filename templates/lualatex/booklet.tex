@@ -1,0 +1,39 @@
+% LuaLaTeX booklet template for 入試問題ライブラリ test-paper output.
+\documentclass[paper=a4]{ltjsarticle}
+\usepackage[paperwidth=210mm,paperheight=297mm,left=25.597mm,top=38.1mm,textwidth=449.8bp,textheight=660.7bp,noheadfoot]{geometry}
+\usepackage{luatexja-fontspec}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[version=4]{mhchem}
+\usepackage{chemfig}
+\usepackage{enumitem}
+\usepackage{tabularx}
+
+@@FONT_SETUP@@
+@@PREAMBLES@@
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\topskip}{13bp}
+\emergencystretch=3em
+
+\begin{document}
+\fontsize{12bp}{16.6bp}\selectfont
+
+% ==================== 表紙 ====================
+\null
+\begin{tikzpicture}[remember picture,overlay]
+@@COVER_CONTENT@@
+\end{tikzpicture}
+\clearpage
+
+% ==================== 問題・解答 ====================
+@@BODY_CONTENT@@
+
+% ==================== 白紙ページ（裏表紙） ====================
+\null
+\clearpage
+\end{document}

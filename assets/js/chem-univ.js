@@ -1,0 +1,7850 @@
+window.CHEM_UNIV = [
+  {
+    "id": "sophia2025_rikou_zenki_q1",
+    "bookletId": "sophia2025_rikou_zenki",
+    "bookletNumber": "化学（学部共通試験）",
+    "bookletLabel": "2025年度 上智大学 化学（学部共通試験）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "上智大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理工学部",
+    "schedule": "学部学科試験・共通テスト併用方式",
+    "format": "マーク式",
+    "content": "浸透圧・コロイド・半透膜・透析・電解質",
+    "field": "物質量・溶液・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "浸透圧",
+      "コロイド",
+      "半透膜",
+      "透析",
+      "電解質"
+    ],
+    "url": "https://adm.sophia.ac.jp/jpn/gakubu_ippan_ad/ippan_kaitourei/2025kaitourei/",
+    "pdf": "https://adm.sophia.ac.jp/assets/uploads/sites/2/2026/03/28_2025_Chemistry.pdf",
+    "pages": [
+      "sophia2025_rikou_p04.svg",
+      "sophia2025_rikou_p05.svg",
+      "sophia2025_rikou_p06.svg"
+    ]
+  },
+  {
+    "id": "sophia2025_rikou_zenki_q2",
+    "bookletId": "sophia2025_rikou_zenki",
+    "bookletNumber": "化学（学部共通試験）",
+    "bookletLabel": "2025年度 上智大学 化学（学部共通試験）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "上智大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理工学部",
+    "schedule": "学部学科試験・共通テスト併用方式",
+    "format": "マーク式",
+    "content": "気体の化学平衡・解離度・平衡定数・分圧",
+    "field": "化学平衡・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "気体の化学平衡",
+      "解離度",
+      "平衡定数",
+      "分圧"
+    ],
+    "url": "https://adm.sophia.ac.jp/jpn/gakubu_ippan_ad/ippan_kaitourei/2025kaitourei/",
+    "pdf": "https://adm.sophia.ac.jp/assets/uploads/sites/2/2026/03/28_2025_Chemistry.pdf",
+    "pages": [
+      "sophia2025_rikou_p08.svg",
+      "sophia2025_rikou_p09.svg"
+    ]
+  },
+  {
+    "id": "sophia2025_rikou_zenki_q3",
+    "bookletId": "sophia2025_rikou_zenki",
+    "bookletNumber": "化学（学部共通試験）",
+    "bookletLabel": "2025年度 上智大学 化学（学部共通試験）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "上智大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理工学部",
+    "schedule": "学部学科試験・共通テスト併用方式",
+    "format": "マーク式",
+    "content": "有機化合物の構造決定・サリチル酸誘導体・元素分析",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "サリチル酸誘導体",
+      "元素分析"
+    ],
+    "url": "https://adm.sophia.ac.jp/jpn/gakubu_ippan_ad/ippan_kaitourei/2025kaitourei/",
+    "pdf": "https://adm.sophia.ac.jp/assets/uploads/sites/2/2026/03/28_2025_Chemistry.pdf",
+    "pages": [
+      "sophia2025_rikou_p10.svg",
+      "sophia2025_rikou_p11.svg",
+      "sophia2025_rikou_p12.svg"
+    ]
+  },
+  {
+    "id": "sophia2025_rikou_zenki_q4",
+    "bookletId": "sophia2025_rikou_zenki",
+    "bookletNumber": "化学（学部共通試験）",
+    "bookletLabel": "2025年度 上智大学 化学（学部共通試験）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "上智大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理工学部",
+    "schedule": "学部学科試験・共通テスト併用方式",
+    "format": "マーク式",
+    "content": "天然有機化合物・構造決定・抽出操作・元素分析",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "天然有機化合物",
+      "構造決定",
+      "抽出操作",
+      "元素分析"
+    ],
+    "url": "https://adm.sophia.ac.jp/jpn/gakubu_ippan_ad/ippan_kaitourei/2025kaitourei/",
+    "pdf": "https://adm.sophia.ac.jp/assets/uploads/sites/2/2026/03/28_2025_Chemistry.pdf",
+    "pages": [
+      "sophia2025_rikou_p14.svg",
+      "sophia2025_rikou_p15.svg"
+    ]
+  },
+  {
+    "id": "sophia2025_rikou_zenki_q5",
+    "bookletId": "sophia2025_rikou_zenki",
+    "bookletNumber": "化学（学部共通試験）",
+    "bookletLabel": "2025年度 上智大学 化学（学部共通試験）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2025,
+    "university": "上智大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "理工学部",
+    "schedule": "学部学科試験・共通テスト併用方式",
+    "format": "マーク式",
+    "content": "電気分解・銅の精錬・結晶構造・電気量",
+    "field": "酸化還元・電気化学・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "電気分解",
+      "銅の精錬",
+      "結晶構造",
+      "電気量",
+      "銅の電解精錬"
+    ],
+    "url": "https://adm.sophia.ac.jp/jpn/gakubu_ippan_ad/ippan_kaitourei/2025kaitourei/",
+    "pdf": "https://adm.sophia.ac.jp/assets/uploads/sites/2/2026/03/28_2025_Chemistry.pdf",
+    "pages": [
+      "sophia2025_rikou_p16.svg",
+      "sophia2025_rikou_p17.svg",
+      "sophia2025_rikou_p18.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2026_zenki_q1",
+    "bookletId": "hiroshima2026_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2026年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "広島大学",
+    "number": "第1問",
+    "questionLabel": "［I］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "単体・同素体・分子間力・アルミニウム製錬",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "単体",
+      "同素体",
+      "分子間力",
+      "アルミニウム製錬"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r8_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/283201/08m-kagaku_0.pdf",
+    "pages": [
+      "hiroshima2026_zenki_p02.svg",
+      "hiroshima2026_zenki_p03.svg",
+      "hiroshima2026_zenki_p04.svg",
+      "hiroshima2026_zenki_p05.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2026_zenki_q2",
+    "bookletId": "hiroshima2026_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2026年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "広島大学",
+    "number": "第2問",
+    "questionLabel": "［II］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "結晶構造・ダイヤモンド・黒鉛・電離平衡",
+    "field": "物質の構成・化学結合・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "結晶構造",
+      "ダイヤモンド",
+      "黒鉛",
+      "電離平衡"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r8_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/283201/08m-kagaku_0.pdf",
+    "pages": [
+      "hiroshima2026_zenki_p06.svg",
+      "hiroshima2026_zenki_p07.svg",
+      "hiroshima2026_zenki_p08.svg",
+      "hiroshima2026_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2026_zenki_q3",
+    "bookletId": "hiroshima2026_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2026年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "広島大学",
+    "number": "第3問",
+    "questionLabel": "［III］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "有機化合物の構造決定・カルボン酸の反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "カルボン酸の反応"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r8_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/283201/08m-kagaku_0.pdf",
+    "pages": [
+      "hiroshima2026_zenki_p10.svg",
+      "hiroshima2026_zenki_p11.svg",
+      "hiroshima2026_zenki_p12.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2026_zenki_q4",
+    "bookletId": "hiroshima2026_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2026年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "広島大学",
+    "number": "第4問",
+    "questionLabel": "［IV］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "糖類・多糖・合成高分子化合物",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "多糖",
+      "合成高分子化合物"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r8_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/283201/08m-kagaku_0.pdf",
+    "pages": [
+      "hiroshima2026_zenki_p14.svg",
+      "hiroshima2026_zenki_p15.svg",
+      "hiroshima2026_zenki_p16.svg",
+      "hiroshima2026_zenki_p17.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2025_zenki_q1",
+    "bookletId": "hiroshima2025_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2025年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "広島大学",
+    "number": "第1問",
+    "questionLabel": "［I］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "酸化数・酸化還元反応・窒素化合物・錯イオン",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "酸化数",
+      "酸化還元反応",
+      "窒素化合物",
+      "錯イオン"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r7_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/254224/08m-kagaku.pdf",
+    "pages": [
+      "hiroshima2025_zenki_p02.svg",
+      "hiroshima2025_zenki_p03.svg",
+      "hiroshima2025_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2025_zenki_q2",
+    "bookletId": "hiroshima2025_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2025年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "広島大学",
+    "number": "第2問",
+    "questionLabel": "［II］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "反応速度・化学平衡・電離平衡",
+    "field": "化学平衡・反応速度・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "反応速度",
+      "化学平衡",
+      "電離平衡"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r7_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/254224/08m-kagaku.pdf",
+    "pages": [
+      "hiroshima2025_zenki_p06.svg",
+      "hiroshima2025_zenki_p07.svg",
+      "hiroshima2025_zenki_p08.svg",
+      "hiroshima2025_zenki_p09.svg",
+      "hiroshima2025_zenki_p10.svg",
+      "hiroshima2025_zenki_p11.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2025_zenki_q3",
+    "bookletId": "hiroshima2025_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2025年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "広島大学",
+    "number": "第3問",
+    "questionLabel": "［III］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "油脂・脂肪酸・芳香族化合物",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "油脂",
+      "脂肪酸",
+      "芳香族化合物"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r7_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/254224/08m-kagaku.pdf",
+    "pages": [
+      "hiroshima2025_zenki_p12.svg",
+      "hiroshima2025_zenki_p13.svg",
+      "hiroshima2025_zenki_p14.svg",
+      "hiroshima2025_zenki_p15.svg"
+    ]
+  },
+  {
+    "id": "hiroshima2025_zenki_q4",
+    "bookletId": "hiroshima2025_zenki",
+    "bookletNumber": "化学基礎・化学",
+    "bookletLabel": "2025年度 広島大学 化学基礎・化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "広島大学",
+    "number": "第4問",
+    "questionLabel": "［IV］",
+    "faculty": "前期日程（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "高分子化合物・合成高分子・天然高分子",
+    "field": "高分子化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "高分子化合物",
+      "合成高分子",
+      "天然高分子"
+    ],
+    "url": "https://www.hiroshima-u.ac.jp/nyushi/gakubu/kakomon/koukai/r7_iz",
+    "pdf": "https://www.hiroshima-u.ac.jp/system/files/254224/08m-kagaku.pdf",
+    "pages": [
+      "hiroshima2025_zenki_p16.svg",
+      "hiroshima2025_zenki_p17.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_zenki_q1",
+    "bookletId": "chiba2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第1問",
+    "questionLabel": "第1問",
+    "faculty": "理学部・工学部・薬学部・園芸学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "イオン結晶の溶解・溶解熱・結晶構造",
+    "field": "物質量・溶液・化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "イオン結晶の溶解",
+      "溶解熱",
+      "結晶構造"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8zenki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/4.R8rika_zenki_mondai.pdf",
+    "pages": [
+      "chiba2026_zenki_p03.svg",
+      "chiba2026_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_zenki_q2",
+    "bookletId": "chiba2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第2問",
+    "questionLabel": "第2問",
+    "faculty": "理学部・工学部・薬学部・園芸学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "2族元素・金属イオンの分離・沈殿反応",
+    "field": "無機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "2族元素",
+      "金属イオンの分離",
+      "沈殿反応"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8zenki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/4.R8rika_zenki_mondai.pdf",
+    "pages": [
+      "chiba2026_zenki_p05.svg",
+      "chiba2026_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_zenki_q3",
+    "bookletId": "chiba2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第3問",
+    "questionLabel": "第3問",
+    "faculty": "理学部・工学部・薬学部・園芸学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "芳香族化合物の構造決定・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物の構造決定",
+      "有機反応"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8zenki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/4.R8rika_zenki_mondai.pdf",
+    "pages": [
+      "chiba2026_zenki_p07.svg",
+      "chiba2026_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_zenki_q4",
+    "bookletId": "chiba2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第4問",
+    "questionLabel": "第4問",
+    "faculty": "理学部・工学部・薬学部・園芸学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "合成繊維・高分子化合物",
+    "field": "高分子化学",
+    "difficulty": "",
+    "tags": [
+      "合成繊維",
+      "高分子化合物"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8zenki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/4.R8rika_zenki_mondai.pdf",
+    "pages": [
+      "chiba2026_zenki_p09.svg",
+      "chiba2026_zenki_p10.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_kouki_q1",
+    "bookletId": "chiba2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第1問",
+    "questionLabel": "第1問",
+    "faculty": "理学部化学科・工学部（共生応用化学コース等）・園芸学部（化学選択者）等",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "ハーバー法・アンモニア合成・化学平衡",
+    "field": "無機化学・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "ハーバー法",
+      "アンモニア合成",
+      "化学平衡"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8kouki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/2.R8rika_kouki_mondai.pdf",
+    "pages": [
+      "chiba2026_kouki_p02.svg",
+      "chiba2026_kouki_p03.svg",
+      "chiba2026_kouki_p04.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_kouki_q2",
+    "bookletId": "chiba2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第2問",
+    "questionLabel": "第2問",
+    "faculty": "理学部化学科・工学部（共生応用化学コース等）・園芸学部（化学選択者）等",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "硫黄・硫化水素・溶解平衡",
+    "field": "無機化学・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "硫黄",
+      "硫化水素",
+      "溶解平衡"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8kouki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/2.R8rika_kouki_mondai.pdf",
+    "pages": [
+      "chiba2026_kouki_p05.svg",
+      "chiba2026_kouki_p06.svg",
+      "chiba2026_kouki_p07.svg",
+      "chiba2026_kouki_p08.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_kouki_q3",
+    "bookletId": "chiba2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第3問",
+    "questionLabel": "第3問",
+    "faculty": "理学部化学科・工学部（共生応用化学コース等）・園芸学部（化学選択者）等",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "有機化合物の構造決定・エーテル・エステル",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "エーテル",
+      "エステル"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8kouki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/2.R8rika_kouki_mondai.pdf",
+    "pages": [
+      "chiba2026_kouki_p09.svg",
+      "chiba2026_kouki_p10.svg"
+    ]
+  },
+  {
+    "id": "chiba2026_kouki_q4",
+    "bookletId": "chiba2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 千葉大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "千葉大学",
+    "number": "第4問",
+    "questionLabel": "第4問",
+    "faculty": "理学部化学科・工学部（共生応用化学コース等）・園芸学部（化学選択者）等",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "二糖・多糖・セルロース・アセテート繊維",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "二糖",
+      "多糖",
+      "セルロース",
+      "アセテート繊維"
+    ],
+    "url": "https://www.chiba-u.jp/admissions/gakubu/past-eq/r8kouki.html",
+    "pdf": "https://www.chiba-u.jp/admissions/gakubu/past-eq/2.R8rika_kouki_mondai.pdf",
+    "pages": [
+      "chiba2026_kouki_p11.svg",
+      "chiba2026_kouki_p12.svg",
+      "chiba2026_kouki_p13.svg"
+    ]
+  },
+  {
+    "id": "shinshu2020_zenki_q1",
+    "bookletId": "shinshu2020_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2020年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2020,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "溶液の濃度・質量パーセント濃度・モル濃度・溶解度積",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "溶液の濃度",
+      "質量パーセント濃度",
+      "モル濃度",
+      "溶解度積"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/2020_a_kagaku.pdf",
+    "pages": [
+      "shinshu2020_zenki_p02.svg"
+    ]
+  },
+  {
+    "id": "shinshu2020_zenki_q2",
+    "bookletId": "shinshu2020_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2020年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2020,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アンモニア合成・化学平衡・平衡移動",
+    "field": "無機化学・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "アンモニア合成",
+      "化学平衡",
+      "平衡移動"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/2020_a_kagaku.pdf",
+    "pages": [
+      "shinshu2020_zenki_p03.svg",
+      "shinshu2020_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2020_zenki_q3",
+    "bookletId": "shinshu2020_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2020年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2020,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・分離・抽出",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "分離",
+      "抽出"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/2020_a_kagaku.pdf",
+    "pages": [
+      "shinshu2020_zenki_p05.svg",
+      "shinshu2020_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2020_zenki_q4",
+    "bookletId": "shinshu2020_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2020年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2020,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "デンプン・多糖・高分子化合物・酵素",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "デンプン",
+      "多糖",
+      "高分子化合物",
+      "酵素"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/2020_a_kagaku.pdf",
+    "pages": [
+      "shinshu2020_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_zenki_q1",
+    "bookletId": "shinshu2021_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "化学結合・電子式・イオン結晶・分子の形",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "化学結合",
+      "電子式",
+      "イオン結晶",
+      "分子の形"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_a_kagaku.pdf",
+    "pages": [
+      "shinshu2021_zenki_p03.svg",
+      "shinshu2021_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_zenki_q2",
+    "bookletId": "shinshu2021_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アンモニア合成・化学平衡・平衡移動",
+    "field": "化学平衡・無機化学",
+    "difficulty": "",
+    "tags": [
+      "アンモニア合成",
+      "化学平衡",
+      "平衡移動"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_a_kagaku.pdf",
+    "pages": [
+      "shinshu2021_zenki_p05.svg",
+      "shinshu2021_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_zenki_q3",
+    "bookletId": "shinshu2021_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "油脂・脂肪酸・立体異性体・構造決定",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "油脂",
+      "脂肪酸",
+      "立体異性体",
+      "構造決定"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_a_kagaku.pdf",
+    "pages": [
+      "shinshu2021_zenki_p07.svg",
+      "shinshu2021_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_zenki_q4",
+    "bookletId": "shinshu2021_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "合成高分子・合成繊維・アクリロニトリル・共重合",
+    "field": "高分子化学",
+    "difficulty": "",
+    "tags": [
+      "合成高分子",
+      "合成繊維",
+      "アクリロニトリル",
+      "共重合"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_a_kagaku.pdf",
+    "pages": [
+      "shinshu2021_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_kouki_q1",
+    "bookletId": "shinshu2021_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "化学結合・イオン結晶・共有結合・配位結合・分子の形",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "化学結合",
+      "イオン結晶",
+      "共有結合",
+      "配位結合",
+      "分子の形"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_b_kagaku.pdf",
+    "pages": [
+      "shinshu2021_kouki_p03.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_kouki_q2",
+    "bookletId": "shinshu2021_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "反応熱・化学平衡・反応速度・活性化エネルギー",
+    "field": "化学反応と熱・化学平衡・反応速度",
+    "difficulty": "",
+    "tags": [
+      "反応熱",
+      "化学平衡",
+      "反応速度",
+      "活性化エネルギー"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_b_kagaku.pdf",
+    "pages": [
+      "shinshu2021_kouki_p04.svg",
+      "shinshu2021_kouki_p05.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_kouki_q3",
+    "bookletId": "shinshu2021_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "脂肪族炭化水素・アルコール・異性体・エーテル",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "脂肪族炭化水素",
+      "アルコール",
+      "異性体",
+      "エーテル"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_b_kagaku.pdf",
+    "pages": [
+      "shinshu2021_kouki_p06.svg",
+      "shinshu2021_kouki_p07.svg"
+    ]
+  },
+  {
+    "id": "shinshu2021_kouki_q4",
+    "bookletId": "shinshu2021_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2021年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2021,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "酵素・高分子化合物・生分解性高分子",
+    "field": "高分子化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "酵素",
+      "高分子化合物",
+      "生分解性高分子"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R3_b_kagaku.pdf",
+    "pages": [
+      "shinshu2021_kouki_p08.svg",
+      "shinshu2021_kouki_p09.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_zenki_q1",
+    "bookletId": "shinshu2022_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "蒸気圧・気液平衡・状態変化・分子間力",
+    "field": "物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "蒸気圧",
+      "気液平衡",
+      "状態変化",
+      "分子間力"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_a_kagaku.pdf",
+    "pages": [
+      "shinshu2022_zenki_p02.svg",
+      "shinshu2022_zenki_p03.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_zenki_q2",
+    "bookletId": "shinshu2022_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "中和滴定・食酢・モル濃度・指示薬",
+    "field": "酸と塩基・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "中和滴定",
+      "食酢",
+      "モル濃度",
+      "指示薬"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_a_kagaku.pdf",
+    "pages": [
+      "shinshu2022_zenki_p04.svg",
+      "shinshu2022_zenki_p05.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_zenki_q3",
+    "bookletId": "shinshu2022_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "脂肪族炭化水素・アルカン・アルケン・アルキン・異性体",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "脂肪族炭化水素",
+      "アルカン",
+      "アルケン",
+      "アルキン",
+      "異性体"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_a_kagaku.pdf",
+    "pages": [
+      "shinshu2022_zenki_p06.svg",
+      "shinshu2022_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_zenki_q4",
+    "bookletId": "shinshu2022_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "高分子化合物・合成繊維・エステル・糖類",
+    "field": "高分子化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "高分子化合物",
+      "合成繊維",
+      "エステル",
+      "糖類"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_a_kagaku.pdf",
+    "pages": [
+      "shinshu2022_zenki_p08.svg",
+      "shinshu2022_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_kouki_q1",
+    "bookletId": "shinshu2022_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "溶解・水和・溶液の濃度・コロイド",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "溶解",
+      "水和",
+      "溶液の濃度",
+      "コロイド"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_b_kagaku.pdf",
+    "pages": [
+      "shinshu2022_kouki_p03.svg",
+      "shinshu2022_kouki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_kouki_q2",
+    "bookletId": "shinshu2022_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "マンガン・酸化還元反応・電池・電気分解",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "マンガン",
+      "酸化還元反応",
+      "電池",
+      "電気分解"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_b_kagaku.pdf",
+    "pages": [
+      "shinshu2022_kouki_p05.svg",
+      "shinshu2022_kouki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_kouki_q3",
+    "bookletId": "shinshu2022_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・官能基・構造異性体・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "官能基",
+      "構造異性体",
+      "有機反応"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_b_kagaku.pdf",
+    "pages": [
+      "shinshu2022_kouki_p07.svg",
+      "shinshu2022_kouki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2022_kouki_q4",
+    "bookletId": "shinshu2022_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2022年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2022,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "核酸・DNA・RNA・タンパク質・糖類",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "核酸",
+      "DNA",
+      "RNA",
+      "タンパク質",
+      "糖類"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R4_b_kagaku.pdf",
+    "pages": [
+      "shinshu2022_kouki_p09.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_zenki_q1",
+    "bookletId": "shinshu2023_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "反応熱・燃焼熱・ヘスの法則・結合エネルギー",
+    "field": "化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "反応熱",
+      "燃焼熱",
+      "ヘスの法則",
+      "結合エネルギー"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_a_kagaku.pdf",
+    "pages": [
+      "shinshu2023_zenki_p03.svg",
+      "shinshu2023_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_zenki_q2",
+    "bookletId": "shinshu2023_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "二酸化炭素の定量・中和滴定・溶解度積",
+    "field": "酸と塩基・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "二酸化炭素の定量",
+      "中和滴定",
+      "溶解度積"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_a_kagaku.pdf",
+    "pages": [
+      "shinshu2023_zenki_p05.svg",
+      "shinshu2023_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_zenki_q3",
+    "bookletId": "shinshu2023_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・ベンゼン・構造決定・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "ベンゼン",
+      "構造決定",
+      "有機反応"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_a_kagaku.pdf",
+    "pages": [
+      "shinshu2023_zenki_p07.svg",
+      "shinshu2023_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_zenki_q4",
+    "bookletId": "shinshu2023_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "タンパク質・アミノ酸・ペプチド・酵素",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "タンパク質",
+      "アミノ酸",
+      "ペプチド",
+      "酵素"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_a_kagaku.pdf",
+    "pages": [
+      "shinshu2023_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_kouki_q1",
+    "bookletId": "shinshu2023_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "電気分解・銅の電解精錬・電極反応・電気量",
+    "field": "酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "電気分解",
+      "銅の電解精錬",
+      "電極反応",
+      "電気量"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_b_kagaku.pdf",
+    "pages": [
+      "shinshu2023_kouki_p04.svg",
+      "shinshu2023_kouki_p05.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_kouki_q2",
+    "bookletId": "shinshu2023_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "銀・溶解度積・アンモニア錯イオン・沈殿反応",
+    "field": "無機化学・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "銀",
+      "溶解度積",
+      "アンモニア錯イオン",
+      "沈殿反応"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_b_kagaku.pdf",
+    "pages": [
+      "shinshu2023_kouki_p06.svg",
+      "shinshu2023_kouki_p07.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_kouki_q3",
+    "bookletId": "shinshu2023_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "アルコール・アルデヒド・ケトン・カルボン酸・エステル",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "アルコール",
+      "アルデヒド",
+      "ケトン",
+      "カルボン酸",
+      "エステル"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_b_kagaku.pdf",
+    "pages": [
+      "shinshu2023_kouki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2023_kouki_q4",
+    "bookletId": "shinshu2023_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2023年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2023,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "セルロース・多糖・レーヨン・合成高分子",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "セルロース",
+      "多糖",
+      "レーヨン",
+      "合成高分子"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R5_b_kagaku.pdf",
+    "pages": [
+      "shinshu2023_kouki_p09.svg",
+      "shinshu2023_kouki_p10.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_zenki_q1",
+    "bookletId": "shinshu2024_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "コロイド・透析・浸透圧・ブラウン運動",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "コロイド",
+      "透析",
+      "浸透圧",
+      "ブラウン運動"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_a_kagaku.pdf",
+    "pages": [
+      "shinshu2024_zenki_p03.svg",
+      "shinshu2024_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_zenki_q2",
+    "bookletId": "shinshu2024_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アンモニア合成・化学平衡・平衡移動",
+    "field": "化学平衡・無機化学",
+    "difficulty": "",
+    "tags": [
+      "アンモニア合成",
+      "化学平衡",
+      "平衡移動"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_a_kagaku.pdf",
+    "pages": [
+      "shinshu2024_zenki_p05.svg",
+      "shinshu2024_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_zenki_q3",
+    "bookletId": "shinshu2024_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "メタノール・ホルムアルデヒド・フェノール樹脂・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "メタノール",
+      "ホルムアルデヒド",
+      "フェノール樹脂",
+      "有機反応"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_a_kagaku.pdf",
+    "pages": [
+      "shinshu2024_zenki_p07.svg",
+      "shinshu2024_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_zenki_q4",
+    "bookletId": "shinshu2024_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "デンプン・タンパク質・アミノ酸・高分子化合物",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "デンプン",
+      "タンパク質",
+      "アミノ酸",
+      "高分子化合物"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_a_kagaku.pdf",
+    "pages": [
+      "shinshu2024_zenki_p09.svg",
+      "shinshu2024_zenki_p10.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_kouki_q1",
+    "bookletId": "shinshu2024_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "ハロゲン・酸化還元滴定・過酸化水素",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "ハロゲン",
+      "酸化還元滴定",
+      "過酸化水素"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_b_kagaku.pdf",
+    "pages": [
+      "shinshu2024_kouki_p03.svg",
+      "shinshu2024_kouki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_kouki_q2",
+    "bookletId": "shinshu2024_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "反応速度・加水分解・中和滴定",
+    "field": "反応速度・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "反応速度",
+      "加水分解",
+      "中和滴定"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_b_kagaku.pdf",
+    "pages": [
+      "shinshu2024_kouki_p05.svg",
+      "shinshu2024_kouki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_kouki_q3",
+    "bookletId": "shinshu2024_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "有機化合物の構造決定・銀鏡反応・ヨードホルム反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "銀鏡反応",
+      "ヨードホルム反応"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_b_kagaku.pdf",
+    "pages": [
+      "shinshu2024_kouki_p07.svg"
+    ]
+  },
+  {
+    "id": "shinshu2024_kouki_q4",
+    "bookletId": "shinshu2024_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "合成高分子・合成繊維・ナイロン・ビニロン",
+    "field": "高分子化学",
+    "difficulty": "",
+    "tags": [
+      "合成高分子",
+      "合成繊維",
+      "ナイロン",
+      "ビニロン"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R6_b_kagaku.pdf",
+    "pages": [
+      "shinshu2024_kouki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_zenki_q1",
+    "bookletId": "shinshu2025_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "結晶・金属結晶・イオン結晶・単位格子",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "結晶",
+      "金属結晶",
+      "イオン結晶",
+      "単位格子"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_a_kagaku.pdf",
+    "pages": [
+      "shinshu2025_zenki_p03.svg",
+      "shinshu2025_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_zenki_q2",
+    "bookletId": "shinshu2025_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "気体の状態方程式・化学平衡・物質量",
+    "field": "物質の状態・気体・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "気体の状態方程式",
+      "化学平衡",
+      "物質量"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_a_kagaku.pdf",
+    "pages": [
+      "shinshu2025_zenki_p05.svg",
+      "shinshu2025_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_zenki_q3",
+    "bookletId": "shinshu2025_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アゾ染料・芳香族化合物・有機反応・分離",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "アゾ染料",
+      "芳香族化合物",
+      "有機反応",
+      "分離"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_a_kagaku.pdf",
+    "pages": [
+      "shinshu2025_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_zenki_q4",
+    "bookletId": "shinshu2025_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "高分子化合物・平均分子量・デンプン・セルロース・アルコール発酵",
+    "field": "高分子化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "高分子化合物",
+      "平均分子量",
+      "デンプン",
+      "セルロース",
+      "アルコール発酵"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_a_kagaku.pdf",
+    "pages": [
+      "shinshu2025_zenki_p08.svg",
+      "shinshu2025_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_kouki_q1",
+    "bookletId": "shinshu2025_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "状態図・二酸化炭素・物質の三態・蒸気圧",
+    "field": "物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "状態図",
+      "二酸化炭素",
+      "物質の三態",
+      "蒸気圧"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_b_kagaku.pdf",
+    "pages": [
+      "shinshu2025_kouki_p03.svg",
+      "shinshu2025_kouki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_kouki_q2",
+    "bookletId": "shinshu2025_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "凝固点降下・モル濃度・電解質・希薄溶液",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "凝固点降下",
+      "モル濃度",
+      "電解質",
+      "希薄溶液"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_b_kagaku.pdf",
+    "pages": [
+      "shinshu2025_kouki_p05.svg",
+      "shinshu2025_kouki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_kouki_q3",
+    "bookletId": "shinshu2025_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "有機化合物の構造決定・燃焼分析・異性体・官能基",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "燃焼分析",
+      "異性体",
+      "官能基"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_b_kagaku.pdf",
+    "pages": [
+      "shinshu2025_kouki_p07.svg",
+      "shinshu2025_kouki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2025_kouki_q4",
+    "bookletId": "shinshu2025_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "イオン交換樹脂・機能性高分子・水処理・電気分解",
+    "field": "高分子化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "イオン交換樹脂",
+      "機能性高分子",
+      "水処理",
+      "電気分解"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/common/images/index/R7_b_kagaku.pdf",
+    "pages": [
+      "shinshu2025_kouki_p09.svg",
+      "shinshu2025_kouki_p10.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_zenki_q1",
+    "bookletId": "shinshu2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "金属結合・結晶構造・単位格子・電子配置",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "金属結合",
+      "結晶構造",
+      "単位格子",
+      "電子配置"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_a_kagaku.pdf",
+    "pages": [
+      "shinshu2026_zenki_p03.svg",
+      "shinshu2026_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_zenki_q2",
+    "bookletId": "shinshu2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "電気分解・電極反応・電気量",
+    "field": "酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "電気分解",
+      "電極反応",
+      "電気量"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_a_kagaku.pdf",
+    "pages": [
+      "shinshu2026_zenki_p05.svg",
+      "shinshu2026_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_zenki_q3",
+    "bookletId": "shinshu2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "カルボン酸・油脂・脂肪酸・エステル・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "カルボン酸",
+      "油脂",
+      "脂肪酸",
+      "エステル",
+      "有機反応"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_a_kagaku.pdf",
+    "pages": [
+      "shinshu2026_zenki_p07.svg",
+      "shinshu2026_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_zenki_q4",
+    "bookletId": "shinshu2026_zenki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "高分子化合物・合成樹脂・フェノール樹脂・合成繊維",
+    "field": "高分子化学",
+    "difficulty": "",
+    "tags": [
+      "高分子化合物",
+      "合成樹脂",
+      "フェノール樹脂",
+      "合成繊維"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_a_kagaku.pdf",
+    "pages": [
+      "shinshu2026_zenki_p09.svg",
+      "shinshu2026_zenki_p10.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_kouki_q1",
+    "bookletId": "shinshu2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "イオン化エネルギー・電子配置・典型元素・結晶構造",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "イオン化エネルギー",
+      "電子配置",
+      "典型元素",
+      "結晶構造"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_b_kagaku.pdf",
+    "pages": [
+      "shinshu2026_kouki_p03.svg",
+      "shinshu2026_kouki_p04.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_kouki_q2",
+    "bookletId": "shinshu2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "反応速度・化学平衡・平衡定数・触媒",
+    "field": "反応速度・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "反応速度",
+      "化学平衡",
+      "平衡定数",
+      "触媒"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_b_kagaku.pdf",
+    "pages": [
+      "shinshu2026_kouki_p05.svg",
+      "shinshu2026_kouki_p06.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_kouki_q3",
+    "bookletId": "shinshu2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・アルキルベンゼン・構造異性体・構造決定",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "アルキルベンゼン",
+      "構造異性体",
+      "構造決定"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_b_kagaku.pdf",
+    "pages": [
+      "shinshu2026_kouki_p07.svg",
+      "shinshu2026_kouki_p08.svg"
+    ]
+  },
+  {
+    "id": "shinshu2026_kouki_q4",
+    "bookletId": "shinshu2026_kouki",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 信州大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "信州大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "工学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "糖類・単糖・グルコース・フルクトース・異性体",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "単糖",
+      "グルコース",
+      "フルクトース",
+      "異性体"
+    ],
+    "url": "https://www.shinshu-u.ac.jp/faculty/engineering/admission/undergraduate/",
+    "pdf": "https://www.shinshu-u.ac.jp/faculty/engineering/2026/04/21/R8_b_kagaku.pdf",
+    "pages": [
+      "shinshu2026_kouki_p09.svg",
+      "shinshu2026_kouki_p10.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yss_q1",
+    "bookletId": "toyaku2024_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（AO）",
+    "format": "記述式",
+    "content": "結合の極性・酸化数",
+    "field": "物質の構成・化学結合・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "結合の極性",
+      "酸化数"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yss_01.pdf",
+    "pages": [
+      "toyaku2024_yss_p02.svg",
+      "toyaku2024_yss_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yss_q2",
+    "bookletId": "toyaku2024_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（AO）",
+    "format": "記述式",
+    "content": "濃度とpH・酸化還元滴定",
+    "field": "酸と塩基・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "濃度とpH",
+      "酸化還元滴定"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yss_01.pdf",
+    "pages": [
+      "toyaku2024_yss_p04.svg",
+      "toyaku2024_yss_p05.svg",
+      "toyaku2024_yss_p06.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yss_q3",
+    "bookletId": "toyaku2024_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（AO）",
+    "format": "記述式",
+    "content": "熱化学・気体の化学平衡",
+    "field": "化学反応と熱・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "熱化学",
+      "気体の化学平衡"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yss_01.pdf",
+    "pages": [
+      "toyaku2024_yss_p08.svg",
+      "toyaku2024_yss_p09.svg",
+      "toyaku2024_yss_p10.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yss_q4",
+    "bookletId": "toyaku2024_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（AO）",
+    "format": "記述式",
+    "content": "有機異性体・芳香族・油脂",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "芳香族",
+      "油脂"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yss_01.pdf",
+    "pages": [
+      "toyaku2024_yss_p12.svg",
+      "toyaku2024_yss_p13.svg",
+      "toyaku2024_yss_p14.svg",
+      "toyaku2024_yss_p15.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_y_q1",
+    "bookletId": "toyaku2024_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "物質の状態・酸化数・亜鉛",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "物質の状態",
+      "酸化数",
+      "亜鉛"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_y_01.pdf",
+    "pages": [
+      "toyaku2024_y_p02.svg",
+      "toyaku2024_y_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_y_q2",
+    "bookletId": "toyaku2024_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "濃度・電気分解・溶解度積",
+    "field": "物質量・溶液・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "濃度",
+      "電気分解",
+      "溶解度積"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_y_01.pdf",
+    "pages": [
+      "toyaku2024_y_p04.svg",
+      "toyaku2024_y_p05.svg",
+      "toyaku2024_y_p06.svg",
+      "toyaku2024_y_p07.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_y_q3",
+    "bookletId": "toyaku2024_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "化学平衡・結晶格子・気体",
+    "field": "化学平衡・物質の状態・気体・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "化学平衡",
+      "結晶格子",
+      "気体"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_y_01.pdf",
+    "pages": [
+      "toyaku2024_y_p08.svg",
+      "toyaku2024_y_p09.svg",
+      "toyaku2024_y_p10.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_y_q4",
+    "bookletId": "toyaku2024_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2024年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "有機異性体・元素分析・エステル・サリチル酸",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "元素分析",
+      "エステル",
+      "サリチル酸",
+      "アセチルサリチル酸"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_y_01.pdf",
+    "pages": [
+      "toyaku2024_y_p12.svg",
+      "toyaku2024_y_p13.svg",
+      "toyaku2024_y_p14.svg",
+      "toyaku2024_y_p15.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yb_q1",
+    "bookletId": "toyaku2024_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "純物質・酸化物・金属イオン",
+    "field": "無機化学",
+    "difficulty": "",
+    "tags": [
+      "純物質",
+      "酸化物",
+      "金属イオン"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yb_02.pdf",
+    "pages": [
+      "toyaku2024_yb_p02.svg",
+      "toyaku2024_yb_p03.svg",
+      "toyaku2024_yb_p04.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yb_q2",
+    "bookletId": "toyaku2024_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "pHと中和滴定・気体",
+    "field": "酸と塩基・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "pHと中和滴定",
+      "気体"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yb_02.pdf",
+    "pages": [
+      "toyaku2024_yb_p06.svg",
+      "toyaku2024_yb_p07.svg",
+      "toyaku2024_yb_p08.svg",
+      "toyaku2024_yb_p09.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yb_q3",
+    "bookletId": "toyaku2024_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "化学平衡・気体",
+    "field": "化学平衡・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "化学平衡",
+      "気体"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yb_02.pdf",
+    "pages": [
+      "toyaku2024_yb_p10.svg",
+      "toyaku2024_yb_p11.svg",
+      "toyaku2024_yb_p12.svg",
+      "toyaku2024_yb_p13.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yb_q4",
+    "bookletId": "toyaku2024_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "有機化合物の構造決定・芳香族・医薬品",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "芳香族",
+      "医薬品"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yb_02.pdf",
+    "pages": [
+      "toyaku2024_yb_p14.svg",
+      "toyaku2024_yb_p15.svg",
+      "toyaku2024_yb_p16.svg",
+      "toyaku2024_yb_p17.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_yb_q5",
+    "bookletId": "toyaku2024_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "アミノ酸・イオン交換樹脂",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "アミノ酸",
+      "イオン交換樹脂"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_yb_02.pdf",
+    "pages": [
+      "toyaku2024_yb_p18.svg",
+      "toyaku2024_yb_p19.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_t_q1",
+    "bookletId": "toyaku2024_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "元素・イオン結晶・アルミニウム",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "元素",
+      "イオン結晶",
+      "アルミニウム"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_t_01.pdf",
+    "pages": [
+      "toyaku2024_t_p02.svg",
+      "toyaku2024_t_p03.svg",
+      "toyaku2024_t_p04.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_t_q2",
+    "bookletId": "toyaku2024_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "濃度・溶解度積・電気分解",
+    "field": "物質量・溶液・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "濃度",
+      "溶解度積",
+      "電気分解"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_t_01.pdf",
+    "pages": [
+      "toyaku2024_t_p05.svg",
+      "toyaku2024_t_p06.svg",
+      "toyaku2024_t_p07.svg",
+      "toyaku2024_t_p08.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_t_q3",
+    "bookletId": "toyaku2024_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "混合気体・化学平衡",
+    "field": "物質の状態・気体・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "混合気体",
+      "化学平衡"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_t_01.pdf",
+    "pages": [
+      "toyaku2024_t_p09.svg",
+      "toyaku2024_t_p10.svg",
+      "toyaku2024_t_p11.svg",
+      "toyaku2024_t_p12.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_t_q4",
+    "bookletId": "toyaku2024_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "有機異性体・付加反応・エステル",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "付加反応",
+      "エステル"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_t_01.pdf",
+    "pages": [
+      "toyaku2024_t_p13.svg",
+      "toyaku2024_t_p14.svg",
+      "toyaku2024_t_p15.svg",
+      "toyaku2024_t_p16.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_t_q5",
+    "bookletId": "toyaku2024_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2024年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "二糖類・油脂",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "二糖類",
+      "油脂"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_t_01.pdf",
+    "pages": [
+      "toyaku2024_t_p17.svg",
+      "toyaku2024_t_p18.svg",
+      "toyaku2024_t_p19.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_sb_q1",
+    "bookletId": "toyaku2024_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2024年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "化学結合・酸と塩基",
+    "field": "物質の構成・化学結合・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "化学結合",
+      "酸と塩基"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_sb_03.pdf",
+    "pages": [
+      "toyaku2024_sb_p02.svg",
+      "toyaku2024_sb_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_sb_q2",
+    "bookletId": "toyaku2024_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2024年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "中和滴定・シュウ酸・食酢",
+    "field": "酸と塩基・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "中和滴定",
+      "シュウ酸",
+      "食酢"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_sb_03.pdf",
+    "pages": [
+      "toyaku2024_sb_p04.svg",
+      "toyaku2024_sb_p05.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_sb_q3",
+    "bookletId": "toyaku2024_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2024年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "熱化学方程式・反応熱・結合エネルギー",
+    "field": "化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "熱化学方程式",
+      "反応熱",
+      "結合エネルギー"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_sb_03.pdf",
+    "pages": [
+      "toyaku2024_sb_p06.svg",
+      "toyaku2024_sb_p07.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_sb_q4",
+    "bookletId": "toyaku2024_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2024年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "有機異性体・構造決定",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "構造決定"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_sb_03.pdf",
+    "pages": [
+      "toyaku2024_sb_p08.svg",
+      "toyaku2024_sb_p09.svg"
+    ]
+  },
+  {
+    "id": "toyaku2024_sb_q5",
+    "bookletId": "toyaku2024_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2024年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2024,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "糖類・油脂・けん化価",
+    "field": "天然有機化学・有機化学",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "油脂",
+      "けん化価"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2024_sb_03.pdf",
+    "pages": [
+      "toyaku2024_sb_p10.svg",
+      "toyaku2024_sb_p11.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yss_q1",
+    "bookletId": "toyaku2025_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜",
+    "format": "記述式",
+    "content": "溶解性・物質量・酸と塩基",
+    "field": "物質量・溶液・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "溶解性",
+      "物質量",
+      "酸と塩基"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yss_01.pdf",
+    "pages": [
+      "toyaku2025_yss_p02.svg",
+      "toyaku2025_yss_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yss_q2",
+    "bookletId": "toyaku2025_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜",
+    "format": "記述式",
+    "content": "濃度とpH・酸化還元滴定",
+    "field": "酸と塩基・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "濃度とpH",
+      "酸化還元滴定"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yss_01.pdf",
+    "pages": [
+      "toyaku2025_yss_p04.svg",
+      "toyaku2025_yss_p05.svg",
+      "toyaku2025_yss_p06.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yss_q3",
+    "bookletId": "toyaku2025_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜",
+    "format": "記述式",
+    "content": "物質の三態・気体",
+    "field": "物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "物質の三態",
+      "気体"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yss_01.pdf",
+    "pages": [
+      "toyaku2025_yss_p08.svg",
+      "toyaku2025_yss_p09.svg",
+      "toyaku2025_yss_p10.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yss_q4",
+    "bookletId": "toyaku2025_yss",
+    "bookletNumber": "基礎力確認試験（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 基礎力確認試験（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜",
+    "format": "記述式",
+    "content": "有機異性体・アニリン・アセチルサリチル酸",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "アニリン",
+      "アセチルサリチル酸"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yss_01.pdf",
+    "pages": [
+      "toyaku2025_yss_p12.svg",
+      "toyaku2025_yss_p13.svg",
+      "toyaku2025_yss_p14.svg",
+      "toyaku2025_yss_p15.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_y_q1",
+    "bookletId": "toyaku2025_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "原子構造・気体・錯イオン",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "原子構造",
+      "気体",
+      "錯イオン"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_y_01.pdf",
+    "pages": [
+      "toyaku2025_y_p02.svg",
+      "toyaku2025_y_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_y_q2",
+    "bookletId": "toyaku2025_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "中和滴定・硫化物沈殿",
+    "field": "酸と塩基・無機化学",
+    "difficulty": "",
+    "tags": [
+      "中和滴定",
+      "硫化物沈殿"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_y_01.pdf",
+    "pages": [
+      "toyaku2025_y_p04.svg",
+      "toyaku2025_y_p05.svg",
+      "toyaku2025_y_p06.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_y_q3",
+    "bookletId": "toyaku2025_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "化学平衡・気体の溶解度",
+    "field": "化学平衡・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "化学平衡",
+      "気体の溶解度"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_y_01.pdf",
+    "pages": [
+      "toyaku2025_y_p08.svg",
+      "toyaku2025_y_p09.svg",
+      "toyaku2025_y_p10.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_y_q4",
+    "bookletId": "toyaku2025_y",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2025年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "有機異性体・構造決定",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "構造決定"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_y_01.pdf",
+    "pages": [
+      "toyaku2025_y_p12.svg",
+      "toyaku2025_y_p13.svg",
+      "toyaku2025_y_p14.svg",
+      "toyaku2025_y_p15.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yb_q1",
+    "bookletId": "toyaku2025_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "単体・酸化物・塩素",
+    "field": "無機化学・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "単体",
+      "酸化物",
+      "塩素"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yb_02.pdf",
+    "pages": [
+      "toyaku2025_yb_p02.svg",
+      "toyaku2025_yb_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yb_q2",
+    "bookletId": "toyaku2025_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "電気分解・難溶性塩の溶解平衡",
+    "field": "酸化還元・電気化学・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "電気分解",
+      "難溶性塩の溶解平衡"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yb_02.pdf",
+    "pages": [
+      "toyaku2025_yb_p04.svg",
+      "toyaku2025_yb_p05.svg",
+      "toyaku2025_yb_p06.svg",
+      "toyaku2025_yb_p07.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yb_q3",
+    "bookletId": "toyaku2025_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "濃度・気体・溶解度曲線",
+    "field": "物質量・溶液・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "濃度",
+      "気体",
+      "溶解度曲線"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yb_02.pdf",
+    "pages": [
+      "toyaku2025_yb_p08.svg",
+      "toyaku2025_yb_p09.svg",
+      "toyaku2025_yb_p10.svg",
+      "toyaku2025_yb_p11.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yb_q4",
+    "bookletId": "toyaku2025_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "有機反応経路・芳香族・PET・混合物分離",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機反応経路",
+      "芳香族",
+      "PET",
+      "混合物分離"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yb_02.pdf",
+    "pages": [
+      "toyaku2025_yb_p12.svg",
+      "toyaku2025_yb_p13.svg",
+      "toyaku2025_yb_p14.svg",
+      "toyaku2025_yb_p15.svg",
+      "toyaku2025_yb_p16.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_yb_q5",
+    "bookletId": "toyaku2025_yb",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "多糖・合成高分子",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "多糖",
+      "合成高分子"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_yb_02.pdf",
+    "pages": [
+      "toyaku2025_yb_p18.svg",
+      "toyaku2025_yb_p19.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_t_q1",
+    "bookletId": "toyaku2025_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "原子構造・気体・実験操作",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "原子構造",
+      "気体",
+      "実験操作"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_t_01.pdf",
+    "pages": [
+      "toyaku2025_t_p02.svg",
+      "toyaku2025_t_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_t_q2",
+    "bookletId": "toyaku2025_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "濃度とpH・鉛蓄電池",
+    "field": "物質量・溶液・酸と塩基・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "濃度とpH",
+      "鉛蓄電池"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_t_01.pdf",
+    "pages": [
+      "toyaku2025_t_p04.svg",
+      "toyaku2025_t_p05.svg",
+      "toyaku2025_t_p06.svg",
+      "toyaku2025_t_p07.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_t_q3",
+    "bookletId": "toyaku2025_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "スクロース加水分解の反応速度・気体・放射壊変",
+    "field": "反応速度・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "スクロース加水分解の反応速度",
+      "気体",
+      "放射壊変"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_t_01.pdf",
+    "pages": [
+      "toyaku2025_t_p08.svg",
+      "toyaku2025_t_p09.svg",
+      "toyaku2025_t_p10.svg",
+      "toyaku2025_t_p11.svg",
+      "toyaku2025_t_p12.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_t_q4",
+    "bookletId": "toyaku2025_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "有機異性体・医薬品合成・ミルセン",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機異性体",
+      "医薬品合成",
+      "ミルセン"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_t_01.pdf",
+    "pages": [
+      "toyaku2025_t_p14.svg",
+      "toyaku2025_t_p15.svg",
+      "toyaku2025_t_p16.svg",
+      "toyaku2025_t_p17.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_t_q5",
+    "bookletId": "toyaku2025_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "天然ゴム・タンパク質",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "天然ゴム",
+      "タンパク質"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_t_01.pdf",
+    "pages": [
+      "toyaku2025_t_p18.svg",
+      "toyaku2025_t_p19.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_sb_q1",
+    "bookletId": "toyaku2025_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2025年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "純物質・分離・分子の形・化学結合",
+    "field": "無機化学・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "純物質",
+      "分離",
+      "分子の形",
+      "化学結合"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_sb_03.pdf",
+    "pages": [
+      "toyaku2025_sb_p02.svg",
+      "toyaku2025_sb_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_sb_q2",
+    "bookletId": "toyaku2025_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2025年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "炭化水素の燃焼・元素分析・反応熱",
+    "field": "化学反応と熱・有機化学",
+    "difficulty": "",
+    "tags": [
+      "炭化水素の燃焼",
+      "元素分析",
+      "反応熱"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_sb_03.pdf",
+    "pages": [
+      "toyaku2025_sb_p04.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_sb_q3",
+    "bookletId": "toyaku2025_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2025年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "反応速度・化学平衡・溶解平衡・電離",
+    "field": "反応速度・化学平衡・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "反応速度",
+      "化学平衡",
+      "溶解平衡",
+      "電離"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_sb_03.pdf",
+    "pages": [
+      "toyaku2025_sb_p05.svg",
+      "toyaku2025_sb_p06.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_sb_q4",
+    "bookletId": "toyaku2025_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2025年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "有機反応経路・アセチルサリチル酸・官能基",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機反応経路",
+      "アセチルサリチル酸",
+      "官能基"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_sb_03.pdf",
+    "pages": [
+      "toyaku2025_sb_p07.svg",
+      "toyaku2025_sb_p08.svg"
+    ]
+  },
+  {
+    "id": "toyaku2025_sb_q5",
+    "bookletId": "toyaku2025_sb",
+    "bookletNumber": "選択問題 化学",
+    "bookletLabel": "2025年度 東京薬科大学 選択問題 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2025,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "生命科学部",
+    "schedule": "一般B方式",
+    "format": "マーク式",
+    "content": "糖類・アミノ酸・ペプチド",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "アミノ酸",
+      "ペプチド"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/pdf/2025_sb_03.pdf",
+    "pages": [
+      "toyaku2025_sb_p09.svg",
+      "toyaku2025_sb_p10.svg",
+      "toyaku2025_sb_p11.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r01_q1",
+    "bookletId": "toyaku2026_r01",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（専願制）・総合型選抜[地域枠選抜]（専願制）",
+    "format": "記述式",
+    "content": "純物質・典型元素・コロイド・硫黄",
+    "field": "無機化学・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "純物質",
+      "典型元素",
+      "コロイド",
+      "硫黄"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR01_che.pdf",
+    "pages": [
+      "toyaku2026_r01_p02.svg",
+      "toyaku2026_r01_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r01_q2",
+    "bookletId": "toyaku2026_r01",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（専願制）・総合型選抜[地域枠選抜]（専願制）",
+    "format": "記述式",
+    "content": "沈殿生成・pH・乾電池",
+    "field": "物質量・溶液・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "沈殿生成",
+      "pH",
+      "乾電池"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR01_che.pdf",
+    "pages": [
+      "toyaku2026_r01_p04.svg",
+      "toyaku2026_r01_p05.svg",
+      "toyaku2026_r01_p06.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r01_q3",
+    "bookletId": "toyaku2026_r01",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（専願制）・総合型選抜[地域枠選抜]（専願制）",
+    "format": "記述式",
+    "content": "実験操作・凝固点降下・化学平衡・実在気体",
+    "field": "物質の状態・気体・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "実験操作",
+      "凝固点降下",
+      "化学平衡",
+      "実在気体"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR01_che.pdf",
+    "pages": [
+      "toyaku2026_r01_p08.svg",
+      "toyaku2026_r01_p09.svg",
+      "toyaku2026_r01_p10.svg",
+      "toyaku2026_r01_p11.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r01_q4",
+    "bookletId": "toyaku2026_r01",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "総合型選抜（専願制）・総合型選抜[地域枠選抜]（専願制）",
+    "format": "記述式",
+    "content": "エーテル異性体・付加反応・エステル・ベンゼンの反応経路・混合物分離",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "エーテル異性体",
+      "付加反応",
+      "エステル",
+      "ベンゼンの反応経路",
+      "混合物分離"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR01_che.pdf",
+    "pages": [
+      "toyaku2026_r01_p12.svg",
+      "toyaku2026_r01_p13.svg",
+      "toyaku2026_r01_p14.svg",
+      "toyaku2026_r01_p15.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r02_q1",
+    "bookletId": "toyaku2026_r02",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "同素体・分子結晶",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "同素体",
+      "分子結晶"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR02_che.pdf",
+    "pages": [
+      "toyaku2026_r02_p02.svg",
+      "toyaku2026_r02_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r02_q2",
+    "bookletId": "toyaku2026_r02",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "アンモニア水溶液・酢酸の電離平衡・過酸化水素の酸化還元滴定",
+    "field": "酸と塩基・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "アンモニア水溶液",
+      "酢酸の電離平衡",
+      "過酸化水素の酸化還元滴定"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR02_che.pdf",
+    "pages": [
+      "toyaku2026_r02_p04.svg",
+      "toyaku2026_r02_p05.svg",
+      "toyaku2026_r02_p06.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r02_q3",
+    "bookletId": "toyaku2026_r02",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "反応速度・化学平衡・浸透圧",
+    "field": "反応速度・化学平衡・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "反応速度",
+      "化学平衡",
+      "浸透圧"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR02_che.pdf",
+    "pages": [
+      "toyaku2026_r02_p08.svg",
+      "toyaku2026_r02_p09.svg",
+      "toyaku2026_r02_p10.svg",
+      "toyaku2026_r02_p11.svg",
+      "toyaku2026_r02_p12.svg",
+      "toyaku2026_r02_p13.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_r02_q4",
+    "bookletId": "toyaku2026_r02",
+    "bookletNumber": "適性能力検査（化学）",
+    "bookletLabel": "2026年度 東京薬科大学 適性能力検査（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "学校推薦型選抜（一般公募制）・社会人特別選抜・帰国生徒特別選抜",
+    "format": "記述式",
+    "content": "ベンゼン異性体・アルケン・エステル・油脂",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "ベンゼン異性体",
+      "アルケン",
+      "エステル",
+      "油脂"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyR02_che.pdf",
+    "pages": [
+      "toyaku2026_r02_p14.svg",
+      "toyaku2026_r02_p15.svg",
+      "toyaku2026_r02_p16.svg",
+      "toyaku2026_r02_p17.svg",
+      "toyaku2026_r02_p18.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_b_q1",
+    "bookletId": "toyaku2026_b",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "分子の形・イオン半径・鉛化合物",
+    "field": "物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "分子の形",
+      "イオン半径",
+      "鉛化合物"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyB_che.pdf",
+    "pages": [
+      "toyaku2026_b_p02.svg",
+      "toyaku2026_b_p03.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_b_q2",
+    "bookletId": "toyaku2026_b",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "濃度・酸化還元滴定・銅の電解精錬",
+    "field": "物質量・溶液・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "濃度",
+      "酸化還元滴定",
+      "銅の電解精錬"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyB_che.pdf",
+    "pages": [
+      "toyaku2026_b_p04.svg",
+      "toyaku2026_b_p05.svg",
+      "toyaku2026_b_p06.svg",
+      "toyaku2026_b_p07.svg",
+      "toyaku2026_b_p08.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_b_q3",
+    "bookletId": "toyaku2026_b",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "反応エンタルピー・ヘスの法則・化学発光",
+    "field": "化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "反応エンタルピー",
+      "ヘスの法則",
+      "化学発光"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyB_che.pdf",
+    "pages": [
+      "toyaku2026_b_p10.svg",
+      "toyaku2026_b_p11.svg",
+      "toyaku2026_b_p12.svg",
+      "toyaku2026_b_p13.svg",
+      "toyaku2026_b_p14.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_b_q4",
+    "bookletId": "toyaku2026_b",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "ケトン異性体・オゾン分解・混合気体",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "ケトン異性体",
+      "オゾン分解",
+      "混合気体"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyB_che.pdf",
+    "pages": [
+      "toyaku2026_b_p16.svg",
+      "toyaku2026_b_p17.svg",
+      "toyaku2026_b_p18.svg",
+      "toyaku2026_b_p19.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_b_q5",
+    "bookletId": "toyaku2026_b",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "薬学部",
+    "schedule": "B方式",
+    "format": "マーク式",
+    "content": "ポリ酢酸ビニル・糖・ペプチド",
+    "field": "高分子化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "ポリ酢酸ビニル",
+      "糖",
+      "ペプチド"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_pharmacyB_che.pdf",
+    "pages": [
+      "toyaku2026_b_p20.svg",
+      "toyaku2026_b_p21.svg",
+      "toyaku2026_b_p22.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_t_q1",
+    "bookletId": "toyaku2026_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "物質の状態・電子配置・アルミニウム・酸化物",
+    "field": "物質の状態・気体・物質の構成・化学結合・無機化学",
+    "difficulty": "",
+    "tags": [
+      "物質の状態",
+      "電子配置",
+      "アルミニウム",
+      "酸化物"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_T_che.pdf",
+    "pages": [
+      "toyaku2026_t_p02.svg",
+      "toyaku2026_t_p03.svg",
+      "toyaku2026_t_p04.svg",
+      "toyaku2026_t_p05.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_t_q2",
+    "bookletId": "toyaku2026_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "pH・溶解度積・酸化還元滴定・電気分解",
+    "field": "酸と塩基・物質量・溶液・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "pH",
+      "溶解度積",
+      "酸化還元滴定",
+      "電気分解"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_T_che.pdf",
+    "pages": [
+      "toyaku2026_t_p06.svg",
+      "toyaku2026_t_p07.svg",
+      "toyaku2026_t_p08.svg",
+      "toyaku2026_t_p09.svg",
+      "toyaku2026_t_p10.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_t_q3",
+    "bookletId": "toyaku2026_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "凝固点降下・気体・反応エンタルピー",
+    "field": "物質量・溶液・物質の状態・気体・化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "凝固点降下",
+      "気体",
+      "反応エンタルピー"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_T_che.pdf",
+    "pages": [
+      "toyaku2026_t_p11.svg",
+      "toyaku2026_t_p12.svg",
+      "toyaku2026_t_p13.svg",
+      "toyaku2026_t_p14.svg",
+      "toyaku2026_t_p15.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_t_q4",
+    "bookletId": "toyaku2026_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "環状エーテル・ハロゲン・芳香族エステル・界面活性剤・油脂",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "環状エーテル",
+      "ハロゲン",
+      "芳香族エステル",
+      "界面活性剤",
+      "油脂"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_T_che.pdf",
+    "pages": [
+      "toyaku2026_t_p16.svg",
+      "toyaku2026_t_p17.svg",
+      "toyaku2026_t_p18.svg",
+      "toyaku2026_t_p19.svg",
+      "toyaku2026_t_p20.svg"
+    ]
+  },
+  {
+    "id": "toyaku2026_t_q5",
+    "bookletId": "toyaku2026_t",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 東京薬科大学 化学",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2026,
+    "university": "東京薬科大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "薬学部・生命科学部",
+    "schedule": "T方式",
+    "format": "マーク式",
+    "content": "核酸・合成高分子",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "核酸",
+      "合成高分子"
+    ],
+    "url": "https://www.toyaku.ac.jp/examinee/admissions/data/past-questions/",
+    "pdf": "https://www.toyaku.ac.jp/examinee/pdf/2026_T_che.pdf",
+    "pages": [
+      "toyaku2026_t_p21.svg",
+      "toyaku2026_t_p22.svg",
+      "toyaku2026_t_p23.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a1_q1",
+    "bookletId": "kurume2025_zenki_a1",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "電子式・共有結合・分子間力・化学結合",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "電子式",
+      "共有結合",
+      "分子間力",
+      "化学結合"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_1d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a1_p02_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a1_q2",
+    "bookletId": "kurume2025_zenki_a1",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "溶液の調製・モル濃度・質量パーセント濃度・器具",
+    "field": "物質量・溶液・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "溶液の調製",
+      "モル濃度",
+      "質量パーセント濃度",
+      "器具"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_1d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a1_p02_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a1_q3",
+    "bookletId": "kurume2025_zenki_a1",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "イオン化傾向・電池・起電力・電極反応",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "イオン化傾向",
+      "電池",
+      "起電力",
+      "電極反応"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_1d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a1_p03.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a2_q1",
+    "bookletId": "kurume2025_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "物質量・モル質量・アボガドロ定数・平均式量",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "物質量",
+      "モル質量",
+      "アボガドロ定数",
+      "平均式量"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a2_p02_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a2_q2",
+    "bookletId": "kurume2025_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "酸と塩基の価数・電離式・中和反応",
+    "field": "酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "酸と塩基の価数",
+      "電離式",
+      "中和反応"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a2_p02_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a2_q3",
+    "bookletId": "kurume2025_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "酸化還元反応・酸化数・半反応式",
+    "field": "酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "酸化還元反応",
+      "酸化数",
+      "半反応式"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a2_p02_s3.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_zenki_a2_q4",
+    "bookletId": "kurume2025_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第4問",
+    "questionLabel": "【4】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "炭酸カルシウム・化学反応式・二酸化炭素・実験考察",
+    "field": "無機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "炭酸カルシウム",
+      "化学反応式",
+      "二酸化炭素",
+      "実験考察"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2025_zenki_a2_p03.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_chuki_a3_q1",
+    "bookletId": "kurume2025_chuki_a3",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "中期",
+    "format": "記述式",
+    "content": "化学結合・結晶・蒸発・酸化還元・正誤問題",
+    "field": "物質の構成・化学結合・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "化学結合",
+      "結晶",
+      "蒸発",
+      "酸化還元",
+      "正誤問題"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_mid_chem_que.pdf",
+    "pages": [
+      "kurume2025_chuki_a3_p02_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_chuki_a3_q2",
+    "bookletId": "kurume2025_chuki_a3",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "中期",
+    "format": "記述式",
+    "content": "水の密度・モル質量・物質量・分子数",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "水の密度",
+      "モル質量",
+      "物質量",
+      "分子数"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_mid_chem_que.pdf",
+    "pages": [
+      "kurume2025_chuki_a3_p02_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_chuki_a3_q3",
+    "bookletId": "kurume2025_chuki_a3",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "中期",
+    "format": "記述式",
+    "content": "炭酸水素ナトリウム・カルメ焼き・二酸化炭素・実験考察",
+    "field": "無機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "炭酸水素ナトリウム",
+      "カルメ焼き",
+      "二酸化炭素",
+      "実験考察"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_mid_chem_que.pdf",
+    "pages": [
+      "kurume2025_chuki_a3_p03.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_kouki_a4_q1",
+    "bookletId": "kurume2025_kouki_a4",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "後期",
+    "format": "記述式",
+    "content": "酸と塩基・同素体・分子の形・金属の反応",
+    "field": "物質の構成・化学結合・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "酸と塩基",
+      "同素体",
+      "分子の形",
+      "金属の反応"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_lat_chem_que.pdf",
+    "pages": [
+      "kurume2025_kouki_a4_p02_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_kouki_a4_q2",
+    "bookletId": "kurume2025_kouki_a4",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "後期",
+    "format": "記述式",
+    "content": "スクロース・分子量・物質量・モル濃度・質量パーセント濃度",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "スクロース",
+      "分子量",
+      "物質量",
+      "モル濃度",
+      "質量パーセント濃度"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_lat_chem_que.pdf",
+    "pages": [
+      "kurume2025_kouki_a4_p02_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2025_kouki_a4_q3",
+    "bookletId": "kurume2025_kouki_a4",
+    "bookletNumber": "化学",
+    "bookletLabel": "2025年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "後期",
+    "format": "記述式",
+    "content": "酸と塩基の強弱・中和滴定・指示薬・電離",
+    "field": "酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "酸と塩基の強弱",
+      "中和滴定",
+      "指示薬",
+      "電離"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2025/25_ippan_lat_chem_que.pdf",
+    "pages": [
+      "kurume2025_kouki_a4_p03.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_zenki_a1_q1",
+    "bookletId": "kurume2026_zenki_a1",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "水の電気分解・電気量・電極反応",
+    "field": "酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "水の電気分解",
+      "電気量",
+      "電極反応"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_ft_1d_chem_que.pdf",
+    "pages": [
+      "kurume2026_zenki_a1_p02.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_zenki_a1_q2",
+    "bookletId": "kurume2026_zenki_a1",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "沸点・絶対温度・コロイド・理想気体・水素結合・結晶",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "沸点",
+      "絶対温度",
+      "コロイド",
+      "理想気体",
+      "水素結合",
+      "結晶"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_ft_1d_chem_que.pdf",
+    "pages": [
+      "kurume2026_zenki_a1_p03_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_zenki_a1_q3",
+    "bookletId": "kurume2026_zenki_a1",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "塩の加水分解・pH・電離式・水和物・反応熱",
+    "field": "酸と塩基・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "塩の加水分解",
+      "pH",
+      "電離式",
+      "水和物",
+      "反応熱"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_ft_1d_chem_que.pdf",
+    "pages": [
+      "kurume2026_zenki_a1_p03_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_zenki_a2_q1",
+    "bookletId": "kurume2026_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "酸化数・酸化還元反応・過酸化水素",
+    "field": "酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "酸化数",
+      "酸化還元反応",
+      "過酸化水素"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2026_zenki_a2_p02_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_zenki_a2_q2",
+    "bookletId": "kurume2026_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "メタンの燃焼・反応熱・合成メタン・二酸化炭素",
+    "field": "化学反応と熱・無機化学",
+    "difficulty": "",
+    "tags": [
+      "メタンの燃焼",
+      "反応熱",
+      "合成メタン",
+      "二酸化炭素"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2026_zenki_a2_p02_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_zenki_a2_q3",
+    "bookletId": "kurume2026_zenki_a2",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "前期",
+    "format": "記述式",
+    "content": "アンモニアの発生・噴水実験・上方置換・気体の性質",
+    "field": "無機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "アンモニアの発生",
+      "噴水実験",
+      "上方置換",
+      "気体の性質"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_ft_2d_chem_que.pdf",
+    "pages": [
+      "kurume2026_zenki_a2_p03.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_chuki_a3_q1",
+    "bookletId": "kurume2026_chuki_a3",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "中期",
+    "format": "記述式",
+    "content": "電池・ボルタ電池・ダニエル電池・電極反応・起電力",
+    "field": "酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "電池",
+      "ボルタ電池",
+      "ダニエル電池",
+      "電極反応",
+      "起電力"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_mid_chem_que.pdf",
+    "pages": [
+      "kurume2026_chuki_a3_p02.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_chuki_a3_q2",
+    "bookletId": "kurume2026_chuki_a3",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "中期",
+    "format": "記述式",
+    "content": "水のイオン積・pH・中和・水酸化ナトリウム",
+    "field": "酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "水のイオン積",
+      "pH",
+      "中和",
+      "水酸化ナトリウム"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_mid_chem_que.pdf",
+    "pages": [
+      "kurume2026_chuki_a3_p03_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_chuki_a3_q3",
+    "bookletId": "kurume2026_chuki_a3",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "中期",
+    "format": "記述式",
+    "content": "官能基・カルボン酸・アルデヒド・エステル・ベンゼン",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "官能基",
+      "カルボン酸",
+      "アルデヒド",
+      "エステル",
+      "ベンゼン"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_mid_chem_que.pdf",
+    "pages": [
+      "kurume2026_chuki_a3_p03_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_kouki_a4_q1",
+    "bookletId": "kurume2026_kouki_a4",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第1問",
+    "questionLabel": "【1】",
+    "faculty": "工学部",
+    "schedule": "後期",
+    "format": "記述式",
+    "content": "蒸留・混合物の分離・エタノール・実験操作",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "蒸留",
+      "混合物の分離",
+      "エタノール",
+      "実験操作"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_lat_chem_que.pdf",
+    "pages": [
+      "kurume2026_kouki_a4_p02.svg",
+      "kurume2026_kouki_a4_p03_s1.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_kouki_a4_q2",
+    "bookletId": "kurume2026_kouki_a4",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第2問",
+    "questionLabel": "【2】",
+    "faculty": "工学部",
+    "schedule": "後期",
+    "format": "記述式",
+    "content": "塩酸のpH・中和反応・水酸化ナトリウム・濃度",
+    "field": "酸と塩基・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "塩酸のpH",
+      "中和反応",
+      "水酸化ナトリウム",
+      "濃度"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_lat_chem_que.pdf",
+    "pages": [
+      "kurume2026_kouki_a4_p03_s2.svg"
+    ]
+  },
+  {
+    "id": "kurume2026_kouki_a4_q3",
+    "bookletId": "kurume2026_kouki_a4",
+    "bookletNumber": "化学",
+    "bookletLabel": "2026年度 久留米工業大学 化学",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "久留米工業大学",
+    "number": "第3問",
+    "questionLabel": "【3】",
+    "faculty": "工学部",
+    "schedule": "後期",
+    "format": "記述式",
+    "content": "イオンの大きさ・電子配置・イオン化エネルギー・電子親和力",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "イオンの大きさ",
+      "電子配置",
+      "イオン化エネルギー",
+      "電子親和力"
+    ],
+    "url": "https://www.kurume-it.ac.jp/nyushi/past_question.html",
+    "pdf": "https://www.kurume-it.ac.jp/nyushi/pdf/past_question/2026/26_ippan_lat_chem_que.pdf",
+    "pages": [
+      "kurume2026_kouki_a4_p03_s3.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_zenki_q1",
+    "bookletId": "shizuoka2020_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2020年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "物質の三態・蒸気圧・分子間力・化学結合",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "物質の三態",
+      "蒸気圧",
+      "分子間力",
+      "化学結合"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02zenki/r2.pdf",
+    "pages": [
+      "shizuoka2020_zenki_p02.svg",
+      "shizuoka2020_zenki_p03.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_zenki_q2",
+    "bookletId": "shizuoka2020_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2020年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "化学平衡・四酸化二窒素・平衡定数・反応熱",
+    "field": "化学平衡・化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "化学平衡",
+      "四酸化二窒素",
+      "平衡定数",
+      "反応熱"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02zenki/r2.pdf",
+    "pages": [
+      "shizuoka2020_zenki_p04.svg",
+      "shizuoka2020_zenki_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_zenki_q3",
+    "bookletId": "shizuoka2020_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2020年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "硫黄の同素体・硫化水素・金属イオンの分離",
+    "field": "無機化学",
+    "difficulty": "",
+    "tags": [
+      "硫黄の同素体",
+      "硫化水素",
+      "金属イオンの分離"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02zenki/r2.pdf",
+    "pages": [
+      "shizuoka2020_zenki_p06.svg",
+      "shizuoka2020_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_zenki_q4",
+    "bookletId": "shizuoka2020_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2020年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "有機化合物の構造決定・異性体・芳香族",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "異性体",
+      "芳香族"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02zenki/r2.pdf",
+    "pages": [
+      "shizuoka2020_zenki_p08.svg",
+      "shizuoka2020_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_kouki_rb_q1",
+    "bookletId": "shizuoka2020_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2020年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "周期表・希ガス・電子配置・化学結合",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "周期表",
+      "希ガス",
+      "電子配置",
+      "化学結合"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02kouki/rb.pdf",
+    "pages": [
+      "shizuoka2020_kouki_rb_p02.svg",
+      "shizuoka2020_kouki_rb_p03.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_kouki_rb_q2",
+    "bookletId": "shizuoka2020_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2020年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "pH・酸と塩基・電離平衡・中和",
+    "field": "酸と塩基・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "pH",
+      "酸と塩基",
+      "電離平衡",
+      "中和"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02kouki/rb.pdf",
+    "pages": [
+      "shizuoka2020_kouki_rb_p04.svg",
+      "shizuoka2020_kouki_rb_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_kouki_rb_q3",
+    "bookletId": "shizuoka2020_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2020年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "鉄・銅・金属の製錬・電気分解",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "鉄",
+      "銅",
+      "金属の製錬",
+      "電気分解"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02kouki/rb.pdf",
+    "pages": [
+      "shizuoka2020_kouki_rb_p06.svg",
+      "shizuoka2020_kouki_rb_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2020_kouki_rb_q4",
+    "bookletId": "shizuoka2020_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2020年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2020,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "有機化合物の組成式・構造決定・異性体",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の組成式",
+      "構造決定",
+      "異性体"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r02.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r02kouki/rb.pdf",
+    "pages": [
+      "shizuoka2020_kouki_rb_p08.svg",
+      "shizuoka2020_kouki_rb_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_zenki_q1",
+    "bookletId": "shizuoka2021_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2021年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "溶解性・溶解度・凝固点降下・再結晶",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "溶解性",
+      "溶解度",
+      "凝固点降下",
+      "再結晶"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03zenki/r2.pdf",
+    "pages": [
+      "shizuoka2021_zenki_p02.svg",
+      "shizuoka2021_zenki_p03.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_zenki_q2",
+    "bookletId": "shizuoka2021_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2021年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "金属イオン・電気分解・沈殿反応・電池",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "金属イオン",
+      "電気分解",
+      "沈殿反応",
+      "電池"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03zenki/r2.pdf",
+    "pages": [
+      "shizuoka2021_zenki_p04.svg",
+      "shizuoka2021_zenki_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_zenki_q3",
+    "bookletId": "shizuoka2021_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2021年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "ナトリウム・炭酸水素ナトリウム・電気分解・熱化学",
+    "field": "無機化学・化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "ナトリウム",
+      "炭酸水素ナトリウム",
+      "電気分解",
+      "熱化学"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03zenki/r2.pdf",
+    "pages": [
+      "shizuoka2021_zenki_p06.svg",
+      "shizuoka2021_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_zenki_q4",
+    "bookletId": "shizuoka2021_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2021年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "石油の分留・炭化水素・アルケン・高分子化合物",
+    "field": "有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "石油の分留",
+      "炭化水素",
+      "アルケン",
+      "高分子化合物"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03zenki/r2.pdf",
+    "pages": [
+      "shizuoka2021_zenki_p08.svg",
+      "shizuoka2021_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_kouki_rb_q1",
+    "bookletId": "shizuoka2021_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2021年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "二酸化炭素・結晶構造・状態変化・分子間力",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "二酸化炭素",
+      "結晶構造",
+      "状態変化",
+      "分子間力"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03kouki/rb.pdf",
+    "pages": [
+      "shizuoka2021_kouki_rb_p03.svg",
+      "shizuoka2021_kouki_rb_p04.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_kouki_rb_q2",
+    "bookletId": "shizuoka2021_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2021年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "酸化還元反応・鉄の製錬・過酸化水素・電池",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "酸化還元反応",
+      "鉄の製錬",
+      "過酸化水素",
+      "電池"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03kouki/rb.pdf",
+    "pages": [
+      "shizuoka2021_kouki_rb_p05.svg",
+      "shizuoka2021_kouki_rb_p06.svg",
+      "shizuoka2021_kouki_rb_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_kouki_rb_q3",
+    "bookletId": "shizuoka2021_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2021年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "カルシウム・マグネシウム・炎色反応・金属イオン",
+    "field": "無機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "カルシウム",
+      "マグネシウム",
+      "炎色反応",
+      "金属イオン"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03kouki/rb.pdf",
+    "pages": [
+      "shizuoka2021_kouki_rb_p08.svg",
+      "shizuoka2021_kouki_rb_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2021_kouki_rb_q4",
+    "bookletId": "shizuoka2021_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2021年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2021,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・アゾ染料・界面活性剤・油脂",
+    "field": "有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "アゾ染料",
+      "界面活性剤",
+      "油脂"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r03.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r03kouki/rb.pdf",
+    "pages": [
+      "shizuoka2021_kouki_rb_p10.svg",
+      "shizuoka2021_kouki_rb_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_zenki_q1",
+    "bookletId": "shizuoka2022_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2022年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "周期表・14族元素・結晶構造・同位体",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "周期表",
+      "14族元素",
+      "結晶構造",
+      "同位体"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04zenki/r2.pdf",
+    "pages": [
+      "shizuoka2022_zenki_p04.svg",
+      "shizuoka2022_zenki_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_zenki_q2",
+    "bookletId": "shizuoka2022_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2022年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "中和滴定・酢酸・シュウ酸・指示薬・pH",
+    "field": "酸と塩基・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "中和滴定",
+      "酢酸",
+      "シュウ酸",
+      "指示薬",
+      "pH"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04zenki/r2.pdf",
+    "pages": [
+      "shizuoka2022_zenki_p06.svg",
+      "shizuoka2022_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_zenki_q3",
+    "bookletId": "shizuoka2022_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2022年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アルミニウムの製錬・電気分解・金属の反応",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "アルミニウムの製錬",
+      "電気分解",
+      "金属の反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04zenki/r2.pdf",
+    "pages": [
+      "shizuoka2022_zenki_p08.svg",
+      "shizuoka2022_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_zenki_q4",
+    "bookletId": "shizuoka2022_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2022年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アルケン・アルコール・構造異性体・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "アルケン",
+      "アルコール",
+      "構造異性体",
+      "有機反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04zenki/r2.pdf",
+    "pages": [
+      "shizuoka2022_zenki_p10.svg",
+      "shizuoka2022_zenki_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_kouki_rb_q1",
+    "bookletId": "shizuoka2022_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2022年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "二酸化炭素・状態図・分子間力・結晶",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "二酸化炭素",
+      "状態図",
+      "分子間力",
+      "結晶"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04kouki/rb.pdf",
+    "pages": [
+      "shizuoka2022_kouki_rb_p04.svg",
+      "shizuoka2022_kouki_rb_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_kouki_rb_q2",
+    "bookletId": "shizuoka2022_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2022年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "糖類・デンプン・グルコース・コロイド",
+    "field": "天然有機化学・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "デンプン",
+      "グルコース",
+      "コロイド"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04kouki/rb.pdf",
+    "pages": [
+      "shizuoka2022_kouki_rb_p06.svg",
+      "shizuoka2022_kouki_rb_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_kouki_rb_q3",
+    "bookletId": "shizuoka2022_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2022年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "銀・硫化銀・溶解度積・アンモニア錯イオン",
+    "field": "無機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "銀",
+      "硫化銀",
+      "溶解度積",
+      "アンモニア錯イオン"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04kouki/rb.pdf",
+    "pages": [
+      "shizuoka2022_kouki_rb_p08.svg",
+      "shizuoka2022_kouki_rb_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2022_kouki_rb_q4",
+    "bookletId": "shizuoka2022_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2022年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2022,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・構造決定・エステル・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "構造決定",
+      "エステル",
+      "有機反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r04.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r04kouki/rb.pdf",
+    "pages": [
+      "shizuoka2022_kouki_rb_p10.svg",
+      "shizuoka2022_kouki_rb_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_zenki_q1",
+    "bookletId": "shizuoka2023_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2023年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "周期表・典型元素・電子配置・イオン化エネルギー",
+    "field": "物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "周期表",
+      "典型元素",
+      "電子配置",
+      "イオン化エネルギー"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05zenki/r2.pdf",
+    "pages": [
+      "shizuoka2023_zenki_p02.svg",
+      "shizuoka2023_zenki_p03.svg",
+      "shizuoka2023_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_zenki_q2",
+    "bookletId": "shizuoka2023_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2023年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "酸化還元滴定・過マンガン酸カリウム・COD・中和滴定",
+    "field": "酸化還元・電気化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "酸化還元滴定",
+      "過マンガン酸カリウム",
+      "COD",
+      "中和滴定"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05zenki/r2.pdf",
+    "pages": [
+      "shizuoka2023_zenki_p05.svg",
+      "shizuoka2023_zenki_p06.svg",
+      "shizuoka2023_zenki_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_zenki_q3",
+    "bookletId": "shizuoka2023_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2023年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "ハロゲン・ハロゲン化水素・酸化力・沸点",
+    "field": "無機化学",
+    "difficulty": "",
+    "tags": [
+      "ハロゲン",
+      "ハロゲン化水素",
+      "酸化力",
+      "沸点"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05zenki/r2.pdf",
+    "pages": [
+      "shizuoka2023_zenki_p08.svg",
+      "shizuoka2023_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_zenki_q4",
+    "bookletId": "shizuoka2023_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2023年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・構造決定・加水分解・合成高分子",
+    "field": "有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "構造決定",
+      "加水分解",
+      "合成高分子"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05zenki/r2.pdf",
+    "pages": [
+      "shizuoka2023_zenki_p10.svg",
+      "shizuoka2023_zenki_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_kouki_rb_q1",
+    "bookletId": "shizuoka2023_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2023年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "結晶構造・分子間力・状態変化・物質の三態",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "結晶構造",
+      "分子間力",
+      "状態変化",
+      "物質の三態"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05kouki/rb.pdf",
+    "pages": [
+      "shizuoka2023_kouki_rb_p02.svg",
+      "shizuoka2023_kouki_rb_p03.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_kouki_rb_q2",
+    "bookletId": "shizuoka2023_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2023年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "反応速度・活性化エネルギー・触媒・化学平衡",
+    "field": "反応速度・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "反応速度",
+      "活性化エネルギー",
+      "触媒",
+      "化学平衡"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05kouki/rb.pdf",
+    "pages": [
+      "shizuoka2023_kouki_rb_p04.svg",
+      "shizuoka2023_kouki_rb_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_kouki_rb_q3",
+    "bookletId": "shizuoka2023_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2023年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "鉄・マンガン・クロム・酸化還元反応・電気分解",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "鉄",
+      "マンガン",
+      "クロム",
+      "酸化還元反応",
+      "電気分解"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05kouki/rb.pdf",
+    "pages": [
+      "shizuoka2023_kouki_rb_p06.svg",
+      "shizuoka2023_kouki_rb_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2023_kouki_rb_q4",
+    "bookletId": "shizuoka2023_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2023年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2023,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "糖類・アミノ酸・ペプチド・セルロース",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "アミノ酸",
+      "ペプチド",
+      "セルロース"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r05.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r05kouki/rb.pdf",
+    "pages": [
+      "shizuoka2023_kouki_rb_p08.svg",
+      "shizuoka2023_kouki_rb_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_zenki_q1",
+    "bookletId": "shizuoka2024_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2024年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "メタン・気体の状態方程式・溶解度・反応熱",
+    "field": "物質の状態・気体・化学反応と熱・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "メタン",
+      "気体の状態方程式",
+      "溶解度",
+      "反応熱"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06zenki/r2.pdf",
+    "pages": [
+      "shizuoka2024_zenki_p03.svg",
+      "shizuoka2024_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_zenki_q2",
+    "bookletId": "shizuoka2024_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2024年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "化学平衡・平衡定数・可逆反応",
+    "field": "化学平衡",
+    "difficulty": "",
+    "tags": [
+      "化学平衡",
+      "平衡定数",
+      "可逆反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06zenki/r2.pdf",
+    "pages": [
+      "shizuoka2024_zenki_p05.svg",
+      "shizuoka2024_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_zenki_q3",
+    "bookletId": "shizuoka2024_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2024年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "亜鉛・スズ・鉛・両性金属・金属イオン",
+    "field": "無機化学・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "亜鉛",
+      "スズ",
+      "鉛",
+      "両性金属",
+      "金属イオン"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06zenki/r2.pdf",
+    "pages": [
+      "shizuoka2024_zenki_p07.svg",
+      "shizuoka2024_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_zenki_q4",
+    "bookletId": "shizuoka2024_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2024年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "エステル・カルボン酸・アルコール・構造決定",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "エステル",
+      "カルボン酸",
+      "アルコール",
+      "構造決定"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06zenki/r2.pdf",
+    "pages": [
+      "shizuoka2024_zenki_p09.svg",
+      "shizuoka2024_zenki_p10.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rb_q1",
+    "bookletId": "shizuoka2024_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2024年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "結晶構造・化学結合・電子配置・物質の三態",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "結晶構造",
+      "化学結合",
+      "電子配置",
+      "物質の三態"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rb.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rb_p04.svg",
+      "shizuoka2024_kouki_rb_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rb_q2",
+    "bookletId": "shizuoka2024_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2024年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "金属のイオン化傾向・電池・電気分解・金属の反応",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "金属のイオン化傾向",
+      "電池",
+      "電気分解",
+      "金属の反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rb.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rb_p06.svg",
+      "shizuoka2024_kouki_rb_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rb_q3",
+    "bookletId": "shizuoka2024_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2024年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "硫黄の同素体・ゴムの加硫・硫酸・二酸化硫黄",
+    "field": "無機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "硫黄の同素体",
+      "ゴムの加硫",
+      "硫酸",
+      "二酸化硫黄"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rb.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rb_p08.svg",
+      "shizuoka2024_kouki_rb_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rb_q4",
+    "bookletId": "shizuoka2024_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2024年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・分離操作・アニリン・安息香酸・クレゾール",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "分離操作",
+      "アニリン",
+      "安息香酸",
+      "クレゾール"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rb.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rb_p10.svg",
+      "shizuoka2024_kouki_rb_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rc_q1",
+    "bookletId": "shizuoka2024_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2024年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "結晶構造・化学結合・電子配置・物質の三態",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "結晶構造",
+      "化学結合",
+      "電子配置",
+      "物質の三態"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rc.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rc_p04.svg",
+      "shizuoka2024_kouki_rc_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rc_q2",
+    "bookletId": "shizuoka2024_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2024年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "金属のイオン化傾向・電池・電気分解・金属の反応",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "金属のイオン化傾向",
+      "電池",
+      "電気分解",
+      "金属の反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rc.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rc_p06.svg",
+      "shizuoka2024_kouki_rc_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rc_q3",
+    "bookletId": "shizuoka2024_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2024年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "硫黄の同素体・ゴムの加硫・硫酸・二酸化硫黄",
+    "field": "無機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "硫黄の同素体",
+      "ゴムの加硫",
+      "硫酸",
+      "二酸化硫黄"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rc.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rc_p08.svg",
+      "shizuoka2024_kouki_rc_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rc_q4",
+    "bookletId": "shizuoka2024_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2024年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・分離操作・アニリン・安息香酸・クレゾール",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "分離操作",
+      "アニリン",
+      "安息香酸",
+      "クレゾール"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rc.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rc_p10.svg",
+      "shizuoka2024_kouki_rc_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2024_kouki_rc_q5",
+    "bookletId": "shizuoka2024_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2024年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2024,
+    "university": "静岡大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "ジクロロベンゼン・極性・異性体",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "ジクロロベンゼン",
+      "極性",
+      "異性体"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r06.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r06kouki/rc.pdf",
+    "pages": [
+      "shizuoka2024_kouki_rc_p12.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_zenki_q1",
+    "bookletId": "shizuoka2025_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2025年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "溶液・電解質・コロイド・浸透圧",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "溶液",
+      "電解質",
+      "コロイド",
+      "浸透圧"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07zenki/r2.pdf",
+    "pages": [
+      "shizuoka2025_zenki_p03.svg",
+      "shizuoka2025_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_zenki_q2",
+    "bookletId": "shizuoka2025_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2025年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "化学反応とエネルギー・反応速度・化学平衡",
+    "field": "化学反応と熱・反応速度・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "化学反応とエネルギー",
+      "反応速度",
+      "化学平衡"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07zenki/r2.pdf",
+    "pages": [
+      "shizuoka2025_zenki_p05.svg",
+      "shizuoka2025_zenki_p06.svg",
+      "shizuoka2025_zenki_p07.svg",
+      "shizuoka2025_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_zenki_q3",
+    "bookletId": "shizuoka2025_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2025年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "金属の識別・イオン化傾向・電気分解・金属イオン",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "金属の識別",
+      "イオン化傾向",
+      "電気分解",
+      "金属イオン"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07zenki/r2.pdf",
+    "pages": [
+      "shizuoka2025_zenki_p09.svg",
+      "shizuoka2025_zenki_p10.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_zenki_q4",
+    "bookletId": "shizuoka2025_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2025年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アルコール・アルデヒド・カルボン酸・エステル・構造異性体",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "アルコール",
+      "アルデヒド",
+      "カルボン酸",
+      "エステル",
+      "構造異性体"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07zenki/r2.pdf",
+    "pages": [
+      "shizuoka2025_zenki_p11.svg",
+      "shizuoka2025_zenki_p12.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rb_q1",
+    "bookletId": "shizuoka2025_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2025年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "水の状態変化・凝固点降下・水素結合・溶解",
+    "field": "物質の状態・気体・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "水の状態変化",
+      "凝固点降下",
+      "水素結合",
+      "溶解"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rb.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rb_p04.svg",
+      "shizuoka2025_kouki_rb_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rb_q2",
+    "bookletId": "shizuoka2025_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2025年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "気体の溶解度・ヘンリーの法則・溶解平衡・電離平衡",
+    "field": "物質量・溶液・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "気体の溶解度",
+      "ヘンリーの法則",
+      "溶解平衡",
+      "電離平衡"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rb.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rb_p06.svg",
+      "shizuoka2025_kouki_rb_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rb_q3",
+    "bookletId": "shizuoka2025_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2025年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "銅・銅の化合物・電気分解・銅の精錬",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "銅",
+      "銅の化合物",
+      "電気分解",
+      "銅の精錬"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rb.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rb_p08.svg",
+      "shizuoka2025_kouki_rb_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rb_q4",
+    "bookletId": "shizuoka2025_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2025年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "油脂・脂肪酸・エステル・界面活性剤",
+    "field": "有機化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "油脂",
+      "脂肪酸",
+      "エステル",
+      "界面活性剤"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rb.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rb_p10.svg",
+      "shizuoka2025_kouki_rb_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rc_q1",
+    "bookletId": "shizuoka2025_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2025年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "水の状態変化・凝固点降下・水素結合・溶解",
+    "field": "物質の状態・気体・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "水の状態変化",
+      "凝固点降下",
+      "水素結合",
+      "溶解"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rc.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rc_p04.svg",
+      "shizuoka2025_kouki_rc_p05.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rc_q2",
+    "bookletId": "shizuoka2025_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2025年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "気体の溶解度・ヘンリーの法則・溶解平衡・電離平衡",
+    "field": "物質量・溶液・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "気体の溶解度",
+      "ヘンリーの法則",
+      "溶解平衡",
+      "電離平衡"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rc.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rc_p06.svg",
+      "shizuoka2025_kouki_rc_p07.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rc_q3",
+    "bookletId": "shizuoka2025_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2025年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "銅・銅の化合物・電気分解・銅の精錬",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "銅",
+      "銅の化合物",
+      "電気分解",
+      "銅の精錬"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rc.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rc_p08.svg",
+      "shizuoka2025_kouki_rc_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rc_q4",
+    "bookletId": "shizuoka2025_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2025年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "油脂・脂肪酸・エステル・界面活性剤",
+    "field": "有機化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "油脂",
+      "脂肪酸",
+      "エステル",
+      "界面活性剤"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rc.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rc_p10.svg",
+      "shizuoka2025_kouki_rc_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2025_kouki_rc_q5",
+    "bookletId": "shizuoka2025_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2025年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2025,
+    "university": "静岡大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "錯イオン・非共有電子対・配位数",
+    "field": "無機化学・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "錯イオン",
+      "非共有電子対",
+      "配位数"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r07.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r07kouki/rc.pdf",
+    "pages": [
+      "shizuoka2025_kouki_rc_p12.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_zenki_q1",
+    "bookletId": "shizuoka2026_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2026年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "実在気体・理想気体・状態図・二酸化炭素",
+    "field": "物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "実在気体",
+      "理想気体",
+      "状態図",
+      "二酸化炭素"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08zenki/r2.pdf",
+    "pages": [
+      "shizuoka2026_zenki_p03.svg",
+      "shizuoka2026_zenki_p04.svg",
+      "shizuoka2026_zenki_p05.svg",
+      "shizuoka2026_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_zenki_q2",
+    "bookletId": "shizuoka2026_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2026年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "電気分解・イオン交換樹脂・水道水・電極反応",
+    "field": "酸化還元・電気化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "電気分解",
+      "イオン交換樹脂",
+      "水道水",
+      "電極反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08zenki/r2.pdf",
+    "pages": [
+      "shizuoka2026_zenki_p07.svg",
+      "shizuoka2026_zenki_p08.svg",
+      "shizuoka2026_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_zenki_q3",
+    "bookletId": "shizuoka2026_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2026年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "ハロゲン・ヨウ素・酸化還元滴定・酸化還元反応",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "ハロゲン",
+      "ヨウ素",
+      "酸化還元滴定",
+      "酸化還元反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08zenki/r2.pdf",
+    "pages": [
+      "shizuoka2026_zenki_p10.svg",
+      "shizuoka2026_zenki_p11.svg",
+      "shizuoka2026_zenki_p12.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_zenki_q4",
+    "bookletId": "shizuoka2026_zenki",
+    "bookletNumber": "化学（R2）",
+    "bookletLabel": "2026年度 静岡大学 化学（R2）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部・工学部・農学部等（化学選択者）",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "アルケン・構造異性体・構造決定・有機反応",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "アルケン",
+      "構造異性体",
+      "構造決定",
+      "有機反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08zenki/r2.pdf",
+    "pages": [
+      "shizuoka2026_zenki_p13.svg",
+      "shizuoka2026_zenki_p14.svg",
+      "shizuoka2026_zenki_p15.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rb_q1",
+    "bookletId": "shizuoka2026_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2026年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "原子構造・電子配置・分子間力・蒸気圧",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "原子構造",
+      "電子配置",
+      "分子間力",
+      "蒸気圧"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rb.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rb_p03.svg",
+      "shizuoka2026_kouki_rb_p04.svg",
+      "shizuoka2026_kouki_rb_p05.svg",
+      "shizuoka2026_kouki_rb_p06.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rb_q2",
+    "bookletId": "shizuoka2026_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2026年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "酸化剤・還元剤・過酸化水素・二酸化硫黄",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "酸化剤",
+      "還元剤",
+      "過酸化水素",
+      "二酸化硫黄"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rb.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rb_p07.svg",
+      "shizuoka2026_kouki_rb_p08.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rb_q3",
+    "bookletId": "shizuoka2026_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2026年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "窒素・リン・アンモニア・化学平衡・電離平衡",
+    "field": "無機化学・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "窒素",
+      "リン",
+      "アンモニア",
+      "化学平衡",
+      "電離平衡"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rb.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rb_p09.svg",
+      "shizuoka2026_kouki_rb_p10.svg",
+      "shizuoka2026_kouki_rb_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rb_q4",
+    "bookletId": "shizuoka2026_kouki_rb",
+    "bookletNumber": "化学（RB）",
+    "bookletLabel": "2026年度 静岡大学 化学（RB）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部（生物科学科・創造理学コース）・工学部（電子物質科学科・化学バイオ工学科・数理システム工学科）・農学部",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・フェノール・合成樹脂・有機反応",
+    "field": "有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "フェノール",
+      "合成樹脂",
+      "有機反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rb.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rb_p12.svg",
+      "shizuoka2026_kouki_rb_p13.svg",
+      "shizuoka2026_kouki_rb_p14.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rc_q1",
+    "bookletId": "shizuoka2026_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2026年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "原子構造・電子配置・分子間力・蒸気圧",
+    "field": "物質の構成・化学結合・物質の状態・気体",
+    "difficulty": "",
+    "tags": [
+      "原子構造",
+      "電子配置",
+      "分子間力",
+      "蒸気圧"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rc.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rc_p03.svg",
+      "shizuoka2026_kouki_rc_p04.svg",
+      "shizuoka2026_kouki_rc_p05.svg",
+      "shizuoka2026_kouki_rc_p06.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rc_q2",
+    "bookletId": "shizuoka2026_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2026年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "酸化剤・還元剤・過酸化水素・二酸化硫黄",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "酸化剤",
+      "還元剤",
+      "過酸化水素",
+      "二酸化硫黄"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rc.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rc_p07.svg",
+      "shizuoka2026_kouki_rc_p08.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rc_q3",
+    "bookletId": "shizuoka2026_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2026年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "窒素・リン・アンモニア・化学平衡・電離平衡",
+    "field": "無機化学・化学平衡",
+    "difficulty": "",
+    "tags": [
+      "窒素",
+      "リン",
+      "アンモニア",
+      "化学平衡",
+      "電離平衡"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rc.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rc_p09.svg",
+      "shizuoka2026_kouki_rc_p10.svg",
+      "shizuoka2026_kouki_rc_p11.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rc_q4",
+    "bookletId": "shizuoka2026_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2026年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "芳香族化合物・フェノール・合成樹脂・有機反応",
+    "field": "有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "芳香族化合物",
+      "フェノール",
+      "合成樹脂",
+      "有機反応"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rc.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rc_p12.svg",
+      "shizuoka2026_kouki_rc_p13.svg",
+      "shizuoka2026_kouki_rc_p14.svg"
+    ]
+  },
+  {
+    "id": "shizuoka2026_kouki_rc_q5",
+    "bookletId": "shizuoka2026_kouki_rc",
+    "bookletNumber": "化学（RC）",
+    "bookletLabel": "2026年度 静岡大学 化学（RC）",
+    "bookletQuestionCount": 5,
+    "questionIndex": 5,
+    "year": 2026,
+    "university": "静岡大学",
+    "number": "第5問",
+    "questionLabel": "5",
+    "faculty": "理学部（化学科）",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "タンパク質・ペプチド結合・二次構造",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "タンパク質",
+      "ペプチド結合",
+      "二次構造"
+    ],
+    "url": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/r08.html",
+    "pdf": "https://www.shizuoka.ac.jp/nyushi/information/kakomon/document/r08kouki/rc.pdf",
+    "pages": [
+      "shizuoka2026_kouki_rc_p15.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_zenki_q1",
+    "bookletId": "toyama2024_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2024年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "金属結晶・結晶構造・溶液の濃度・中和滴定",
+    "field": "物質の構成・化学結合・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "金属結晶",
+      "結晶構造",
+      "溶液の濃度",
+      "中和滴定"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2024_zenki_p03.svg",
+      "toyama2024_zenki_p04.svg",
+      "toyama2024_zenki_p05.svg",
+      "toyama2024_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_zenki_q2",
+    "bookletId": "toyama2024_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2024年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "蒸気圧・気体の溶解度・反応熱・ヘスの法則",
+    "field": "物質の状態・気体・化学反応と熱",
+    "difficulty": "",
+    "tags": [
+      "蒸気圧",
+      "気体の溶解度",
+      "反応熱",
+      "ヘスの法則"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2024_zenki_p07.svg",
+      "toyama2024_zenki_p08.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_zenki_q3",
+    "bookletId": "toyama2024_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2024年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "有機化合物の構造決定・異性体・官能基・芳香族化合物",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の構造決定",
+      "異性体",
+      "官能基",
+      "芳香族化合物"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2024_zenki_p09.svg",
+      "toyama2024_zenki_p10.svg",
+      "toyama2024_zenki_p11.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_zenki_q4",
+    "bookletId": "toyama2024_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2024年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "タンパク質・アミノ酸・糖類・セルロース・高分子化合物",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "タンパク質",
+      "アミノ酸",
+      "糖類",
+      "セルロース",
+      "高分子化合物"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2024_zenki_p13.svg",
+      "toyama2024_zenki_p14.svg",
+      "toyama2024_zenki_p15.svg",
+      "toyama2024_zenki_p16.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_koki_50_q1",
+    "bookletId": "toyama2024_koki_50",
+    "bookletNumber": "化学（後期・50）",
+    "bookletLabel": "2024年度 富山大学 化学（後期・50）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "コロイド・溶液の濃度・浸透圧・物質量",
+    "field": "物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "コロイド",
+      "溶液の濃度",
+      "浸透圧",
+      "物質量"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_koki_50_kagaku.pdf",
+    "pages": [
+      "toyama2024_koki_50_p03.svg",
+      "toyama2024_koki_50_p04.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_koki_50_q2",
+    "bookletId": "toyama2024_koki_50",
+    "bookletNumber": "化学（後期・50）",
+    "bookletLabel": "2024年度 富山大学 化学（後期・50）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "銅・銀・金・電気分解・銅の精錬",
+    "field": "酸化還元・電気化学・無機化学",
+    "difficulty": "",
+    "tags": [
+      "銅",
+      "銀",
+      "金",
+      "電気分解",
+      "銅の精錬",
+      "銅の電解精錬"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_koki_50_kagaku.pdf",
+    "pages": [
+      "toyama2024_koki_50_p05.svg",
+      "toyama2024_koki_50_p06.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_koki_50_q3",
+    "bookletId": "toyama2024_koki_50",
+    "bookletNumber": "化学（後期・50）",
+    "bookletLabel": "2024年度 富山大学 化学（後期・50）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "油脂・けん化・構造決定・有機反応",
+    "field": "有機化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "油脂",
+      "けん化",
+      "構造決定",
+      "有機反応"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_koki_50_kagaku.pdf",
+    "pages": [
+      "toyama2024_koki_50_p07.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_koki_8_q1",
+    "bookletId": "toyama2024_koki_8",
+    "bookletNumber": "化学（後期・8）",
+    "bookletLabel": "2024年度 富山大学 化学（後期・8）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "ギ酸の電離平衡・化学平衡・気体の溶解・モル濃度",
+    "field": "酸と塩基・化学平衡・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "ギ酸の電離平衡",
+      "化学平衡",
+      "気体の溶解",
+      "モル濃度"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_koki_8_kagaku.pdf",
+    "pages": [
+      "toyama2024_koki_8_p03.svg",
+      "toyama2024_koki_8_p04.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_koki_8_q2",
+    "bookletId": "toyama2024_koki_8",
+    "bookletNumber": "化学（後期・8）",
+    "bookletLabel": "2024年度 富山大学 化学（後期・8）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "サリチル酸・アセチルサリチル酸・有機反応・実験操作",
+    "field": "有機化学・化学実験・分析",
+    "difficulty": "",
+    "tags": [
+      "サリチル酸",
+      "アセチルサリチル酸",
+      "有機反応",
+      "実験操作"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_koki_8_kagaku.pdf",
+    "pages": [
+      "toyama2024_koki_8_p05.svg",
+      "toyama2024_koki_8_p06.svg",
+      "toyama2024_koki_8_p07.svg"
+    ]
+  },
+  {
+    "id": "toyama2024_koki_8_q3",
+    "bookletId": "toyama2024_koki_8",
+    "bookletNumber": "化学（後期・8）",
+    "bookletLabel": "2024年度 富山大学 化学（後期・8）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2024,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "タンパク質・アミノ酸・糖類・脂質",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "タンパク質",
+      "アミノ酸",
+      "糖類",
+      "脂質"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r06/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r06_koki_8_kagaku.pdf",
+    "pages": [
+      "toyama2024_koki_8_p08.svg",
+      "toyama2024_koki_8_p09.svg",
+      "toyama2024_koki_8_p10.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_zenki_q1",
+    "bookletId": "toyama2025_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2025年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "金属イオンの分離・沈殿反応・溶液の濃度・緩衝液",
+    "field": "無機化学・化学実験・分析・酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "金属イオンの分離",
+      "沈殿反応",
+      "溶液の濃度",
+      "緩衝液"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2025_zenki_p03.svg",
+      "toyama2025_zenki_p04.svg",
+      "toyama2025_zenki_p05.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_zenki_q2",
+    "bookletId": "toyama2025_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2025年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "凝固点降下・反応速度・触媒・化学平衡",
+    "field": "物質の状態・気体・反応速度",
+    "difficulty": "",
+    "tags": [
+      "凝固点降下",
+      "反応速度",
+      "触媒",
+      "化学平衡"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2025_zenki_p07.svg",
+      "toyama2025_zenki_p09.svg",
+      "toyama2025_zenki_p10.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_zenki_q3",
+    "bookletId": "toyama2025_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2025年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "脂肪酸・油脂・界面活性剤・芳香族化合物",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "脂肪酸",
+      "油脂",
+      "界面活性剤",
+      "芳香族化合物"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2025_zenki_p11.svg",
+      "toyama2025_zenki_p12.svg",
+      "toyama2025_zenki_p13.svg",
+      "toyama2025_zenki_p14.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_zenki_q4",
+    "bookletId": "toyama2025_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2025年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "ペプチド・タンパク質・アミノ酸・高分子化合物",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "ペプチド",
+      "タンパク質",
+      "アミノ酸",
+      "高分子化合物"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2025_zenki_p15.svg",
+      "toyama2025_zenki_p16.svg",
+      "toyama2025_zenki_p17.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_koki_5_q1",
+    "bookletId": "toyama2025_koki_5",
+    "bookletNumber": "化学（後期・5）",
+    "bookletLabel": "2025年度 富山大学 化学（後期・5）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "気体の状態方程式・モル体積・二酸化炭素・物質量",
+    "field": "物質の状態・気体・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "気体の状態方程式",
+      "モル体積",
+      "二酸化炭素",
+      "物質量"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_koki_5_kagaku.pdf",
+    "pages": [
+      "toyama2025_koki_5_p02.svg",
+      "toyama2025_koki_5_p03.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_koki_5_q2",
+    "bookletId": "toyama2025_koki_5",
+    "bookletNumber": "化学（後期・5）",
+    "bookletLabel": "2025年度 富山大学 化学（後期・5）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "反応エンタルピー・燃焼熱・結晶構造・二酸化炭素",
+    "field": "化学反応と熱・物質の構成・化学結合",
+    "difficulty": "",
+    "tags": [
+      "反応エンタルピー",
+      "燃焼熱",
+      "結晶構造",
+      "二酸化炭素"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_koki_5_kagaku.pdf",
+    "pages": [
+      "toyama2025_koki_5_p04.svg",
+      "toyama2025_koki_5_p05.svg"
+    ]
+  },
+  {
+    "id": "toyama2025_koki_5_q3",
+    "bookletId": "toyama2025_koki_5",
+    "bookletNumber": "化学（後期・5）",
+    "bookletLabel": "2025年度 富山大学 化学（後期・5）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2025,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "サリチル酸・有機反応・芳香族化合物・医薬品",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "サリチル酸",
+      "有機反応",
+      "芳香族化合物",
+      "医薬品"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r07/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r07_koki_5_kagaku.pdf",
+    "pages": [
+      "toyama2025_koki_5_p06.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_zenki_q1",
+    "bookletId": "toyama2026_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2026年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "ハロゲン・電気分解・沈殿滴定・酸化還元",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "ハロゲン",
+      "電気分解",
+      "沈殿滴定",
+      "酸化還元"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2026_zenki_p03.svg",
+      "toyama2026_zenki_p04.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_zenki_q2",
+    "bookletId": "toyama2026_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2026年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "電離平衡・緩衝液・pH・中和滴定",
+    "field": "酸と塩基",
+    "difficulty": "",
+    "tags": [
+      "電離平衡",
+      "緩衝液",
+      "pH",
+      "中和滴定"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2026_zenki_p05.svg",
+      "toyama2026_zenki_p06.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_zenki_q3",
+    "bookletId": "toyama2026_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2026年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "石油の分留・アルケン・有機化合物の構造決定・異性体",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "石油の分留",
+      "アルケン",
+      "有機化合物の構造決定",
+      "異性体"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2026_zenki_p07.svg",
+      "toyama2026_zenki_p08.svg",
+      "toyama2026_zenki_p09.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_zenki_q4",
+    "bookletId": "toyama2026_zenki",
+    "bookletNumber": "化学（前期）",
+    "bookletLabel": "2026年度 富山大学 化学（前期）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第4問",
+    "questionLabel": "4",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "前期日程",
+    "format": "記述式",
+    "content": "糖類・グルコース・デンプン・合成高分子",
+    "field": "天然有機化学・高分子化学",
+    "difficulty": "",
+    "tags": [
+      "糖類",
+      "グルコース",
+      "デンプン",
+      "合成高分子"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_zenki_56780_kagaku.pdf",
+    "pages": [
+      "toyama2026_zenki_p11.svg",
+      "toyama2026_zenki_p12.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_koki_5_q1",
+    "bookletId": "toyama2026_koki_5",
+    "bookletNumber": "化学（後期・5）",
+    "bookletLabel": "2026年度 富山大学 化学（後期・5）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第1問",
+    "questionLabel": "1",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "元素の周期表・同位体・結晶構造・反応エンタルピー・ヘスの法則・反応速度",
+    "field": "物質の構成・化学結合・化学反応と熱・反応速度",
+    "difficulty": "",
+    "tags": [
+      "元素の周期表",
+      "同位体",
+      "結晶構造",
+      "反応エンタルピー",
+      "ヘスの法則",
+      "反応速度"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_koki_5_kagaku.pdf",
+    "pages": [
+      "toyama2026_koki_5_p03.svg",
+      "toyama2026_koki_5_p04.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_koki_5_q2",
+    "bookletId": "toyama2026_koki_5",
+    "bookletNumber": "化学（後期・5）",
+    "bookletLabel": "2026年度 富山大学 化学（後期・5）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第2問",
+    "questionLabel": "2",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "ハロゲン・酸化力・イオン結合・周期表",
+    "field": "無機化学",
+    "difficulty": "",
+    "tags": [
+      "ハロゲン",
+      "酸化力",
+      "イオン結合",
+      "周期表"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_koki_5_kagaku.pdf",
+    "pages": [
+      "toyama2026_koki_5_p05.svg"
+    ]
+  },
+  {
+    "id": "toyama2026_koki_5_q3",
+    "bookletId": "toyama2026_koki_5",
+    "bookletNumber": "化学（後期・5）",
+    "bookletLabel": "2026年度 富山大学 化学（後期・5）",
+    "bookletQuestionCount": 3,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "富山大学",
+    "number": "第3問",
+    "questionLabel": "3",
+    "faculty": "対象学部は公式PDF参照",
+    "schedule": "後期日程",
+    "format": "記述式",
+    "content": "有機化合物の分離・油脂・構造決定・有機反応",
+    "field": "有機化学・天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "有機化合物の分離",
+      "油脂",
+      "構造決定",
+      "有機反応"
+    ],
+    "url": "https://www.u-toyama.ac.jp/admission/undergraduate-exam/past_exams/r08/",
+    "pdf": "https://www.u-toyama.ac.jp/wp/wp-content/uploads/r08_koki_5_kagaku.pdf",
+    "pages": [
+      "toyama2026_koki_5_p06.svg",
+      "toyama2026_koki_5_p07.svg"
+    ]
+  },
+  {
+    "id": "kyoto2026_ippan_q1",
+    "bookletId": "kyoto2026_ippan",
+    "bookletNumber": "理科（化学）",
+    "bookletLabel": "2026年度 京都大学 理科（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 1,
+    "year": 2026,
+    "university": "京都大学",
+    "number": "化学問題I",
+    "questionLabel": "化学問題I",
+    "faculty": "理学部・医学部・薬学部・工学部・農学部等",
+    "schedule": "一般選抜",
+    "format": "記述式",
+    "content": "硫化鉱物・結晶構造・アルミニウム・電気分解・銅の精錬",
+    "field": "無機化学・酸化還元・電気化学",
+    "difficulty": "",
+    "tags": [
+      "硫化鉱物",
+      "結晶構造",
+      "アルミニウム",
+      "電気分解",
+      "銅の精錬"
+    ],
+    "url": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r8-eq",
+    "pdf": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_4M102-17e7a7bc7f1d993588307c353b3b0dcb.pdf",
+    "pages": [
+      "kyoto2026_ippan_p02.svg",
+      "kyoto2026_ippan_p03.svg",
+      "kyoto2026_ippan_p04.svg"
+    ]
+  },
+  {
+    "id": "kyoto2026_ippan_q2",
+    "bookletId": "kyoto2026_ippan",
+    "bookletNumber": "理科（化学）",
+    "bookletLabel": "2026年度 京都大学 理科（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 2,
+    "year": 2026,
+    "university": "京都大学",
+    "number": "化学問題II",
+    "questionLabel": "化学問題II",
+    "faculty": "理学部・医学部・薬学部・工学部・農学部等",
+    "schedule": "一般選抜",
+    "format": "記述式",
+    "content": "吸着平衡・化学平衡・平衡定数・平衡移動",
+    "field": "化学平衡・物質量・溶液",
+    "difficulty": "",
+    "tags": [
+      "吸着平衡",
+      "化学平衡",
+      "平衡定数",
+      "平衡移動"
+    ],
+    "url": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r8-eq",
+    "pdf": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_4M102-17e7a7bc7f1d993588307c353b3b0dcb.pdf",
+    "pages": [
+      "kyoto2026_ippan_p06.svg",
+      "kyoto2026_ippan_p07.svg",
+      "kyoto2026_ippan_p08.svg",
+      "kyoto2026_ippan_p09.svg"
+    ]
+  },
+  {
+    "id": "kyoto2026_ippan_q3",
+    "bookletId": "kyoto2026_ippan",
+    "bookletNumber": "理科（化学）",
+    "bookletLabel": "2026年度 京都大学 理科（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 3,
+    "year": 2026,
+    "university": "京都大学",
+    "number": "化学問題III",
+    "questionLabel": "化学問題III",
+    "faculty": "理学部・医学部・薬学部・工学部・農学部等",
+    "schedule": "一般選抜",
+    "format": "記述式",
+    "content": "アセタール・有機反応・立体化学・触媒",
+    "field": "有機化学",
+    "difficulty": "",
+    "tags": [
+      "アセタール",
+      "有機反応",
+      "立体化学",
+      "触媒"
+    ],
+    "url": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r8-eq",
+    "pdf": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_4M102-17e7a7bc7f1d993588307c353b3b0dcb.pdf",
+    "pages": [
+      "kyoto2026_ippan_p10.svg",
+      "kyoto2026_ippan_p11.svg",
+      "kyoto2026_ippan_p12.svg",
+      "kyoto2026_ippan_p13.svg"
+    ]
+  },
+  {
+    "id": "kyoto2026_ippan_q4",
+    "bookletId": "kyoto2026_ippan",
+    "bookletNumber": "理科（化学）",
+    "bookletLabel": "2026年度 京都大学 理科（化学）",
+    "bookletQuestionCount": 4,
+    "questionIndex": 4,
+    "year": 2026,
+    "university": "京都大学",
+    "number": "化学問題IV",
+    "questionLabel": "化学問題IV",
+    "faculty": "理学部・医学部・薬学部・工学部・農学部等",
+    "schedule": "一般選抜",
+    "format": "記述式",
+    "content": "スフィンゴ糖脂質・糖類・脂質・血液型物質",
+    "field": "天然有機化学",
+    "difficulty": "",
+    "tags": [
+      "スフィンゴ糖脂質",
+      "糖類",
+      "脂質",
+      "血液型物質"
+    ],
+    "url": "https://www.kyoto-u.ac.jp/ja/admissions/undergrad/past-eq/r8-eq",
+    "pdf": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/admissionsundergradpast_eqR08_eqdocumentsR08_4M102-17e7a7bc7f1d993588307c353b3b0dcb.pdf",
+    "pages": [
+      "kyoto2026_ippan_p14.svg",
+      "kyoto2026_ippan_p15.svg",
+      "kyoto2026_ippan_p16.svg",
+      "kyoto2026_ippan_p17.svg"
+    ]
+  }
+];
