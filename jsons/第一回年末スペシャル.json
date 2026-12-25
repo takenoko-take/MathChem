@@ -1,0 +1,72 @@
+{
+  "app": "入試問題ライブラリ",
+  "kind": "testpdf-job",
+  "version": 1,
+  "createdAt": "2026-12-25T06:53:16.694Z",
+  "options": {
+    "title": "入試数学演習",
+    "round": "",
+    "examName": "",
+    "points": "",
+    "time": "",
+    "calcSheet": true,
+    "answers": false,
+    "meiFields": true,
+    "useScanDraft": false,
+    "useReviewTex": true
+  },
+  "list": {
+    "id": "list-2ab9b8d0-8e30-479a-831d-a22bd67f27cc",
+    "name": "年末"
+  },
+  "items": [
+    {
+      "id": "uee:N_hokudai2021A_02",
+      "catalog": true,
+      "catalogType": "math",
+      "rawId": "N_hokudai2021A_02",
+      "sourceKey": "math-uee",
+      "title": "第2問：微分法とその応用（求値）"
+    },
+    {
+      "id": "uee:N_shimane2023A_01",
+      "catalog": true,
+      "catalogType": "math",
+      "rawId": "N_shimane2023A_01",
+      "sourceKey": "math-uee",
+      "title": "第1問：ベクトル（求値）"
+    },
+    {
+      "id": "uee:N_kagawa2025A_02",
+      "catalog": true,
+      "catalogType": "math",
+      "rawId": "N_kagawa2025A_02",
+      "sourceKey": "math-uee",
+      "title": "第2問：微分積分（求値）"
+    },
+    {
+      "id": "uee:N_kyoto2025A_02",
+      "catalog": true,
+      "catalogType": "math",
+      "rawId": "N_kyoto2025A_02",
+      "sourceKey": "math-uee",
+      "title": "第2問：整数の性質（求値）"
+    },
+    {
+      "id": "uee:S_hyoui2025A_01_03",
+      "catalog": true,
+      "catalogType": "math",
+      "rawId": "S_hyoui2025A_01_03",
+      "sourceKey": "math-uee",
+      "title": "第1問(3)：整数の性質（求値）"
+    },
+    {
+      "id": "uee:N_hokudai2024A_03",
+      "catalog": true,
+      "catalogType": "math",
+      "rawId": "N_hokudai2024A_03",
+      "sourceKey": "math-uee",
+      "title": "第3問：数列・微分積分（求値）"
+    }
+  ]
+}
