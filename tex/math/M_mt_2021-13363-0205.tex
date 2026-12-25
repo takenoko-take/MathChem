@@ -1,0 +1,34 @@
+南北方向に\(m\)区画，東西方向に\(n\)区画に区切られた長方形の土地がある．この土地のそれぞれの区画に\(m\)種類の作物を\(1\)種類ずつ植える．ただし，南北方向には同じ種類の作物が植えられている区画はないようにする．このとき，東西方向に隣り合う区画に同じ種類の作物が植えられている場合には，それらの区画は連結した\(1\)個の畑と見なすとする．例えば，南北方向に\(3\)区画，東西方向に\(5\)区画で，\(\mathrm{A}\,\text{，}\)\allowbreak\(\mathrm{B}\,\text{，}\)\allowbreak\(C\)\allowbreak\(3\)種類の作物を次のように植えた場合，畑が\(11\)個と見なす．
+
+\smallskip
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\(\mathrm{A}\) & \(\mathrm{C}\) & \(\mathrm{B}\) &  \\ \hline
+\(\mathrm{B}\) & \(\mathrm{A}\) & \(\mathrm{B}\) & \(\mathrm{C}\) \\ \hline
+\(\mathrm{C}\) & \(\mathrm{A}\) & \(\mathrm{B}\) & \(\mathrm{A}\) \\ \hline
+\end{tabular}
+\end{center}
+
+\smallskip
+(1)　\(m=3\)のときを考える．\(n=1\)ならば，畑の数は常に\(3\)個で，\(1\)通りある．\(n=2\)ならば，畑の数は\(3\)個，\(5\)個，\(6\)個のいずれかで，\(3\)通りある．\(n=3\)ならば，畑の数は\(\boxed{\text{ク}}\)通りある．\(n=10\)ならば，畑の数は\(\boxed{\text{ケ}}\)通りある．
+
+\smallskip
+(2)　\(m=3\)で\(n=3\)のとき，畑の数が\(8\)個になる植え方は\(\boxed{\text{コ}}\)通りである．
+
+\smallskip
+(3)　\(m=6\)のときを考える．各列の南北方向の\(6\)区画に作物を植える植え方は\(6!\)通りあるが，それらすべてが等確率になるように植えることにする．\(n=2\)のとき，畑が\(8\)個である確率は\(\dfrac{\boxed{\text{サ}}}{\boxed{\text{シ}}}\)であり，畑が\(9\)個である確率は\(\dfrac{\boxed{\text{ス}}}{\boxed{\text{セ}}}\)であり，畑が\(10\)個である確率は\(\dfrac{\boxed{\text{ソ}}}{\boxed{\text{タ}}}\)である．\(n=3\)のとき，畑が\(10\)個である確率を\(p\)とすると\(\boxed{\text{け}}\)である．
+
+\smallskip
+\(\boxed{\text{け}}\)の選択肢：
+
+\smallskip
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+(a) \(p\geqq \dfrac{1}{100}\) & (b) \(\dfrac{1}{200}\leqq p<\dfrac{1}{100}\) \\ \hline
+(c) \(\dfrac{1}{500}\leqq p<\dfrac{1}{200}\) & (d) \(\dfrac{1}{1000}\leqq p<\dfrac{1}{500}\) \\ \hline
+(e) \(\dfrac{1}{2000}\leqq p<\dfrac{1}{1000}\) & (f) \(\dfrac{1}{5000}\leqq p<\dfrac{1}{2000}\) \\ \hline
+(g) \(\dfrac{1}{10000}\leqq p<\dfrac{1}{5000}\) & (h) \(p<\dfrac{1}{10000}\) \\ \hline
+\end{tabular}
+\end{center}

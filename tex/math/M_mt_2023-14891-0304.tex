@@ -1,0 +1,53 @@
+\(n\,\text{，}\)\allowbreak\(k\)を自然数とする．和が\(n\)となる\(k\)以下の自然数の並べ方の総数を\(F_{k}(n)\)で表す．例えば，\(k=2\,\text{，}\)\allowbreak\(n=3\)のときには
+
+\smallskip
+\[
+2,1\quad 1,2\quad 1,1,1
+\]
+
+\smallskip
+の\(3\)つの並べ方があるので，\(F_{2}(3)=3\)である．
+
+\smallskip
+〔1〕引き続き\(k=2\)の場合を考える．\(n=4\)のときには
+
+\smallskip
+\[
+2,2\quad 2,1,1\quad 1,2,1\quad \boxed{\text{ア}}\quad \boxed{\text{イ}}
+\]
+
+\smallskip
+\hspace{1em}の\(5\)つの並べ方があるので，\(F_{2}(4)=5\)である．また，\(n=5\)のときには
+
+\smallskip
+\[
+2,1,2\quad 1,2,2\quad 1,1,1,2\quad 2,2,1\quad 2,1,1,1\quad 1,2,1,1\quad \boxed{\text{ア}},1\quad \boxed{\text{イ}},1
+\]
+
+\smallskip
+\hspace{1em}の\(8\)つの並べ方があるので，\(F_{2}(5)=8\)である．さらに，\(F_{2}(7)=\boxed{\text{ウ}}\)である．
+
+\smallskip
+〔2〕\(k=3\)の場合を考えると，\(F_{3}(5)=\boxed{\text{エ}}\,\text{，}\)\allowbreak\(F_{3}(6)=\boxed{\text{オ}}\,\text{，}\)\allowbreak\(F_{3}(10)=274\,\text{，}\)\allowbreak\(F_{3}(11)=504\,\text{，}\)\allowbreak\(F_{3}(12)=927\,\text{，}\)\allowbreak\(F_{3}(13)=\boxed{\text{カ}}\)である．
+
+\smallskip
+〔3〕\(k=2\)の場合に次の関係式
+
+\smallskip
+\[
+\begin{cases}F_{2}(n+2)-\boxed{\text{キ}}F_{2}(n+1) \\ \quad =\boxed{\text{ク}}\{F_{2}(n+1)-\boxed{\text{キ}}F_{2}(n)\} \\ F_{2}(n+2)-\boxed{\text{ク}}F_{2}(n+1) \\ \quad =\boxed{\text{キ}}\{F_{2}(n+1)-\boxed{\text{ク}}F_{2}(n)\}\end{cases}
+\]
+
+\smallskip
+\hspace{1em}が成り立つ．（ただし\(\boxed{\text{キ}}\,>\,\boxed{\text{ク}}\)とする．）
+
+\smallskip
+\[
+\displaystyle\lim\limits_{n\to \infty }\dfrac{F_{2}(n+1)}{F_{2}(n)}=\boxed{\text{ケ}}
+\]
+
+\smallskip
+\hspace{1em}である．
+
+\smallskip
+〔4〕\(F_{n}(n)=\boxed{\text{コ}}\)である．

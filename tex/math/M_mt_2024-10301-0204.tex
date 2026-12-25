@@ -1,0 +1,61 @@
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+ & \(\mathrm{A}_{3}\) & \(\mathrm{A}_{1}\) & \(\mathrm{A}_{5}\) & \(\mathrm{A}_{2}\) & \(\mathrm{A}_{4}\) \\ \hline
+(＊) & 白 & 白 & 赤 & 白 & 白 \\ \hline
+\end{tabular}
+\end{center}
+
+\smallskip
+\(5\)つのマス\(\mathrm{A}_{1}\,\text{，}\)\allowbreak\(\mathrm{A}_{2}\,\text{，}\)\allowbreak\(\mathrm{A}_{3}\,\text{，}\)\allowbreak\(\mathrm{A}_{4}\,\text{，}\)\allowbreak\(\mathrm{A}_{5}\)が，左から\(\mathrm{A}_{3}\,\text{，}\)\allowbreak\(\mathrm{A}_{1}\,\text{，}\)\allowbreak\(\mathrm{A}_{5}\,\text{，}\)\allowbreak\(\mathrm{A}_{2}\,\text{，}\)\allowbreak\(\mathrm{A}_{4}\)の順に横一列に並んでいる．最初，各マスは右の(＊)のように，赤か白で塗られている．
+
+\smallskip
+\(1\)個のさいころを続けて\(5\)回投げ，出た目を順に\(n_{1}\,\text{，}\)\allowbreak\(n_{2}\,\text{，}\)\allowbreak\(n_{3}\,\text{，}\)\allowbreak\(n_{4}\,\text{，}\)\allowbreak\(n_{5}\)とおく．\(k=1\,\text{，}\)\allowbreak\(2\,\text{，}\)\allowbreak\(3\,\text{，}\)\allowbreak\(4\,\text{，}\)\allowbreak\(5\)に対して，\(n_{k}\)に従ってマス\(\mathrm{A}_{k}\)のみを赤か白に塗る操作\(S_{k}\)を次のように定義し，操作\(\mathrm{S}_{1}\,\text{，}\)\allowbreak\(\mathrm{S}_{2}\,\text{，}\)\allowbreak\(\mathrm{S}_{3}\,\text{，}\)\allowbreak\(\mathrm{S}_{4}\,\text{，}\)\allowbreak\(\mathrm{S}_{5}\)をこの順に行う．
+
+\smallskip
+【操作\(\mathrm{S}_{k}\)】
+
+\smallskip
+\hspace{1em}操作\(\mathrm{S}_{k}\)開始時の，マス\(\mathrm{A}_{k}\)と隣接する赤いマスの数を\(r_{k}\)とし，以下の(i)，(ii)，(iii)のいずれかを行う．
+
+\smallskip
+\hspace{1em}(i)　\(r_{k}=0\)のとき，マス\(\mathrm{A}_{k}\)を白に塗る．
+
+\smallskip
+\hspace{1em}(ii)　\(r_{k}=1\)のとき，\(n_{k}\leqq 4\)ならば，マス\(\mathrm{A}_{k}\)を赤に塗り，
+
+\smallskip
+\(n_{k}\geqq 5\)ならば，マス\(\mathrm{A}_{k}\)を白に塗る．
+
+\smallskip
+\hspace{1em}(iii)　\(r_{k}=2\)のとき，\(n_{k}=1\)ならば，マス\(\mathrm{A}_{k}\)を赤に塗り，
+
+\smallskip
+\(n_{k}\geqq 2\)ならば，マス\(\mathrm{A}_{k}\)を白に塗る．
+
+\smallskip
+例えば，\((n_{1},n_{2},n_{3},n_{4},n_{5})=(2,6,4,1,5)\)とする．まず，操作\(\mathrm{S}_{1}\)を行う．\(r_{1}=1\)かつ\(n_{1}=2\)なので，マス\(\mathrm{A}_{1}\)が赤で塗られ，他のマスの色は変化しない．次に，操作\(\mathrm{S}_{2}\)を行うと，マス\(\mathrm{A}_{2}\)が白で塗られ，\(\mathrm{A}_{2}\)の色は変化せず，他のマスの色も変化しない．さらに，操作\(\mathrm{S}_{3}\,\text{，}\)\allowbreak\(\mathrm{S}_{4}\,\text{，}\)\allowbreak\(\mathrm{S}_{5}\)を行うと，各マスは以下のように塗られていく．
+
+\smallskip
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\(\mathrm{A}_{3}\) & \(\mathrm{A}_{1}\) & \(\mathrm{A}_{5}\) & \(\mathrm{A}_{2}\) & \(\mathrm{A}_{4}\) & \(\underset{\to }{\mathrm{S}_{1}}\) &  &  &  &  &  & \(\underset{\to }{\mathrm{S}_{2}}\) &  &  &  &  &  \\ \hline
+白 & 白 & 赤 & 白 & 白 & 白 & 赤 & 赤 & 白 & 白 & 白 & 赤 & 赤 & 白 & 白 &  &  \\ \hline
+ & \(\downarrow \,\mathrm{S}_{3}\) &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+ & \(\underset{\leftarrow }{\mathrm{S}_{5}}\) &  & \(\underset{\leftarrow }{\mathrm{S}_{4}}\) &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+赤 & 赤 & 白 & 白 & 白 & 赤 & 赤 & 赤 & 白 & 白 & 赤 & 赤 & 赤 & 白 & 白 &  &  \\ \hline
+\end{tabular}
+\end{center}
+
+\smallskip
+いま，各マスは(＊)のように塗られているとする．さいころを続けて\(5\)回投げ，操作\(\mathrm{S}_{1}\,\text{，}\)\allowbreak\(\mathrm{S}_{2}\,\text{，}\)\allowbreak\(\mathrm{S}_{3}\,\text{，}\)\allowbreak\(\mathrm{S}_{4}\,\text{，}\)\allowbreak\(\mathrm{S}_{5}\)をこの順に行う．次の確率をそれぞれ求めよ．
+
+\smallskip
+(1)　\(\mathrm{S}_{5}\)の終了後，マス\(\mathrm{A}_{1}\,\text{，}\)\allowbreak\(\mathrm{A}_{2}\,\text{，}\)\allowbreak\(\mathrm{A}_{3}\,\text{，}\)\allowbreak\(\mathrm{A}_{4}\,\text{，}\)\allowbreak\(\mathrm{A}_{5}\)の色がすべて白である確率
+
+\smallskip
+(2)　\(\mathrm{S}_{5}\)の終了後，マス\(\mathrm{A}_{3}\,\text{，}\)\allowbreak\(\mathrm{A}_{4}\,\text{，}\)\allowbreak\(\mathrm{A}_{5}\)の色がすべて赤である確率
+
+\smallskip
+(3)\(\text{「}\,\mathrm{S}_{5}\)の終了後，マス\(\mathrm{A}_{3}\,\text{，}\)\allowbreak\(\mathrm{A}_{4}\,\text{，}\)\allowbreak\(\mathrm{A}_{5}\)の色がすべて白である」という条件のもとで\(\text{「}\,\mathrm{S}_{5}\)の終了後，マス\(\mathrm{A}_{1}\)と\(\mathrm{A}_{2}\)の色が異なる」という条件付き確率

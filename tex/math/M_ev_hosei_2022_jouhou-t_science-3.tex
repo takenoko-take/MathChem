@@ -1,0 +1,107 @@
+ある数が，\(3\) 進法で表された数であることを示すために，数字の列の右下に \({}_{(3)}\) をつける。ある数が，\(10\) 進法で表された数であるときは，数字の列の右下には何もつけない。
+
+\smallskip
+たとえば，\(10\) 進法で表された \(23\) は，
+\[
+23=18+3+2=2\times 3^{2}+1\times 3^{1}+2\times 3^{0}
+\]
+であるから，\(3\) 進法で表すと \(212_{(3)}\) となる。
+
+\smallskip
+数列 \(\{a_{n}\}\) が，次の \(2\) つの条件により定められている。
+
+\smallskip
+\(\cdot\)　 初項 \(a_{1}=1_{(3)}\) である。
+
+\smallskip
+\(\cdot\)　 \(n=2,\ 3,\ \cdots\) とする。\(n\) を \(3\) で割った余りが \(2\) のとき，\(a_{n}\) を \(3\) 進法で表した数字の列は，\(a_{n-1}\) を \(3\) 進法で表した数字の列の右側に \(0\) を付け加えた列になっている。また，\(n\) を \(3\) で割った余りが \(0\) または \(1\) のとき，\(a_{n}\) を \(3\) 進法で表した数字の列は，\(a_{n-1}\) を \(3\) 進法で表した数字の列の右側に \(1\) を付け加えた列になっている。
+
+\smallskip
+数列 \(\{a_{n}\}\) の最初の \(6\) 項を，それぞれ \(3\) 進法で表すと，
+\[
+\begin{array}{rl} & a_{1}=1_{(3)},\ a_{2}=10_{(3)},\ a_{3}=101_{(3)},\ a_{4}=101\boxed{\text{ア}}_{(3)}, \\  & a_{5}=101\boxed{\text{ア}}\boxed{\text{イ}}_{(3)},\ a_{6}=101\boxed{\text{ア}}\boxed{\text{イ}}\boxed{\text{ウ}}_{(3)}\end{array}
+\]
+である。
+
+\smallskip
+\(a_{3}\) を \(10\) 進法で表すと，\(a_{3}=\boxed{\text{エオ}}\) である。
+
+\smallskip
+数列 \(\{b_{n}\}\) を，\(b_{n}=a_{3n+3}-a_{3n}\) で定める。
+
+\smallskip
+\(b_{1}\) を \(3\) 進法で表すと，\(b_{1}=\boxed{\text{カ}}\boxed{\text{キ}}_{(3)}\) である。
+
+\smallskip
+ただし，\(\boxed{\text{カ}}\)，\(\boxed{\text{キ}}\) については，以下のA群の\textcircled{\scriptsize 0}～⑦からそれぞれ \(1\) つを選べ。ここで，同じものを何回選んでもよい。
+
+\smallskip
+A群
+
+\smallskip
+\textcircled{\scriptsize 0}　 \(000\)　　 ①　 \(001\)　　 ②　 \(010\)　　 ③　 \(011\)
+
+\smallskip
+④　 \(100\)　　 ⑤　 \(101\)　　 ⑥　 \(110\)　　 ⑦　 \(111\)
+
+\smallskip
+\(c_{1}\) を \(3\) と互いに素な正の整数，\(d_{1}\) を正の整数として \(b_{1}=c_{1}\times 3^{d_{1}}\) と表すと，
+\[
+c_{1}=\boxed{\text{クケ}},\quad d_{1}=\boxed{\text{コ}}
+\]
+である。
+\[
+b_{n}=\boxed{\text{サシ}}\times (3^{\boxed{\phantom{\text{ア}}}n})
+\]
+である。
+
+\smallskip
+ただし，\(\boxed{\text{サシ}}\) と \(3\) は互いに素であるとする。
+
+\smallskip
+\(n\) を \(2\) 以上の整数とするとき，
+\[
+a_{3n}=a_{3}+b_{1}+\cdots +b_{n-1}=\dfrac{5}{\boxed{\text{セソ}}}\times (3^{\boxed{\phantom{\text{ア}}}n}-1)
+\]
+である。
+
+\smallskip
+\(a_{3n}>3^{40}\) を満たす \(2\) 以上の整数 \(n\) のうちで，最も小さいものを求めよう。
+
+\smallskip
+そのために，\(2\) 以上の整数 \(N\) が
+\[
+\dfrac{5}{\boxed{\text{セソ}}}\times (3^{\boxed{\phantom{\text{ア}}}N})>3^{40}\quad \cdots \cdots \cdots \cdots \cdots \text{ (i)}
+\]
+を満たすとき，\(a_{3N}>3^{40}\) が成り立つことを，背理法を用いて示す。
+
+\smallskip
+\(N\) が \(\text{(i)}\) を満たすとする。\(a_{3N}>3^{40}\) が成り立たないと仮定すると，
+\[
+3^{40}\geqq \dfrac{5}{\boxed{\text{セソ}}}\times (3^{\boxed{\phantom{\text{ア}}}N}-1)\quad \cdots \cdots \cdots \cdots \cdots \text{ (ii)}
+\]
+となる。\(\text{(i)}\) および \(\text{(ii)}\) より
+\[
+5\times (3^{\boxed{\phantom{\text{ア}}}N})>\boxed{\text{セソ}}\times 3^{40}\geqq 5\times (3^{\boxed{\phantom{\text{ア}}}N}-1)
+\]
+となる。\(\boxed{\text{セソ}}\) \(\times 3^{40}\) は \(3\) の倍数であるから
+\[
+\boxed{\text{セソ}}\times 3^{40}=5\times (3^{\boxed{\phantom{\text{ア}}}N})-\boxed{\text{チ}}\quad \cdots \cdots \cdots \cdots \cdots \text{ (iii)}
+\]
+となる。\(\text{(iii)}\) の右辺は \(3^{40}\) で割り切れないから矛盾である。
+
+\smallskip
+したがって，\(N\) が \(\text{(i)}\) を満たすとき，\(a_{3N}>3^{40}\) が成り立つ。
+
+\smallskip
+\(\text{(i)}\) を満たす \(2\) 以上の整数のうちで最小のものを \(A\) とすると，
+\[
+3^{40}\geqq \dfrac{5}{\boxed{\text{セソ}}}\times \{3^{\boxed{\phantom{\text{ア}}}(A-1)}\}>a_{3(A-1)}
+\]
+となる。
+
+\smallskip
+整数 \(m\) に対して \(m\leqq \log_{3}\dfrac{\boxed{\text{セソ}}}{5}<m+1\) が成り立つとすると，\(m=\boxed{\text{ツ}}\) である。
+
+\smallskip
+\(a_{3n}>3^{40}\) を満たす \(2\) 以上の整数 \(n\) のうちで，最も小さいものは \(\boxed{\text{テト}}\) である。

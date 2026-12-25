@@ -1,0 +1,52 @@
+次の問題文の空欄にもっとも適する答えを解答群から選び，その記号をマーク解答用紙にマークせよ。ただし，同じ記号を \(2\) 度以上用いてもよい。
+
+\smallskip
+コインを繰り返し投げ，連続した \(3\) 回が順に，表\(\to\)裏\(\to\)表，あるいは，裏\(\to\)表\(\to\)裏，というパターンが出たときにコイン投げを終了する。\(n\geqq 3\) に対し，コインをちょうど \(n\) 回投げて終了する確率を \(p_{n}\) とする。以下の手順により \(p_{n}\) を求める。
+
+\smallskip
+コインを \(n\) 回投げて「まだ終了していないが \(n+1\) 回目に表が出たら終了する」または「まだ終了していないが \(n+1\) 回目に裏が出たら終了する」という状態にある確率を \(r_{n}\) とする。また，コインを \(n\) 回投げて「まだ終了しておらず，\(n+1\) 回目に表が出ても裏が出ても終了しない」という状態にある確率を \(s_{n}\) とする。このとき，\(r_{3}=\dfrac{1}{4},\ s_{3}=\) \(\boxed{\text{ク}}\)，\(r_{4}=\dfrac{1}{4},\ s_{4}=\) \(\boxed{\text{ケ}}\) である。ここで \(r_{n+1}\) と \(s_{n+1}\) を \(r_{n},\ s_{n}\) を用いて表すと，それぞれ
+\[
+r_{n+1}=\boxed{\text{コ}},\qquad s_{n+1}=\boxed{\text{サ}}
+\]
+となる。これらにより \(s_{n}\) の \(3\) 項間の漸化式が得られる。
+
+\smallskip
+この \(3\) 項間の漸化式は，\(\alpha <\beta\) として
+\[
+s_{n+2}-\alpha s_{n+1}=\beta (s_{n+1}-\alpha s_{n}),\qquad s_{n+2}-\beta s_{n+1}=\alpha (s_{n+1}-\beta s_{n})
+\]
+の形で表すことができる。この \(\alpha ,\ \beta\) はそれぞれ \(\alpha =\) \(\boxed{\text{シ}}\)，\(\beta =\) \(\boxed{\text{ス}}\) である。上の第 \(1\) 式を計算すると
+\[
+s_{n+2}-\alpha s_{n+1}=\boxed{\text{セ}}\ \beta ^{n-2}=\beta ^{\boxed{\text{ソ}}}
+\]
+となる。第 \(2\) 式についても同様に計算し，これらを連立して解くと，\(s_{n}\) の一般項が
+\[
+s_{n}=\boxed{\text{タ}}\ (\beta ^{n}-\alpha ^{n})\qquad (n\geqq 3)
+\]
+となることがわかる。よって，\(p_{n}\) の一般項は
+\[
+p_{n}=\boxed{\text{チ}}\ (\beta ^{n-2}-\alpha ^{n-2})\qquad (n\geqq 3)
+\]
+となる。
+
+\smallskip
+問題 \(\mathrm{I}\mathrm{I}\) のク，ケの解答群
+\[
+\begin{array}{lllllll}\text{(a)}\dfrac{1}{8} & \text{(b)}\dfrac{1}{4} & \text{(c)}\dfrac{3}{8} & \text{(d)}\dfrac{1}{2} & \text{(e)}\dfrac{5}{8} & \text{(f)}\dfrac{3}{4} & \text{(g)}\dfrac{7}{8}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のコ，サの解答群
+\[
+\begin{array}{lllll}\text{(a)}\dfrac{1}{2}r_{n} & \text{(b)}\dfrac{1}{2}s_{n} & \text{(c)}\dfrac{1}{2}r_{n}+\dfrac{1}{2}s_{n} & \text{(d)}\dfrac{1}{4}r_{n}+\dfrac{3}{4}s_{n} & \text{(e)}\dfrac{3}{4}r_{n}+\dfrac{1}{4}s_{n}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のシ，ス，セの解答群
+\[
+\begin{array}{llll}\text{(a)}\dfrac{1-\sqrt{5}}{2} & \text{(b)}\dfrac{1+\sqrt{5}}{2} & \text{(c)}\dfrac{1-\sqrt{5}}{4} & \text{(d)}\dfrac{1+\sqrt{5}}{4} \\ [1.2em]\text{(e)}\dfrac{2-\sqrt{5}}{4} & \text{(f)}\dfrac{2+\sqrt{5}}{4} & \text{(g)}\dfrac{1-2\sqrt{5}}{4} & \text{(h)}\dfrac{1+2\sqrt{5}}{4} \\ [1.2em](i)\dfrac{2-\sqrt{5}}{8} & \text{(j)}\dfrac{2+\sqrt{5}}{8} & \text{(k)}\dfrac{1-2\sqrt{5}}{8} & \text{(l)}\dfrac{1+2\sqrt{5}}{8} \\ [1.2em]\text{(m)}\dfrac{4-\sqrt{5}}{8} & \text{(n)}\dfrac{4+\sqrt{5}}{8} & \text{(o)}\dfrac{1-4\sqrt{5}}{8} & \text{(p)}\dfrac{1+4\sqrt{5}}{8}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のソの解答群
+\[
+\begin{array}{llll}\text{(a)}n-1 & \text{(b)}n & \text{(c)}n+1 & \text{(d)}n+2\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のタ，チの解答群
+\[
+\begin{array}{llll}\text{(a)}\sqrt{5} & \text{(b)}2\sqrt{5} & \text{(c)}\dfrac{\sqrt{5}}{2} & \text{(d)}\dfrac{\sqrt{5}}{4} \\ [1.2em]\text{(e)}1+\sqrt{5} & \text{(f)}1+2\sqrt{5} & \text{(g)}\dfrac{1}{\sqrt{5}} & \text{(h)}\dfrac{1+\sqrt{5}}{2} \\ [1.2em]\text{(j)}\dfrac{2}{\sqrt{5}} & \text{(k)}\dfrac{1}{2\sqrt{5}} & \text{(l)}\dfrac{1}{4\sqrt{5}} & \end{array}
+\]

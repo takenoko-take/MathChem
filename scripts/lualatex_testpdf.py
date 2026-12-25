@@ -1054,6 +1054,10 @@ def prepare_booklet(job, site_root, tools, build_dir, options, notifier=None):
                 mode = 'svg'
                 mode_note = 'スキャン原版をLuaLaTeXで組版'
                 review_lines.append('%s: OCR誤読を避けるため原版を使用' % label)
+            elif not can_svg and has_tex:
+                mode = 'tex'
+                mode_note = 'TeX本文（review・SVGなし）'
+                review_lines.append('%s: review のTeX本文を使用（SVGなし）' % label)
             elif options['useReviewTex'] and has_tex:
                 mode = 'tex'
                 mode_note = 'TeX下書き（review・要確認）'

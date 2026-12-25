@@ -456,8 +456,91 @@
     return items;
   }
 
+  function normalizeMathExtraCatalog(rawList, bodyMap) {
+    if (!Array.isArray(rawList)) return [];
+    var bodies = bodyMap && typeof bodyMap === 'object' ? bodyMap : Object.create(null);
+    var seen = Object.create(null);
+    var items = [];
+    rawList.forEach(function (raw) {
+      if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return;
+      var rawId = C.singleLine(raw.id);
+      if (!rawId || !/^[A-Za-z0-9_-]+$/.test(rawId) || seen[rawId]) return;
+      seen[rawId] = true;
+
+      var yearValue = Number(raw.year);
+      if (!isFinite(yearValue)) yearValue = parseInt(C.singleLine(raw.year), 10);
+      var year = isFinite(yearValue) ? yearValue : 0;
+
+      var university = C.singleLine(raw.university);
+      var number = C.singleLine(raw.number);
+      var faculty = C.singleLine(raw.faculty);
+      var schedule = C.singleLine(raw.schedule);
+      var format = C.singleLine(raw.format);
+      var content = multilineText(raw.content);
+      var field = C.singleLine(raw.field);
+      var difficultyRaw = C.singleLine(raw.difficulty);
+      var difficulty = mapCatalogDifficulty(difficultyRaw);
+      var tags = normalizeCatalogTags(raw.tags);
+      var url = safeExternalUrl(raw.url);
+      var pdf = safeExternalUrl(raw.pdf);
+      var sourceKey = C.singleLine(raw.sourceKey) || 'math-extra';
+      var sourceLabel = C.singleLine(raw.sourceLabel) || '数学過去問カタログ';
+      var sourceBadge = C.singleLine(raw.sourceBadge) || '数学過去問';
+      var bodyText = typeof bodies[rawId] === 'string' ? bodies[rawId] : '';
+      var figData = normalizeChemPages(raw.figures, 'assets/math-extra/');
+      var facultySchedule = [faculty, schedule].filter(Boolean).join('・') || '未設定';
+      var contentLine = C.singleLine(content);
+      var fieldTitle = field.replace(/[ \u3000]+/g, '・');
+      var titleBase = fieldTitle
+        ? (contentLine && contentLine !== field ? fieldTitle + '（' + contentLine + '）' : fieldTitle)
+        : (contentLine || university || '入試問題');
+      var title = truncateText(number ? number + '：' + titleBase : titleBase, 120);
+
+      items.push({
+        id: CATALOG_ID_PREFIX + rawId,
+        catalog: true,
+        catalogId: rawId,
+        catalogType: 'math',
+        hasTexBody: true,
+        isKomon: !!KOMON_IDS.math[rawId],
+        sourceKey: sourceKey,
+        sourceLabel: sourceLabel,
+        sourceBadge: sourceBadge,
+        subject: 'math',
+        kind: 'past',
+        title: title,
+        university: university || '未設定',
+        year: year,
+        faculty: facultySchedule,
+        facultyName: faculty,
+        schedule: schedule,
+        number: number,
+        format: format,
+        content: content,
+        field: field || '未設定',
+        difficulty: difficulty,
+        difficultyRaw: difficultyRaw,
+        source: sourceLabel,
+        tags: tags,
+        bodyText: bodyText,
+        question: bodyText,
+        answer: '',
+        url: url,
+        pdf: pdf,
+        figures: figData.urls,
+        svgUrl: '',
+        pageUrls: [],
+        sample: false,
+        createdAt: '',
+        updatedAt: ''
+      });
+    });
+    return items;
+  }
+
   function normalizeAllCatalogs() {
     var items = normalizeCatalog(window.UEE_CATALOG);
+    items = items.concat(normalizeMathExtraCatalog(window.MATH_EXTRA_CATALOG, window.MATH_EXTRA_BODY));
     Object.keys(CHEM_SOURCE_CONFIGS).forEach(function (key) {
       var config = CHEM_SOURCE_CONFIGS[key];
       items = items.concat(normalizeChemCatalog(window[config.globalName], key));
@@ -1568,13 +1651,15 @@
   }
 
   function updateGlobalMeta() {
-    var mathCount = 0;
+    var ueeCount = 0;
+    var mathExtraCount = 0;
     var chemUnivCount = 0;
     var chemCenterCount = 0;
     var chemBookletMap = Object.create(null);
     state.catalog.forEach(function (q) {
       if (!isChemCatalog(q)) {
-        mathCount += 1;
+        if (q.sourceKey === 'math-uee') ueeCount += 1;
+        else mathExtraCount += 1;
         return;
       }
       if (q.bookletId) {
@@ -1588,14 +1673,16 @@
     var total = state.questions.length + state.catalog.length;
     setText(dom.headerCount, total);
     var countParts = ['個人 ' + state.questions.length + '件'];
-    if (mathCount) countParts.push('U-mathDB ' + mathCount + '件');
+    if (ueeCount) countParts.push('U-mathDB ' + ueeCount + '件');
+    if (mathExtraCount) countParts.push('数学・追加 ' + mathExtraCount + '件');
     if (chemUnivCount) countParts.push('化学・大学 ' + chemUnivCount + '問（' + chemBookletCount + '冊子）');
     if (chemCenterCount) countParts.push('化学・センター ' + chemCenterCount + '冊子');
     dom.headerCount.title = countParts.join('／');
     dom.catalogNotice.hidden = state.catalog.length === 0;
     if (state.catalog.length) {
       var catalogParts = [];
-      if (mathCount) catalogParts.push('U-mathDB ' + mathCount + '件');
+      if (ueeCount) catalogParts.push('U-mathDB ' + ueeCount + '件');
+      if (mathExtraCount) catalogParts.push('数学・追加 ' + mathExtraCount + '件');
       if (chemUnivCount) catalogParts.push('化学・大学 ' + chemUnivCount + '問（' + chemBookletCount + '冊子）');
       if (chemCenterCount) catalogParts.push('化学・センター ' + chemCenterCount + '冊子');
       setText(dom.catalogNoticeText, '読み取り専用の過去問カタログ（' + catalogParts.join('・') + '）は、解答・解説を含みません。個人データとは分けて扱い、OneDriveへの保存やJSONバックアップには含めません。化学の大学過去問は大問ごとに分割して収録し、冊子情報・大問番号・分野・キーワードを大問単位で検索できます。化学の複数ページ問題はページ移動・拡大表示・全ページ印刷に対応し、ページ画像が未登録の場合は出典ページと問題PDFのリンクのみ利用できます。');
@@ -1683,7 +1770,9 @@
 
   function buildCatalogLinks(q, compact) {
     var links = [];
-    var urlLabel = isMathCatalog(q) ? 'U-mathDBの出典ページ' : '出典ページを開く';
+    var urlLabel = q.sourceKey === 'math-uee'
+      ? 'U-mathDBの出典ページ'
+      : (isMathCatalog(q) ? catalogSourceLabel(q) + 'の出典ページ' : '出典ページを開く');
     if (q.url) links.push(catalogExternalLink(q.url, urlLabel, compact));
     else links.push(h('span', { class: compact ? 'viewer-link viewer-link--missing' : 'catalog-source__missing', text: '出典ページのリンクはありません。' }));
     if (q.pdf) links.push(catalogExternalLink(q.pdf, '問題PDFを開く', compact));
@@ -1768,7 +1857,7 @@
       h('div', { class: 'meta-item' }, h('dt', { text: '分野' }), h('dd', { text: q.field })),
       h('div', { class: 'meta-item' }, h('dt', { text: '形式' }), h('dd', { text: q.format || '—' })),
       h('div', { class: 'meta-item' },
-        h('dt', { text: isMathCatalog(q) ? '難易度（U-mathDB表記）' : '難易度' }),
+        h('dt', { text: q.sourceKey === 'math-uee' ? '難易度（U-mathDB表記）' : '難易度' }),
         h('dd', null, difficultyDd)
       ),
       h('div', { class: 'meta-item meta-item--wide' },
@@ -1803,7 +1892,40 @@
       sectionHeading('問題', 'QUESTION')
     );
 
-    if (pageCount === 0) {
+    if (q.hasTexBody) {
+      zoomBtn.hidden = true;
+      var texBody = h('div', { class: 'catalog-tex-body' });
+      var rawText = q.bodyText || q.question || '';
+      var figs = Array.isArray(q.figures) ? q.figures : [];
+      var usedFigs = Object.create(null);
+      var parts = rawText.split(/\[\[FIG:(\d+)\]\]/);
+      for (var pi = 0; pi < parts.length; pi += 1) {
+        if (pi % 2 === 0) {
+          var seg = parts[pi];
+          if (seg && seg.trim()) {
+            var partEl = h('div', { class: 'catalog-tex-text' });
+            C.renderMath(partEl, seg.trim());
+            texBody.appendChild(partEl);
+          }
+        } else {
+          var fIdx = Number(parts[pi]);
+          if (fIdx >= 0 && fIdx < figs.length && figs[fIdx]) {
+            usedFigs[fIdx] = true;
+            texBody.appendChild(h('figure', { class: 'catalog-tex-fig' },
+              h('img', { src: figs[fIdx], alt: q.title + ' の問題図', loading: 'lazy' })
+            ));
+          }
+        }
+      }
+      figs.forEach(function (src, idx) {
+        if (!usedFigs[idx] && src) {
+          texBody.appendChild(h('figure', { class: 'catalog-tex-fig' },
+            h('img', { src: src, alt: q.title + ' の問題図', loading: 'lazy' })
+          ));
+        }
+      });
+      questionSection.appendChild(texBody);
+    } else if (pageCount === 0) {
       var linkOnlyFigure = h('figure', { class: 'catalog-figure catalog-figure--linkonly' },
         h('div', { class: 'catalog-figure__missing catalog-figure__linkonly' },
           icon('info'),
@@ -1929,7 +2051,9 @@
     ));
 
     var footnoteText;
-    if (isChemCatalog(q)) {
+    if (q.hasTexBody) {
+      footnoteText = '出典：' + sourceLabel + '　／　問題本文は LaTeX（KaTeX）でオフライン描画しています。';
+    } else if (isChemCatalog(q)) {
       footnoteText = '出典：' + sourceLabel + '　／　' + (pageCount === 0
         ? '問題画像（SVG）は未登録のため、出典ページと問題PDFのリンクのみ利用できます。'
         : '問題本文は' + (pageCount > 1 ? '全' + pageCount + 'ページの' : '') + 'SVG画像です。');

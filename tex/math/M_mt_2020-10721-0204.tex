@@ -1,0 +1,67 @@
+\(n\)を自然数とする．\(3\)種類の文字\(\mathrm{A}\,\text{，}\)\allowbreak\(\mathrm{B}\,\text{，}\)\allowbreak\(\mathrm{C}\)を用いて長さ\(n\)の文字列を作ることを考える．このような文字列のうち，以下の条件を満たすものを\(\mathrm{AB}\)禁止文字列と呼ぶ．
+
+\smallskip
+条件：文字\(\mathrm{A}\,\text{，}\)\allowbreak\(\mathrm{B}\)がこの順に連続kして現れない．
+
+\smallskip
+たとえば，長さ\(5\)の文字列\(\mathrm{AACBA}\)は\(\mathrm{AB}\)禁止文字列であるが，\(\mathrm{CABAC}\)は\(\mathrm{AB}\)禁止文字列ではない．長さ\(n\)の\(\mathrm{AB}\)禁止文字列の個数を\(P_{n}\)と書く．たとえば，長さ\(1\)の文字列はすべて\(\mathrm{AB}\)禁止文字列だから\(P_{1}=3\)であり，長さ\(2\)の文字列は\(\mathrm{AB}\)を除いてすべて\(\mathrm{AB}\)禁止文字列だから\(P_{2}=8\)である．以下の問いに答えよ．
+
+\smallskip
+(1)　長さ\(n\)の\(\mathrm{AB}\)禁止文字列のうち，末尾が\(\mathrm{A}\)のものの個数を\(P_{n}^{\mathrm{A}}\)とおく．同様に末尾が\(\mathrm{B}\,\text{，}\)末尾が\(\mathrm{C}\)であるような長さ\(n\)の\(\mathrm{AB}\)禁止文字列の個数をそれぞれ\(P_{n}^{\mathrm{B}}\,\text{，}\)\allowbreak\(P_{n}^{\mathrm{C}}\)とおく．このとき，三つの等式
+
+\smallskip
+\[
+P_{n+1}^{\mathrm{A}}=P_{n}\,\text{，}\quad P_{n+1}^{\mathrm{C}}=P_{n}\,\text{，}\quad P_{n+1}^{\mathrm{B}}=P_{n}^{\mathrm{B}}+P_{n}^{\mathrm{C}}
+\]
+
+\smallskip
+\hspace{1em}が成り立つ．理由を説明せよ．
+
+\smallskip
+(2)　等式
+
+\smallskip
+\[
+P_{n+2}=3P_{n+1}-P_{n}
+\]
+
+\smallskip
+\hspace{1em}が成り立つことを示せ．
+
+\smallskip
+(3)　二次方程式
+
+\smallskip
+\[
+x^{2}-3x+1=0
+\]
+
+\smallskip
+\hspace{1em}の解を\(\alpha \,\text{，}\)\allowbreak\(\beta\)（ただし\(\alpha <\beta\)）とおく．等式
+
+\smallskip
+\[
+P_{n+2}-\alpha P_{n+1}=\beta (P_{n+1}-\alpha P_{n})
+\]
+
+\smallskip
+\hspace{1em}および
+
+\smallskip
+\[
+P_{n+2}-\beta P_{n+1}=\alpha (P_{n+1}-\beta P_{n})
+\]
+
+\smallskip
+\hspace{1em}が成り立つことを示せ．
+
+\smallskip
+(4)　極限
+
+\smallskip
+\[
+\displaystyle\lim\limits_{n\to \infty }\dfrac{P_{n+1}}{P_{n}}
+\]
+
+\smallskip
+\hspace{1em}を調べよ．

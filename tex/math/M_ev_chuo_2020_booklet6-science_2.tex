@@ -1,0 +1,48 @@
+次の問題文の空欄にもっとも適する答えを解答群から選び，その記号をマーク解答用紙にマークせよ。ただし，同じ記号を \(2\) 度以上用いてもよい。
+
+\smallskip
+サイコロを振って数直線上にある点 \(\mathrm{R}\) を動かす。\(3\) または \(6\) の目が出た場合は \(\mathrm{R}\) を正の方向に \(2\) 動かし，それ以外の目が出た場合は負の方向に \(1\) 動かす。最初に \(\mathrm{R}\) が原点にあったとして，\(n\) 回サイコロを振った後に \(\mathrm{R}\) が点 \(x\) にある確率を \(P_{n}(x)\) （ただし \(x\) は整数）とおく。与えられた \(n\) に対し，\(P_{n}(x),\ xP_{n}(x)\) を最大にする \(x\) を求めてみよう。
+
+\smallskip
+\(n\) 回サイコロを振ったうち，\(3\) または \(6\) の目が出た回数を \(s\) とすれば，\(\mathrm{R}\) の位置は \(x=2s-(n-s)=3s-n\) であり，\(P_{n}(x)=\) \(\boxed{\text{ス}}\) が成り立つ。\(P_{n}(x)\) が最大となるためには
+\[
+\dfrac{P_{n}(x-3)}{P_{n}(x)}=\boxed{\text{セ}}\leqq 1,\qquad \dfrac{P_{n}(x+3)}{P_{n}(x)}=\boxed{\text{ソ}}\leqq 1
+\]
+が必要であり，このとき \(\boxed{\text{タ}}\)\allowbreak\(\leqq 3s=x+n\leqq\) \(\boxed{\text{チ}}\) が成り立つ。したがって \(k=1,\ 2,\ 3,\ \cdots\) に対して，\(n=3k-2\) のときは \(P_{n}(-1)\) が最大，\(n=3k-1\) のときは \(P_{n}(-2)=P_{n}(1)\) が最大，\(n=3k\) のときは \(P_{n}(0)\) が最大となる。
+
+\smallskip
+次に \(xP_{n}(x)\) を最大にする \(x\) を求めよう。そのような \(x=3s-n\) は正である。\(Q_{n}(s)=(3s-n)\times P_{n}(3s-n)\) とおくと，\(Q_{n}(s)=(3s-n)\times\) \(\boxed{\text{ス}}\) である。したがって，\(s>0,\ Q_{n}(s)>0\) ならば
+\[
+\dfrac{Q_{n}(s+1)}{Q_{n}(s)}=\boxed{\text{ツ}}
+\]
+であり，この比が \(1\) 以下になる必要十分条件は \(\boxed{\text{テ}}\)\allowbreak\(\geqq 0\)，すなわち \(3s\geqq\) \(\boxed{\text{ト}}\) である。以上により，\(L=\) \(\boxed{\text{ト}}\) とおくと，\(L\) が整数で \(3\) の倍数である場合，\(Q_{n}(s)=xP_{n}(x)\) は \(s\) が \(\boxed{\text{ナ}}\) のとき最大である。それ以外の場合は，\(s\) が \(\boxed{\text{ニ}}\) のときが最大である。
+
+\smallskip
+問題 \(\mathrm{I}\mathrm{I}\) のスの解答群
+\[
+\begin{array}{llll}\text{(a)}\dfrac{n!}{s!\ (n-s)!\ 3^{n}} & \text{(b)}\dfrac{n!\ 2^{s}}{s!\ (n-s)!\ 3^{n}} & \text{(c)}\dfrac{n!\ 2^{n-s}}{s!\ (n-s)!\ 3^{n}} & \text{(d)}\dfrac{n!\ 2^{n}}{s!\ (n-s)!\ 3^{n}}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のセ，ソの解答群
+\[
+\begin{array}{llll}\text{(a)}\dfrac{s}{2(n-s+1)} & \text{(b)}\dfrac{s}{2(n-s)} & \text{(c)}\dfrac{2s}{n-s} & \text{(d)}\dfrac{2s}{n-s+1} \\ [1.2em]\text{(e)}\dfrac{n-s-1}{2(s+1)} & \text{(f)}\dfrac{n-s}{2(s+1)} & \text{(g)}\dfrac{2(n-s-1)}{s+1} & \text{(h)}\dfrac{2(n-s)}{s+1}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のタ，チの解答群
+\[
+\begin{array}{lllllll}\text{(a)}n-3 & \text{(b)}n-2 & \text{(c)}n-1 & \text{(d)}n & \text{(e)}n+1 & \text{(f)}n+2 & \text{(g)}n+3\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のツの解答群
+\[
+\begin{array}{ll}\text{(a)}\dfrac{(3s-n+3)(n-s-1)}{2(3s-n)(s+1)} & \text{(b)}\dfrac{(3s-n+3)(n-s)}{2(3s-n)(s+1)} \\ [1.2em]\text{(c)}\dfrac{(3s-n+3)(n-s)}{2(3s-n)s} & \text{(d)}\dfrac{(3s-n+3)(n-s+1)}{2(3s-n)(s+1)}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のテの解答群
+\[
+\begin{array}{ll}\text{(a)}9s^{2}-3(2n+3)s+(n+3)(n-2) & \text{(b)}9s^{2}-3(2n+1)s+(n+2)(n-3) \\ [0.8em]\text{(c)}9s^{2}-3(2n-1)s+(n+1)(n-4) & \text{(d)}9s^{2}-3(2n-3)s+n(n-5)\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のトの解答群
+\[
+\begin{array}{lll}\text{(a)}n-\dfrac{3}{2}+\dfrac{\sqrt{8n+9}}{2} & \text{(b)}n-\dfrac{1}{2}+\dfrac{\sqrt{8n+17}}{2} & \text{(c)}n+\dfrac{1}{2}+\dfrac{\sqrt{8n+25}}{2}\end{array}
+\]
+問題 \(\mathrm{I}\mathrm{I}\) のナ，ニの解答群
+\[
+\begin{array}{ll}\text{(a) }\dfrac{L}{3}\text{ より小さい最大の整数} & \text{(b)}\dfrac{L}{3} \\ \text{[1.2em] (c) }\dfrac{L}{3}\text{ より大きい最小の整数} & \text{(d) }\dfrac{L}{3}\text{ または }\dfrac{L}{3}+1\end{array}
+\]

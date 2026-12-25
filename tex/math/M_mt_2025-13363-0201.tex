@@ -1,0 +1,45 @@
+正の実数\(a\)を含む定積分
+
+\smallskip
+\[
+F(a)=\displaystyle\int_{0}^{\frac{1}{a}}\dfrac{e^{-ax}}{1+x}dx
+\]
+
+\smallskip
+の近似値を次の手順で求めたい．
+
+\smallskip
+(1)　\(x\geqq 0\)のとき，任意の自然数\(n\)に対して
+
+\smallskip
+\[
+\dfrac{1}{1+x}-\displaystyle\sum\limits_{k=0}^{n-1}(-x)^{k}=\dfrac{(-x)^{n}}{1+x}
+\]
+
+\smallskip
+\hspace{1em}が成り立つことを証明せよ．
+
+\smallskip
+(2)　\(k\)を\(0\)以上の整数とし，
+
+\smallskip
+\[
+I_{k}(a)=\displaystyle\int_{0}^{\frac{1}{a}}(-x)^{k}e^{-ax}dx
+\]
+
+\smallskip
+\hspace{1em}とおく．このとき，\(I_{0}(a)\text{，}\)\allowbreak\(I_{1}(a)\)を求めよ．
+
+\smallskip
+(3)　任意の自然数\(n\)に対して
+
+\smallskip
+\[
+|\displaystyle\int_{0}^{\frac{1}{a}}\dfrac{(-x)^{n}e^{-ax}}{1+x}dx|\leqq \dfrac{1}{(n+1)a^{n+1}}
+\]
+
+\smallskip
+\hspace{1em}が成り立つことを証明せよ．
+
+\smallskip
+(4)　(1)，(2)，(3)の結果を利用して\(F(10)\)の近似値を小数第\(3\)位まで求めよ．また，求めた近似値と真の値との差が\(0.001\)未満である理由を説明せよ．ただし，必要ならば\(e^{-1}=0.368\)として使ってよい．

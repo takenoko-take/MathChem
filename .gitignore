@@ -3,6 +3,7 @@ questions.json
 lists.json
 *.pdf
 !tex/chem/figures/ct_*.pdf
+!tex/math/figures/mf_*.pdf
 *.report.txt
 *.zip
 __pycache__/

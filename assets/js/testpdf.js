@@ -352,12 +352,47 @@
      KaTeX のインラインブロック内では改行が入らないため、数式が分断されない。
      ------------------------------------------------------------------------ */
 
-  function textFlowEl(text) {
+  function renderTextWithFigures(el, text, figures) {
+    var figs = Array.isArray(figures) ? figures : [];
+    if (!figs.length) {
+      C.renderMath(el, text || '');
+      return;
+    }
+    var used = Object.create(null);
+    var parts = String(text || '').split(/\[\[FIG:(\d+)\]\]/);
+    for (var i = 0; i < parts.length; i += 1) {
+      if (i % 2 === 0) {
+        var seg = parts[i];
+        if (seg && seg.trim()) {
+          var partEl = h('div', { class: 'tp-text-part' });
+          C.renderMath(partEl, seg.trim());
+          el.appendChild(partEl);
+        }
+      } else {
+        var fIdx = Number(parts[i]);
+        if (fIdx >= 0 && fIdx < figs.length && figs[fIdx]) {
+          used[fIdx] = true;
+          el.appendChild(h('figure', { class: 'tp-fig' },
+            h('img', { class: 'tp-fig__img', alt: '', src: figs[fIdx] })
+          ));
+        }
+      }
+    }
+    figs.forEach(function (src, idx) {
+      if (!used[idx] && src) {
+        el.appendChild(h('figure', { class: 'tp-fig' },
+          h('img', { class: 'tp-fig__img', alt: '', src: src })
+        ));
+      }
+    });
+  }
+
+  function textFlowEl(text, figures) {
     var el = h('div', {
       class: 'tp-body--text tp-flow',
       style: 'font-size:' + BODY_FONT + 'pt;line-height:' + mm(LINE_PITCH) + ';'
     });
-    C.renderMath(el, text || '');
+    renderTextWithFigures(el, text || '', figures);
     return el;
   }
 
@@ -454,7 +489,7 @@
     if (q.catalog && q.svgUrl) {
       buildMathBody(q, s);
     } else {
-      var flow = textFlowEl(q.question || '');
+      var flow = textFlowEl(q.question || '', q.figures);
       s.appendChild(flowClip(flow, BODY_TOP));
       registerFlow(flow, s, CONT_TOP, 'content');
     }

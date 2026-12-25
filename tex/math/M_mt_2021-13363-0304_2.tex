@@ -1,0 +1,58 @@
+\(xy\)平面上の\(x\)座標も\(y\)座標も整数である点を格子点とよぶ．\(x\geqq 0\)かつ\(y\geqq 0\)の表す領域にある格子点に次の規則で\(1\)個ずつ石をおいていく．ただし，\(1\)つの格子点には\(2\)個以上の石をおくことはできない．
+
+\smallskip
+(i)　最初に原点\((0,0)\)に石をおく．
+
+\smallskip
+\hspace{1em}(ii)(a)　\(x\)軸上の格子点にはその\(1\)つ左の格子点に石がある場合に，石をおくことができる．
+
+\smallskip
+\hspace{1em}(b)　\(y\)軸上の格子点にはその\(1\)つ下の格子点に石がある場合に，石をおくことができる．
+
+\smallskip
+\hspace{1em}(c)　\(x\)軸上にもなく，\(y\)軸上にもない格子点にはその\(1\)つ下と\(1\)つ左の格子点の両方に石がある場合に，石をおくことができる．
+
+\smallskip
+(iii)　石をおくことができる格子点が複数ある場合は，等しい確率で格子点を\(1\)つ選び，石をおく．
+
+\smallskip
+例えば，石を\(3\)個おくとき，\(x\)軸上に石が\(3\)個とも並ぶ確率は\(\dfrac{1}{4}\)である．また，\(3\)点\((0,0)\text{，}\)\allowbreak\((1,0)\text{，}\)\allowbreak\((0,1)\)に石がおかれる確率は\(\dfrac{1}{2}\)である．
+
+\smallskip
+(1)　石を\(4\)個おくとき，\(4\)点\((0,0)\text{，}\)\allowbreak\((1,0)\text{，}\)\allowbreak\((2,0)\text{，}\)\allowbreak\((0,1)\)に石がおかれる確率は\(\dfrac{\boxed{\text{テ}}}{\boxed{\text{ト}}}\)である．
+
+\smallskip
+\(a\,\text{，}\)\allowbreak\(b\)を正の整数とする．石を\((a+b+1)\)個おくとき，原点\((0,0)\text{，}\)\allowbreak\(x\)軸上の格子点\((1,0)\text{，}\)\allowbreak\((2,0)\text{，}\)\allowbreak\(\cdots \,\text{，}\)\allowbreak\((a,0)\text{，}\)\allowbreak\(y\)軸上の格子点\((0,1)\text{，}\)\allowbreak\((0,2)\text{，}\)\allowbreak\(\cdots \,\text{，}\)\allowbreak\((0,b)\)にのみ石がおかれる確率を\(P_{a,b}\)とする．また，\(P_{a,0}\)は格子点\((0,0)\text{，}\)\allowbreak\((1.0)\text{，}\)\allowbreak\((2.0)\text{，}\)\allowbreak\(\cdots \,\text{，}\)\allowbreak\((a.0)\)にのみ石がおかれる確率とする．(1)の確率は\(P_{2,1}\)である．
+
+\smallskip
+(2)　\(a\geqq 2\,\text{，}\)\allowbreak\(b\geqq 2\)とすると，
+
+\smallskip
+\[
+P_{a.b}=\dfrac{\boxed{\text{ナ}}}{\boxed{\text{ニ}}}P_{a-1,b}+\dfrac{\boxed{\text{ヌ}}}{\boxed{\text{ネ}}}P_{a,b-1}
+\]
+
+\smallskip
+\hspace{1em}が成り立つ．
+
+\smallskip
+\hspace{1em}また，\(a\geqq 2\)とすると，
+
+\smallskip
+\[
+P_{a.1}=\dfrac{\boxed{\text{ノ}}}{\boxed{\text{ハ}}}P_{n-1,1}+\dfrac{\boxed{\text{ヒ}}}{\boxed{\text{フ}}}P_{a,0}
+\]
+
+\smallskip
+\hspace{1em}が成り立つ．
+
+\smallskip
+(3)　\(a\geqq 1\)のとき，\(P_{a,0}=(\dfrac{\boxed{\text{ヘ}}}{\boxed{\text{ホ}}})^{a}\)であり，
+
+\smallskip
+\[
+P_{a,1}=\dfrac{\boxed{\text{マ}}}{\boxed{\text{ミ}}}(\dfrac{\boxed{\text{ム}}}{\boxed{\text{メ}}})^{a}+\dfrac{\boxed{\text{モ}}}{\boxed{\text{ヤ}}}(\dfrac{\boxed{\text{ユ}}}{\boxed{\text{ヨ}}})^{a}
+\]
+
+\smallskip
+\hspace{1em}である．ただし，\(\dfrac{\boxed{\text{ム}}}{\boxed{\text{メ}}}<\dfrac{\boxed{\text{ユ}}}{\boxed{\text{ヨ}}}\)とする．

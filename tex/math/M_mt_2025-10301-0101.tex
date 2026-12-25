@@ -1,0 +1,37 @@
+中身の見えない箱が\(1\)つあり，その中に白いカードが\(4\)枚，黒いカードが\(3\)枚入っている．
+
+\smallskip
+以下の操作IからIVを順に一度ずつ行う．
+
+\smallskip
+\hspace{1em}操作I　箱からカードを無作為に\(1\)枚取り出し，手元に置く．
+
+\smallskip
+\hspace{1em}操作II　箱からカードを無作為に\(1\)枚取り出し，手元に置く．
+
+\smallskip
+\hspace{1em}操作III　箱からカードを無作為に\(1\)枚取り出し，手元に置き，操作Iで取り出したカードを箱の中に戻す．
+
+\smallskip
+\hspace{1em}操作IV　箱からカードを無作為に\(1\)枚取り出し，手元に置き，操作IIIで取り出したカードを箱の中に戻す．
+
+\smallskip
+例えば，操作I，II，III，IVで白，黒，黒，白の順でカードが取り出されたとする．箱の中に入っているカードの枚数を\(\begin{pmatrix}\text{白いカードの枚数} \\ \text{黒いカードの枚数}\end{pmatrix}\)で表すとき，箱の中は
+
+\smallskip
+\hspace{1em}\(\begin{pmatrix}4 \\ 3\end{pmatrix}\)\allowbreak\(\xrightarrow{\text{I}}\begin{pmatrix}3 \\ 3\end{pmatrix}\)\allowbreak\(\xrightarrow{\text{II}}\begin{pmatrix}3 \\ 2\end{pmatrix}\)\allowbreak\(\xrightarrow{\text{III}}\begin{pmatrix}4 \\ 1\end{pmatrix}\)\allowbreak\(\xrightarrow{\text{IV}}\begin{pmatrix}3 \\ 2\end{pmatrix}\)
+
+\smallskip
+のように変化してゆく．
+
+\smallskip
+次の問いに答えよ．
+
+\smallskip
+(1)　操作IIIを終えたときに箱の中に入っている白いカードの枚数が\(3\)である確率を求めよ．
+
+\smallskip
+(2)　操作IIIを終えたときに箱の中に入っている白いカードの枚数と，操作IVを終えたときに箱の中に入っている黒いカードの枚数が同じである確率を求めよ．
+
+\smallskip
+(3)　操作IVを終えたときに箱の中に入っている白いカードの枚数が\(4\)であったという条件のもとで，操作IIIを終えたときに箱の中に入っている白いカードの枚数が\(3\)である条件付き確率を求めよ．
