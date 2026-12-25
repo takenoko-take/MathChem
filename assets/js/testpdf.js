@@ -508,8 +508,8 @@
 
   function buildCalcSheet() {
     var s = sheet('tp-sheet--calc');
-    s.appendChild(centeredLine('計算用紙', CALC_TOP, 12, 0.65));
-    s.appendChild(centeredLine('（切り離さないで用いよ。）', CALC_SUB_TOP, 10.5, 0, 400));
+    s.appendChild(centeredLine('計算用紙', CALC_TOP, { size: 12, ls: 0.65, weight: 600 }));
+    s.appendChild(centeredLine('（切り離さないで用いよ。）', CALC_SUB_TOP, { size: 10.5, ls: 0, weight: 400 }));
     return s;
   }
 
@@ -734,14 +734,15 @@
     }
 
     var root = dom.root;
+    detachPrintCleanup();
     C.clear(root);
     // 改ページ判定のため、画面上でも一時的に（画面外・不可視で）レイアウトする。
     // 印刷時は print media で改めて描画されるため表示には影響しない。
     var prevStyle = root.getAttribute('style') || '';
-    root.setAttribute('style', 'display:block;position:fixed;left:-10000px;top:0;visibility:hidden;');
+    root.setAttribute('style', 'display:block;position:fixed;left:-10000px;top:0;width:210mm;visibility:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%;');
     contentSheets.forEach(function (s) { root.appendChild(s); });
     answerSheets.forEach(function (s) { root.appendChild(s); });
-    document.body.classList.add('has-test-pdf');
+    setPageRule(true);
 
     return waitForImages(root, 12000).then(function () {
       var broken = Array.prototype.filter.call(root.querySelectorAll('img'), function (img) {
@@ -775,20 +776,106 @@
     });
   }
 
+  var cleanupPrintListeners = null;
+
+  function setPageRule(active) {
+    var styleId = 'testPdfPageStyle';
+    var existing = document.getElementById(styleId);
+    if (active) {
+      if (!existing) {
+        var styleEl = document.createElement('style');
+        styleEl.id = styleId;
+        styleEl.textContent = '@media print { @page { size: A4 portrait; margin: 0 !important; } }';
+        document.head.appendChild(styleEl);
+      }
+      if (document.documentElement) document.documentElement.classList.add('has-test-pdf');
+      if (document.body) document.body.classList.add('has-test-pdf');
+    } else {
+      if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
+      if (document.documentElement) document.documentElement.classList.remove('has-test-pdf');
+      if (document.body) document.body.classList.remove('has-test-pdf');
+    }
+  }
+
+  function detachPrintCleanup() {
+    if (typeof cleanupPrintListeners === 'function') {
+      var fn = cleanupPrintListeners;
+      cleanupPrintListeners = null;
+      fn();
+    }
+  }
+
   function clearPrintRoot() {
+    detachPrintCleanup();
     if (dom.root) C.clear(dom.root);
-    document.body.classList.remove('has-test-pdf');
+    setPageRule(false);
+  }
+
+  function attachPrintCleanup() {
+    detachPrintCleanup();
+    var done = false;
+    var mql = null;
+    var sawPrintMedia = false;
+
+    function finish() {
+      if (done) return;
+      done = true;
+      clearPrintRoot();
+    }
+
+    function onAfterPrint() {
+      finish();
+    }
+
+    function onMediaChange(event) {
+      if (event && event.matches) {
+        sawPrintMedia = true;
+      } else if (sawPrintMedia) {
+        finish();
+      }
+    }
+
+    window.addEventListener('afterprint', onAfterPrint);
+    if (typeof window.matchMedia === 'function') {
+      mql = window.matchMedia('print');
+      if (mql) {
+        if (mql.matches) sawPrintMedia = true;
+        if (typeof mql.addEventListener === 'function') mql.addEventListener('change', onMediaChange);
+        else if (typeof mql.addListener === 'function') mql.addListener(onMediaChange);
+      }
+    }
+
+    cleanupPrintListeners = function () {
+      window.removeEventListener('afterprint', onAfterPrint);
+      if (mql) {
+        if (typeof mql.removeEventListener === 'function') mql.removeEventListener('change', onMediaChange);
+        else if (typeof mql.removeListener === 'function') mql.removeListener(onMediaChange);
+      }
+    };
+  }
+
+  function triggerPrintAfterSettle(callback) {
+    var schedule = function () { window.setTimeout(callback, 120); };
+    if (typeof window.requestAnimationFrame === 'function') {
+      window.requestAnimationFrame(schedule);
+    } else {
+      schedule();
+    }
   }
 
   function printList(listId, options) {
     return build(listId, options).then(function (result) {
-      window.setTimeout(function () {
+      // モバイルブラウザ（iOS Safari / Android Chrome）では window.print() が非同期のため、
+      // finally で即座に clearPrintRoot() すると印刷スナップショット前に冊子DOMが消えてしまう。
+      // afterprint / matchMedia('print') の終了通知で片付ける。
+      attachPrintCleanup();
+      triggerPrintAfterSettle(function () {
         try {
           window.print();
-        } finally {
+        } catch (error) {
           clearPrintRoot();
         }
-      }, 80);
+      });
       return result;
     });
   }
@@ -801,6 +888,7 @@
     if (!dom.optionsModal) return;
     var list = state.deps.getLists().filter(function (item) { return item.id === listId; })[0];
     if (!list) return;
+    clearPrintRoot();
     state.targetListId = listId;
     state.optionsOpen = true;
     dom.optionsModal.hidden = false;

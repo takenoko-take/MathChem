@@ -2397,6 +2397,9 @@
 
   function printSelectedQuestion() {
     if (!getQuestionById(state.selectedId)) return;
+    if (window.__examTestPdf && typeof window.__examTestPdf.clear === 'function') {
+      window.__examTestPdf.clear();
+    }
     window.print();
   }
 

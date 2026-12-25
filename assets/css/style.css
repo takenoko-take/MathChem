@@ -4225,6 +4225,8 @@ mark {
   font-family: var(--font-sans);
   font-weight: 600;
   color: #000;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 @media print {
@@ -4233,20 +4235,27 @@ mark {
     margin: 0;
   }
 
-  body.has-test-pdf .app-shell,
-  body.has-test-pdf .modal-backdrop,
-  body.has-test-pdf .toast-region,
-  body.has-test-pdf .storage-notice,
-  body.has-test-pdf .skip-link {
+  body.has-test-pdf > *:not(.testpdf-root) {
     display: none !important;
+  }
+
+  html.has-test-pdf,
+  body.has-test-pdf {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    max-width: 210mm !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    overflow: visible !important;
+    -webkit-text-size-adjust: 100% !important;
+    text-size-adjust: 100% !important;
   }
 
   body.has-test-pdf .testpdf-root {
     display: block !important;
-  }
-
-  body.has-test-pdf,
-  body.has-test-pdf .testpdf-root {
+    width: 210mm !important;
     margin: 0 !important;
     padding: 0 !important;
     background: #fff !important;
@@ -4256,11 +4265,16 @@ mark {
 .tp-sheet {
   position: relative;
   width: 210mm;
-  height: 296.6mm;
+  height: 296mm;
+  box-sizing: border-box;
   overflow: hidden;
   background: #fff;
   page-break-after: always;
   break-after: page;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 .tp-sheet:last-child {
@@ -4277,7 +4291,7 @@ mark {
 
 /* 表紙・大問ヘッダ・計算用紙はサンプル冊子と同じ明朝体 */
 .tp-sheet {
-  font-family: "Hiragino Mincho ProN", "ヒラギノ明朝 ProN", "Hiragino Mincho Pro", "Toppan Bunkyu Mincho Pr6N", "BIZ UDMincho", serif;
+  font-family: "Hiragino Mincho ProN", "ヒラギノ明朝 ProN", "Hiragino Mincho Pro", "Noto Serif JP", "Yu Mincho", "游明朝", "Toppan Bunkyu Mincho Pr6N", "BIZ UDMincho", "MS PMincho", serif;
 }
 
 .tp-center {
