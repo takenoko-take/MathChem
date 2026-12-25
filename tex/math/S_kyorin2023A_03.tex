@@ -1,0 +1,74 @@
+{\setlength{\fboxsep}{2.2pt}\setlength{\lineskiplimit}{2pt}\setlength{\lineskip}{4pt}%
+\noindent\fbox{\strut \,ア\,}，\fbox{\strut \,オ\,}，\fbox{\strut \,ク\,}の解答は該当する解答群から最も適当なものを一つずつ選べ。
+\par\medskip\noindent 座標空間において原点\(\mathrm{O}\)を中心とする半径\(1\)の円\(C\)が\(xy\)平面上にあり，\(x>0\)の領域において点\(\mathrm{A}(0,\,-1,\,0)\)から点\(\mathrm{B}(0,\,1,\,0)\)まで移動する\(C\)上の動点を\(\mathrm{P}\)とする。
+\par\medskip\noindent (1)\quad 下記の\(2\)条件を満たす直角二等辺三角形\(\mathrm{PQR}\)を考える。
+\par\smallskip\noindent\hspace*{2.6em}・点\(\mathrm{Q}\)は\(C\)上にあり，直線\(\mathrm{PQ}\)は\(x\)軸に平行である。
+\par\smallskip\noindent\hspace*{2.6em}・点\(\mathrm{R}\)の\(z\)座標は正であり，直線\(\mathrm{PR}\)は\(z\)軸に平行である。
+\par\smallskip\noindent\hspace*{2em}点\(\mathrm{P}\)が点\(\mathrm{A}\)から点\(\mathrm{B}\)まで移動するとき，三角形\(\mathrm{PQR}\)の周および内部が通過してできる立体\(V\)について，以下の問いに答えよ。
+\par\medskip\noindent\hspace*{1.2em}(a)\quad 点\(\mathrm{P}\)が点\(\mathrm{A}\)から点\(\mathrm{B}\)まで移動するとき，線分\(\mathrm{PR}\)が通過してできる曲面の展開図は，横軸に弧\(\mathrm{AP}\)の長さ，縦軸に線分\(\mathrm{PR}\)の長さをとったグラフを考えればよく，\fbox{\strut \,ア\,}で表される概形となり，その面積は\fbox{\strut \,イ\,}である。
+\par\smallskip\noindent\hspace*{3.6em}線分\(\mathrm{PQ}\)の中点を\(\mathrm{M}\)とし，点\(\mathrm{M}\)から直線\(\mathrm{QR}\)に引いた垂線と線分\(\mathrm{QR}\)との交点を\(\mathrm{H}\)とする。点\(\mathrm{H}\)は線分\(\mathrm{QR}\)を\(1:\fbox{\strut \,ウ\,}\)に内分する点である。点\(\mathrm{P}\)の位置に依らず，線分の長さについて
+\par\smallskip\noindent\hspace*{5.2em}\(\fbox{\strut \,エ\,}\times(\mathrm{MH})^{2}+(\mathrm{OM})^{2}=1\)
+\par\smallskip\noindent\hspace*{2.6em}が成り立つ。点\(\mathrm{P}\)が点\(\mathrm{A}\)から点\(\mathrm{B}\)まで移動するとき，線分\(\mathrm{MH}\)が通過する領域の概形は\fbox{\strut \,オ\,}であり，面積は\(\dfrac{\sqrt{\fbox{\strut \,カ\,}}}{\fbox{\strut \,キ\,}}\pi\)である。
+\par\medskip\noindent\hspace*{2.6em}\fbox{\strut \,ア\,}，\fbox{\strut \,オ\,}の解答群
+\par\smallskip\noindent\hspace*{2.6em}\begin{tabular}{@{}p{0.27\textwidth}@{\hspace{1em}}p{0.27\textwidth}@{\hspace{1em}}p{0.27\textwidth}@{}}
+①\par\vspace{0pt}
+\begin{tikzpicture}[scale=0.84]
+  \fill[black!78] (0.35,0) -- (1.45,1.02) -- (2.55,0) -- cycle;
+  \draw[line width=0.55pt,->] (-0.25,0) -- (3.00,0);
+  \draw[line width=0.55pt,->] (0,-0.25) -- (0,1.45);
+\end{tikzpicture} &
+②\par\vspace{0pt}
+\begin{tikzpicture}[scale=0.84]
+  \fill[black!78] plot[domain=180:0,samples=60] ({1.45+1.10*cos(\x)},{1.02*sin(\x)}) -- cycle;
+  \draw[line width=0.55pt,->] (-0.25,0) -- (3.00,0);
+  \draw[line width=0.55pt,->] (0,-0.25) -- (0,1.45);
+\end{tikzpicture} &
+③\par\vspace{0pt}
+\begin{tikzpicture}[scale=0.84]
+  \fill[black!78]
+    (0.35,0) -- plot[smooth] coordinates {(0.35,0) (0.46,0.03) (0.57,0.06) (0.68,0.10) (0.79,0.15) (0.90,0.21) (1.01,0.28) (1.12,0.37) (1.23,0.48) (1.34,0.65) (1.45,1.02)}
+    -- plot[smooth] coordinates {(1.45,1.02) (1.56,0.65) (1.67,0.48) (1.78,0.37) (1.89,0.28) (2.00,0.21) (2.11,0.15) (2.22,0.10) (2.33,0.06) (2.44,0.03) (2.55,0)}
+    -- cycle;
+  \draw[line width=0.55pt,->] (-0.25,0) -- (3.00,0);
+  \draw[line width=0.55pt,->] (0,-0.25) -- (0,1.45);
+\end{tikzpicture} \\[6pt]
+④\par\vspace{0pt}
+\begin{tikzpicture}[scale=0.84]
+  \fill[black!78] plot[domain=0:180,samples=60] ({0.35+2.20*\x/180},{1.02*sin(\x)*sin(\x)}) -- cycle;
+  \draw[line width=0.55pt,->] (-0.25,0) -- (3.00,0);
+  \draw[line width=0.55pt,->] (0,-0.25) -- (0,1.45);
+\end{tikzpicture} &
+⑤\par\vspace{0pt}
+\begin{tikzpicture}[scale=0.84]
+  \fill[black!78] plot[domain=0:180,samples=60] ({0.35+2.20*\x/180},{1.02*sin(\x)}) -- cycle;
+  \draw[line width=0.55pt,->] (-0.25,0) -- (3.00,0);
+  \draw[line width=0.55pt,->] (0,-0.25) -- (0,1.45);
+\end{tikzpicture} &
+⑥\par\vspace{0pt}
+\begin{tikzpicture}[scale=0.84]
+  \fill[black!78]
+    plot[domain=0:180,samples=50] ({1.45-0.55*(1+cos(\x))},{1.18*\x/180})
+    -- plot[domain=180:0,samples=50] ({1.45+0.55*(1+cos(\x))},{1.18*\x/180})
+    -- cycle;
+  \draw[line width=0.55pt,->] (-0.25,0) -- (3.00,0);
+  \draw[line width=0.55pt,->] (0,-0.25) -- (0,1.45);
+\end{tikzpicture} \\
+\end{tabular}
+\par\medskip\noindent\hspace*{1.2em}(b)\quad 点\(\mathrm{P}\)が点\(\mathrm{A}\)から点\(\mathrm{B}\)まで移動するとき，線分\(\mathrm{QR}\)が通過してできる曲面上において，\(2\)点\(\mathrm{A}\)，\(\mathrm{B}\)を結ぶ最も短い曲線は\fbox{\strut \,ク\,}が描く軌跡である。
+\par\smallskip\noindent\hspace*{2.6em}{\renewcommand{\arraystretch}{1.45}%
+\begin{tabular}{@{}p{0.40\textwidth}p{0.46\textwidth}@{}}
+  ①\ 点\(\mathrm{Q}\) & ②\ 点\(\mathrm{R}\) \\
+  ③\ 設問(a)で考えた点\(\mathrm{H}\) & ④\ 線分\(\mathrm{QR}\)と\(yz\)平面との交点 \\
+  ⑤\ 線分\(\mathrm{QR}\)を\(1:\sqrt{2}\)に内分する点 & ⑥\ 線分\(\mathrm{QR}\)を\(\sqrt{2}:1\)に内分する点 \\
+  \multicolumn{2}{@{}l@{}}{⑦\ 三角形\(\mathrm{PQR}\)の重心から線分\(\mathrm{QR}\)に引いた垂線と線分\(\mathrm{QR}\)との交点} \\
+\end{tabular}}
+\par\medskip\noindent\hspace*{1.2em}(c)\quad 点\(\mathrm{P}\)が点\(\mathrm{A}\)から点\(\mathrm{B}\)まで移動するとき，線分\(\mathrm{PQ}\)を直径とする\(xz\)平面に平行な円が通過してできる球の体積は\(\dfrac{\fbox{\strut \,ケ\,}}{\fbox{\strut \,コ\,}}\pi\)である。
+\par\smallskip\noindent\hspace*{3.6em}また，三角形\(\mathrm{PQR}\)の面積は，線分\(\mathrm{PQ}\)を直径とする円の面積の\(\dfrac{\fbox{\strut \,サ\,}}{\pi}\)倍である。したがって，立体\(V\)の体積は\(\dfrac{\fbox{\strut \,シ\,}}{\fbox{\strut \,ス\,}}\)である。
+\par\medskip\noindent (2)\quad \(z\geqq 0\)の領域において，\(yz\)平面上の点\(\mathrm{T}\)を頂点とし，\(2\)点\(\mathrm{P}\)，\(\mathrm{Q}\)を通る放物線\(L\)を考える。ただし，\(\mathrm{Q}\)，\(\mathrm{T}\)は下記の\(2\)条件を満たす点である。
+\par\smallskip\noindent\hspace*{2.6em}・点\(\mathrm{Q}\)は\(C\)上にあり，直線\(\mathrm{PQ}\)は\(x\)軸に平行である。
+\par\smallskip\noindent\hspace*{2.6em}・三角形\(\mathrm{PQT}\)は\(xz\)平面に平行であり，点\(\mathrm{T}\)の\(z\)座標は線分\(\mathrm{PQ}\)の長さに等しい。
+\par\smallskip\noindent\hspace*{2em}点\(\mathrm{P}\)が\((1,\,0,\,0)\)であるとき，放物線\(L\)を表す式は
+\par\smallskip\noindent\hspace*{4em}\(y=0，\quad z=\fbox{\strut \,セソ\,}\,x^{2}+\fbox{\strut \,タ\,}，\quad\text{（ただし}-1\leqq x\leqq 1\text{）}\)
+\par\smallskip\noindent\hspace*{2em}であり，この放物線と線分\(\mathrm{PQ}\)で囲まれる図形の面積は\(\dfrac{\fbox{\strut \,チ\,}}{\fbox{\strut \,ツ\,}}\)である。
+\par\smallskip\noindent\hspace*{2.8em}点\(\mathrm{P}\)が点\(\mathrm{A}\)から点\(\mathrm{B}\)まで移動するとき，放物線\(L\)と線分\(\mathrm{PQ}\)で囲まれる図形が通過してできる立体の体積は\(\dfrac{\fbox{\strut \,テト\,}}{\fbox{\strut \,ナ\,}}\)である。
+}

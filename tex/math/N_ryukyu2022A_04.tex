@@ -1,0 +1,18 @@
+次の問いに答えよ。
+\begin{enumerate}[label=(\arabic*),leftmargin=2.4em,itemsep=.8em]
+\item \(1\) から \(9\) までの自然数の中から，\(1 \leqq a_1 < a_2 < a_3 \leqq 9\) を満たすように \(3\) つの数を選び，それを \((a_1,\ a_2,\ a_3)\) とする。このような \(3\) つの数 \((a_1,\ a_2,\ a_3)\) の選び方のうち，\(a_2 - a_1 \geqq 3\) かつ \(a_3 - a_2 \geqq 3\) を満たすものは全部で何通りあるか。
+\item \(1\) から \(50\) までの自然数の中から，\(1 \leqq a_1 < a_2 < a_3 \leqq 50\) を満たすように \(3\) つの数を選び，それを \((a_1,\ a_2,\ a_3)\) とする。このような \(3\) つの数 \((a_1,\ a_2,\ a_3)\) の選び方のうち，\(a_2 - a_1 \geqq 10\) かつ \(a_3 - a_2 \geqq 10\) を満たすものは全部で何通りあるか。
+\item \(1\) 番から \(20\) 番までの番号が書かれた座席が，図のように円形に並んでいる。この中から，\(2\) つ以上の間隔を空けて \(3\) つの座席を選ぶ（例えば，\(1\) 番を選んだときは \(2\) 番，\(3\) 番，\(19\) 番，\(20\) 番は選べない）。このような \(3\) つの座席の選び方は全部で何通りあるか。
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=1]
+\foreach \k in {1,...,20} {
+  \pgfmathsetmacro{\ang}{90 - 18*(\k - 1)}
+  \pgfmathsetmacro{\rot}{-18*(\k - 1)}
+  \begin{scope}[shift={(\ang:2.4cm)},rotate=\rot]
+    \draw[line width=0.5pt] (-0.27,-0.24) rectangle (0.27,0.24);
+  \end{scope}
+  \node[font=\footnotesize] at (\ang:2.4cm) {\k};
+}
+\end{tikzpicture}
+\end{center}

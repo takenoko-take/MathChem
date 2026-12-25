@@ -1,0 +1,204 @@
+問1と問2に答えなさい。
+
+問1　アミノ酸と陽イオン交換樹脂に関する次の文を読み，（1）と（2）に答えなさい。
+
+アミノ酸は，それぞれ特定のpHにおいて，正の電荷と負の電荷がつりあい，電荷の総和が0となる。このときのpHの値をそのアミノ酸の等電点という。イオン交換樹脂を用いると，等電点の違いによってアミノ酸を分離することができる。以下の5種類のアミノ酸を分離するために実験ⅠおよびⅡを行った。
+\begin{center}
+\fbox{\begin{tabular}{@{}l@{}}
+アスパラギン酸〈2.8〉，アラニン〈6.0〉，システイン〈5.1〉，\\
+フェニルアラニン〈5.5〉，リシン〈9.7〉\quad 〈　〉内の数字は等電点
+\end{tabular}}
+\end{center}
+
+実験Ⅰ：スチレン（分子量104）\(20.8\,\mathrm{g}\) を付加重合させて，図のポリスチレンを合成した。次に濃硫酸 \ce{HO-SO3H} を用いてポリスチレンをスルホン化することによって，フェニル基の \(40.0\%\) にスルホ基が1つ導入された陽イオン交換樹脂を得た。
+\begin{center}
+\begin{tikzpicture}[atom/.style={inner sep=1.6pt}]
+\node[atom] (ch2) at (-.42,0) {\ce{CH2}};
+\node[atom] (ch) at (.45,0) {\ce{CH}};
+\draw (-1.15,0)--(ch2)--(ch)--(1.13,0);
+\draw (ch)--(.45,-.57);
+\begin{scope}[shift={(.45,-1.01)}]
+  \draw (90:.44)--(150:.44)--(210:.44)--(270:.44)--(330:.44)--(390:.44)--cycle;
+  \draw (90:.36)--(150:.36) (210:.36)--(270:.36) (330:.36)--(390:.36);
+\end{scope}
+\draw (-.88,.26)--(-.99,.26)--(-.99,-1.55)--(-.88,-1.55)
+      (.87,.26)--(.98,.26)--(.98,-1.55)--(.87,-1.55);
+\node[right,inner sep=1pt] at (1.02,-1.29) {\(n\)};
+\end{tikzpicture}
+
+図　ポリスチレンの構造式
+\end{center}
+
+実験Ⅱ：陽イオン交換樹脂をカラム（円筒型容器）につめ，5種類のアミノ酸の混合水溶液（pH 1）をカラムの上から流して，すべてのアミノ酸を樹脂に吸着させた。これにpH 1からpH 11まで徐々にpHを大きくしながら緩衝液をカラムの上から流していき，カラムから順次，溶出してくるアミノ酸の種類を確認した。
+
+（1）　実験Ⅰにおいて，ポリスチレンをスルホン化して得られた陽イオン交換樹脂は，スルホン化される前のポリスチレンより質量が何 \(\mathrm{g}\) 増えたか。最も近い数値を a～e から選びなさい。ただし，原子量は \(\mathrm{H}=1.0\)，\(\mathrm{O}=16\)，\(\mathrm{S}=32\) とする。
+\begin{center}
+\begin{tabular}{lllll}
+a\quad 2.13&b\quad 3.20&c\quad 4.80&d\quad 6.40&e\quad 9.65
+\end{tabular}
+\end{center}
+
+（2）　実験Ⅱにおいて，5種類のアミノ酸のうち，最後に溶出するアミノ酸はどれか。a～e から1つ選びなさい。
+\begin{center}
+\begin{tabular}{lll}
+a\quad アスパラギン酸&b\quad アラニン&c\quad システイン\\
+d\quad フェニルアラニン&e\quad リシン&
+\end{tabular}
+\end{center}
+
+\begin{samepage}
+問2　原料となる2種類の単量体を重合させると熱硬化性樹脂が合成できる。熱硬化性樹脂と原料となる単量体の組合せ a～d のうち，単量体の構造式が\textbf{誤っているもの}を1つ選びなさい。
+\par\nopagebreak
+\begin{center}
+\small
+\setchemfig{atom sep=1.35em}
+\begin{tabular}{|c|c|c|}
+\cline{2-3}
+\multicolumn{1}{c|}{}&熱硬化性樹脂&単量体\\ \hline
+a &
+\begin{tabular}{@{}l@{}}
+\textbf{メラミン樹脂}\\[3pt]
+\begin{tikzpicture}[atom/.style={inner sep=1.2pt},font=\small]
+\node[atom] (topC) at (0,.52) {C};
+\node[atom] (leftN) at (-.46,.26) {N};
+\node[atom] (leftC) at (-.46,-.26) {C};
+\node[atom] (bottomN) at (0,-.52) {N};
+\node[atom] (rightC) at (.46,-.26) {C};
+\node[atom] (rightN) at (.46,.26) {N};
+\draw (topC)--(leftN) (leftC)--(bottomN) (rightC)--(rightN);
+\draw[double] (leftN)--(leftC) (bottomN)--(rightC) (rightN)--(topC);
+\node[atom] (topNH) at (0,.93) {NH};
+\node[atom] (topchain) at (0,1.34) {\ce{CH2}};
+\node[atom,align=center] (leftNH) at (-.86,-.55) {N\\[-2pt]H};
+\node[atom,align=center] (rightNH) at (.86,-.55) {N\\[-2pt]H};
+\node[atom] (leftchain) at (-1.51,-.35) {\ce{CH2}};
+\node[atom] (rightchain) at (1.51,-.35) {\ce{CH2}};
+\draw (topC)--(topNH)--(topchain)--(0,1.72)
+      (leftC)--(leftNH.north east) (leftNH.north west)--(leftchain)--(-2.02,-.35)
+      (rightC)--(rightNH.north west) (rightNH.north east)--(rightchain)--(2.02,-.35);
+\end{tikzpicture}
+\\[3pt]
+\end{tabular} &
+\begin{tikzpicture}[baseline=-.35ex,atom/.style={inner sep=1.15pt}]
+\node[atom] (topC) at (0,.49) {C};
+\node[atom] (leftN) at (-.42,.245) {N};
+\node[atom] (leftC) at (-.42,-.245) {C};
+\node[atom] (bottomN) at (0,-.49) {N};
+\node[atom] (rightC) at (.42,-.245) {C};
+\node[atom] (rightN) at (.42,.245) {N};
+\draw (topC)--(leftN) (leftC)--(bottomN) (rightC)--(rightN);
+\draw[double] (leftN)--(leftC) (bottomN)--(rightC) (rightN)--(topC);
+\node[atom] (topNH2) at (0,.93) {\ce{NH2}};
+\node[atom] (leftNH2) at (-.99,-.53) {\ce{H2N}};
+\node[atom] (rightNH2) at (.99,-.53) {\ce{NH2}};
+\draw (topC)--(topNH2) (leftC)--(leftNH2) (rightC)--(rightNH2);
+\end{tikzpicture}
+\quad \ce{HCHO}\\ \hline
+b &
+\begin{tabular}{@{}l@{}}
+\textbf{アルキド樹脂}\\[3pt]
+\begin{tikzpicture}[x=1cm,y=1cm,atom/.style={inner sep=1.15pt,fill=white}]
+\coordinate (ring) at (0,0);
+\foreach \k in {0,...,5} {
+  \coordinate (v\k) at ({30+60*\k}:.48);
+}
+\draw (v0)--(v1)--(v2)--(v3)--(v4)--(v5)--cycle;
+\foreach \k/\j in {0/5,1/2,3/4}{
+  \draw ( {30+60*\k}:.39) -- ({30+60*\j}:.39);
+}
+\node[atom] (upperC) at (.86,.48) {C};
+\node[atom] (upperO) at (1.33,.48) {O};
+\node[atom] (upperCHtwo) at (1.95,.48) {\ce{CH2}};
+\node[atom] (upperCH) at (1.95,.93) {CH};
+\node[atom] (upperEnd) at (1.95,1.38) {\ce{CH2}};
+\node[atom] (upperCarbonyl) at (.86,.93) {O};
+\node[atom] (upperMiddleO) at (2.55,.93) {O};
+\node[atom] (upperFinalO) at (2.55,1.38) {O};
+\draw (v0)--(upperC)--(upperO)--(upperCHtwo)--(upperCH)--(upperEnd)
+      (upperCH)--(upperMiddleO) (upperEnd)--(upperFinalO);
+\draw[double] (upperC)--(upperCarbonyl);
+\draw[densely dotted] (upperMiddleO)--(3.06,.93) (upperFinalO)--(3.06,1.38);
+\node[atom] (lowerC) at (.86,-.48) {C};
+\node[atom] (lowerO) at (1.33,-.48) {O};
+\node[atom] (lowerCHtwo) at (1.95,-.48) {\ce{CH2}};
+\node[atom] (lowerCH) at (2.59,-.48) {CH};
+\node[atom] (lowerEnd) at (3.24,-.48) {\ce{CH2}};
+\node[atom] (lowerCarbonyl) at (.86,-.93) {O};
+\node[atom] (lowerMiddleO) at (2.59,-.93) {O};
+\node[atom] (lowerFinalO) at (3.24,-.93) {O};
+\draw (v5)--(lowerC)--(lowerO)--(lowerCHtwo)--(lowerCH)--(lowerEnd)
+      (lowerCH)--(lowerMiddleO) (lowerEnd)--(lowerFinalO);
+\draw[double] (lowerC)--(lowerCarbonyl);
+\draw[densely dotted] (lowerMiddleO)--(2.59,-1.32) (lowerFinalO)--(3.24,-1.32);
+\end{tikzpicture}\\[3pt]
+\end{tabular} &
+\begin{tikzpicture}[baseline=-.35ex,atom/.style={inner sep=1.15pt}]
+\draw (30:.48)--(90:.48)--(150:.48)--(210:.48)--(270:.48)--(330:.48)--cycle;
+\draw (90:.39)--(150:.39) (210:.39)--(270:.39) (330:.39)--(30:.39);
+\node[atom] (upperC) at (.91,.42) {C};
+\node[atom] (lowerC) at (.91,-.42) {C};
+\node[atom] (oxygen) at (1.22,0) {O};
+\node[atom] (upperO) at (1.04,.89) {O};
+\node[atom] (lowerO) at (1.04,-.89) {O};
+\draw (30:.48)--(upperC)--(oxygen)--(lowerC)--(330:.48);
+\draw[double] (upperC)--(upperO) (lowerC)--(lowerO);
+\end{tikzpicture}
+\quad \chemfig{CH_2OH-[:-90]CHOH-[:-90]CH_2OH}\\ \hline
+c &
+\begin{tabular}{@{}l@{}}
+\textbf{フェノール樹脂}\\[3pt]
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \x in {0,1.26,2.52}{
+  \foreach \y/\side in {.63/1,-.63/-1}{
+    \begin{scope}[shift={(\x,\y)}]
+      \draw (90:.31)\foreach \a in {150,210,270,330,390}{--(\a:.31)}--cycle;
+      \foreach \a/\b in {90/150,210/270,330/390}{
+        \draw (\a:.25)--(\b:.25);
+      }
+      \draw (0,{\side*.31})--(0,{\side*.47});
+      \node[inner sep=1pt,font=\scriptsize] at (0,{\side*.56}) {OH};
+    \end{scope}
+  }
+  \draw (\x,.32)--(\x,-.32) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {\ce{CH2}};
+}
+\foreach \x in {0,1.26}{
+  \draw (\x+.268,.785)--(\x+.992,.785) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {\ce{CH2}};
+  \draw (\x+.268,-.785)--(\x+.992,-.785) node[midway,fill=white,inner sep=1pt,font=\scriptsize] {\ce{CH2}};
+}
+\foreach \y in {-.785,.785}{
+  \draw[densely dotted] (-.61,\y)--(-.268,\y) (2.788,\y)--(3.13,\y);
+}
+\end{tikzpicture}\\[3pt]
+\end{tabular} &
+\chemfig{*6(-=-(-CH_3)=(-OH)-(-CH_3)=)}
+\quad \ce{HCHO}\\ \hline
+d &
+\begin{tabular}{@{}l@{}}
+\textbf{尿素樹脂}\\[3pt]
+\begin{tikzpicture}[atom/.style={inner sep=1.2pt}]
+\foreach \y/\nm in {.53/top,-.53/bot}{
+  \node[atom] (left-\nm) at (0,\y) {HN};
+  \node[atom] (middle-\nm) at (1.25,\y) {N};
+  \node[atom] (right-\nm) at (2.5,\y) {N};
+  \node[atom] (carbonyl-\nm) at (3.05,\y) {C};
+  \draw (left-\nm)--(middle-\nm) node[midway,fill=white,inner sep=1pt] {\ce{CH2}}
+        (middle-\nm)--(right-\nm) node[midway,fill=white,inner sep=1pt] {\ce{CH2}}
+        (right-\nm)--(carbonyl-\nm);
+}
+\foreach \x/\nm in {0/left,1.25/middle}{
+  \node[atom] (center-\nm) at (\x,0) {C};
+  \node[atom] (oxygen-\nm) at (\x+.53,0) {O};
+  \draw (\nm-top)--(center-\nm)--(\nm-bot);
+  \draw[double] (center-\nm)--(oxygen-\nm);
+}
+\draw (right-top)--(right-bot) node[midway,fill=white,inner sep=1pt] {\ce{CH2}};
+\node[atom] (oxygen-top) at (3.05,1.0) {O};
+\node[atom] (oxygen-bot) at (3.05,-1.0) {O};
+\draw[double] (carbonyl-top)--(oxygen-top) (carbonyl-bot)--(oxygen-bot);
+\draw[densely dotted] (carbonyl-top)--(3.52,.35) (carbonyl-bot)--(3.52,-.35);
+\end{tikzpicture}\\[3pt]
+\end{tabular} &
+\chemfig{H_2N-C(=[:90]O)-NH_2}\quad \ce{HCHO}\\ \hline
+\end{tabular}
+\end{center}
+\end{samepage}

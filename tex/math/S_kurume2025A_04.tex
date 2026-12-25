@@ -1,0 +1,36 @@
+\noindent 動物高校に通うウサギとクマの会話である。
+\par\smallskip\noindent\hangindent=4em\hangafter=1\makebox[4em][l]{ウサギ：}従兄弟の子供が中学受験をするというので，問題集をやっていたんだ。
+\par\smallskip\noindent{\setlength{\fboxsep}{7pt}\fbox{\begin{minipage}{\dimexpr\textwidth-14pt-0.8pt\relax}
+\noindent\hspace*{1em}\(1\)より大きな数（小学生だから正の整数）があります。次の操作\(T\)を考えます。
+\par\noindent 操作\(T\)：「数が\(2\)の倍数のときは\(2\)で割り，\(2\)の倍数でないときは\(1\)を足す。」
+\par\noindent この操作\(T\)を繰り返すと，いつか\(1\)になります。初めて\(1\)になったら，そこでやめます。
+\par\noindent たとえば最初が\(5\)ならば，\(1\)を足して\(6\)になり，\(2\)で割ると\(3\)になり，次は\(1\)を足して\(4\)になり，次は\(2\)で割って\(2\)になり，次は\(2\)で割って\(1\)になります。これを次のようにかくことにします。
+\par\smallskip\noindent\hspace*{2em}\(5\to 6\to 3\to 4\to 2\to 1\)
+\par\smallskip\noindent では，
+\par\smallskip\noindent\hspace*{2em}\(\fbox{\strut \,III\,}\to\fbox{\strut \,II\,}\to\fbox{\strut \,I\,}\to 2\to 1\)
+\par\smallskip\noindent となるとき，空欄にはどんな数が入るでしょうか？　すべて答えなさい。
+\end{minipage}}}
+\par\medskip\noindent\hangindent=4em\hangafter=1\makebox[4em][l]{ク　マ：}\fbox{\strut \,I\,}は\(4\)が入るね。\(T\)が「\(2\)で割るか，\(1\)を加える」だから，\(T\)の逆操作は「\(2\)倍するか，\(1\)を引く」で，\fbox{\strut \,II\,}は「\fbox{\strut \,I\,}の\(2\)倍，または\fbox{\strut \,I\,}から\(1\)を引いたもの」だから，「\(8\)または\(3\)」だね。
+\par\medskip\noindent (1)\quad \fbox{\strut \,III\,}に入ることができる数は\fbox{\strut \,リ\,}個ある。
+\par\medskip\noindent\hangindent=4em\hangafter=1\makebox[4em][l]{ク　マ：}ちょうど\(n\)回で操作が終了する数はいくつあるんだろう。
+\par\smallskip\noindent\hangindent=4em\hangafter=1\makebox[4em][l]{ウサギ：}塾で「\(n\)回で，場合の数の問題で，すぐに求められないなら，漸化式を立てる」と習った。やってみよう。
+\par\noindent{\leftskip=4em\noindent うーん，これ，一般項に無理数が出るパターンだ。無理数が出ないように問題を変更しよう。\par}
+\par\smallskip\noindent\hangindent=4.5em\hangafter=1\makebox[4.5em][l]{操作\(U\)：}「\(1\)より大きな正の整数があるとき，それが\(c\)の倍数ならば，\(c\)で割る。それが\(c\)の倍数でなければ，\(1\)，\(2\)，\(3\)，\(\cdots\)，\(c-1\)のうち\(1\)つの数を加えて\(c\)の倍数になるようにする。」
+\par\noindent{\leftskip=4.5em\noindent これを繰り返して初めて\(1\)になったらやめる。一番初めの数を\(N\)として，\(n\)回の操作でやめるような\(N\)が\(a_{n}\)個あるとする。\(c=2\)なら最初の問題と同じになるから，\(a_{1}=1\)，\(a_{2}=1\)，\(a_{3}=2\)になるってわけだ。\par}
+\par\smallskip\noindent\hangindent=4em\hangafter=1\makebox[4em][l]{ク　マ：}塾の先生は「後の方でタイプ分けする」か「最初でタイプ分けする」と言っていたね。最初でタイプ分けしてみよう。
+\par\noindent{\leftskip=4em\noindent \(n\)回で操作が終了する\(a_{n}\)個の\(N\)のうち，
+\par\noindent \(N\)が\(c\)の倍数のものは『\(1\)回目に\(c\)で割る』から，あと\(n-1\)回で終了するので，\(a_{n-1}\)個あるね。
+\par\noindent \(N\)が\(c\)の倍数でないものは，
+\par\noindent 『\(N\)が\(c\)で割って余りが\(c-1\)なら，\(1\)回目に\(1\)を加えて\(c\)の倍数にして（これで\(1\)回の操作），次に\(c\)で割る（これが\(2\)回目の操作）』，
+\par\noindent または『\(1\)回目に\(2\)を加えて\(c\)の倍数にして，次に\(c\)で割る』，\(\cdots\)，
+\par\noindent または『\(1\)回目に\(c-1\)を加えて\(c\)の倍数にして，次に\(c\)で割る』，
+\par\noindent というタイプがある。これらは，今の時点で\(2\)回操作しているから，あと\fbox{\strut \,ル\,}回で終了するね。\par}
+\par\smallskip\noindent\hangindent=4em\hangafter=1\makebox[4em][l]{ウサギ：}だから\(n\geqq 3\)として\(a_{n}=a_{n-1}+\fbox{\strut \,レ\,}\times a_{\fbox{\scriptsize \,ロ\,}}\cdots\cdots\)\textcircled{\scriptsize A}が成り立つね。
+\par\medskip\noindent (2)\quad \fbox{\strut \,ル\,}，\fbox{\strut \,レ\,}，\fbox{\strut \,ロ\,}に次に選択肢から適当なものを選んで番号を答えよ。同じ番号を何回選んでもよい。
+\par\smallskip\noindent\hspace*{2em}{\renewcommand{\arraystretch}{1.35}%
+\begin{tabular}{@{}p{0.16\textwidth}p{0.16\textwidth}p{0.16\textwidth}p{0.16\textwidth}p{0.16\textwidth}@{}}
+  ①\ \(n-1\) & ②\ \(n-2\) & ③\ \(n\) & ④\ \(c-1\) & ⑤\ \(c+1\) \\
+  ⑥\ \(c\) & & & & \\
+\end{tabular}}
+\par\medskip\noindent (3)\quad \textcircled{\scriptsize A}から得られる方程式\(x^{2}-x-\fbox{\strut \,レ\,}=0\)が整数解をもつのは，\(0\)以上の整数\(k\)を用いて\(\fbox{\strut \,ワ\,}\,c-\fbox{\strut \,ヲ\,}=(2k+1)^{2}\)の形でかけるときである。このとき，\(c=k^{2}+k+\fbox{\strut \,ン\,}\)となる。
+\par\smallskip\noindent\hspace*{2em}特に，この\(k=2\)のときは，\(a_{2}=6\)，\(\displaystyle a_{n}=\dfrac{1}{\fbox{\strut \,あ\,}}\left(\fbox{\strut \,い\,}\cdot\fbox{\strut \,う\,}^{\,n-1}-\fbox{\strut \,え\,}\cdot\bigl(-\fbox{\strut \,お\,}\bigr)^{n-1}\right)\)となる。

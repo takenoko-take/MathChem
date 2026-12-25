@@ -1,0 +1,200 @@
+次の問1と問2の答えを解答欄に記入せよ。
+
+問1　次の文章を読み，以下のⅰ～ⅴの問いに答えよ。
+
+ダイヤモンドと黒鉛は，どちらも炭素原子だけから構成されているが，原子の配列が異なる。ここでは，単位格子の構造から，それぞれの結晶の密度の違いを考える。以下では，炭素のモル質量を\(M\)〔g/mol〕，アボガドロ定数を\(N_{\mathrm{A}}\)〔/mol〕とする。
+
+ダイヤモンドでは，図1左に模式的に示すように，炭素原子が正四面体形の立体的な構造をつくる。図1右には単位格子を抜き出して示す。単位格子には，面心立方格子における原子位置，およびそのすき間の一部（一つの単位格子あたり4箇所）に炭素原子が配列されている。この単位格子（立方体）の一辺の長さを\(l\)〔cm〕，隣接する炭素原子間の距離（原子を球としたときの中心間の距離）を\(a\)〔cm〕とする。
+
+\begin{center}
+\begin{tikzpicture}[x=1bp,y=-1bp,line width=0.9,line cap=round]
+% ===== 左：正四面体 =====
+\begin{scope}[shift={(0,0)}]
+\coordinate (T) at (60,10);
+\coordinate (L) at (20,60);
+\coordinate (R) at (100,60);
+\coordinate (F) at (60,84);
+\coordinate (M) at (60,48);
+\draw (T) -- (L) -- (R) -- cycle;
+\draw (T) -- (F) -- (L);
+\draw (F) -- (R);
+\draw[dashed] (T) -- (M) (L) -- (M) (R) -- (M) (F) -- (M);
+\foreach \p in {(T),(L),(R),(F),(M)} \fill[gray!70] \p circle[radius=4.2];
+% 寸法 a
+\draw (100,60) -- (116,52);
+\draw[dashed] (60,48) -- (116,52);
+\node[anchor=west,align=left] at (118,52) {\scriptsize 隣接する\\[-1bp]\scriptsize 炭素原子間の距離 $a$};
+\end{scope}
+% ===== 右：単位格子 =====
+\begin{scope}[shift={(190,0)}]
+% 立方体の稜
+\coordinate (A) at (0,20);   % 左前下
+\coordinate (B) at (110,20); % 右前下
+\coordinate (C) at (110,130);% 右前上
+\coordinate (D) at (0,130);  % 左前上
+\coordinate (E) at (40,0);   % 左奥下
+\coordinate (F) at (150,0);  % 右奥下
+\coordinate (G) at (150,110);% 右奥上
+\coordinate (H) at (40,110); % 左奥上
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (E) -- (F) -- (G) -- (H) -- cycle;
+\draw (A) -- (E) (B) -- (F) (C) -- (G) (D) -- (H);
+% 面心立方格子の配列（角8＋面心6）
+\foreach \p in {(A),(B),(C),(D),(E),(F),(G),(H)} \fill[gray!70] \p circle[radius=5];
+\foreach \p in {(55,20),(55,130),(0,75),(110,75),(20,10),(130,10),(20,120),(130,120),(95,65),(75,55)} \fill[gray!70] \p circle[radius=5];
+% すき間の4原子
+\foreach \p in {(40,45),(95,45),(40,100),(95,100)} \fill[white,draw=black] \p circle[radius=5];
+% 単位格子一辺の長さ l
+\draw (0,138) -- (0,150) (110,138) -- (110,150);
+\draw[<->] (0,146) -- (110,146);
+\node[anchor=north] at (55,150) {\scriptsize 単位格子一辺の長さ $l$};
+\end{scope}
+% 凡例（単位格子の下）
+\node[anchor=north west,align=left] at (240,158) {\scriptsize $\bullet$：C（面心立方格子の配列）\\[2bp]\scriptsize $\circ$：C（面心立方格子のすき間に配列）};
+\end{tikzpicture}
+
+図1　ダイヤモンドにおける炭素原子の配列と単位格子
+\end{center}
+
+ⅰ　ダイヤモンドの単位格子に含まれる炭素原子の個数を記せ。
+
+ⅱ　ダイヤモンドの結晶の密度\(d\)〔g/cm$^3$〕を\(l\)，\(M\)，\(N_{\mathrm{A}}\)を使った式で記せ。
+
+ⅲ　ダイヤモンドの結晶の密度\(d\)〔g/cm$^3$〕を\(a\)，\(M\)，\(N_{\mathrm{A}}\)を使った式で記せ。
+
+黒鉛は，図2左に模式的に示すように，炭素原子がつくる正六角形の網目でできた層が重なった構造をしている。図2右には単位格子を抜き出して示しており，層内の隣接する炭素原子間の距離を\(b\)〔cm〕，層どうしの間の距離を\(c\)〔cm〕とする。
+
+\begin{center}
+\begin{tikzpicture}[x=1bp,y=-1bp,line width=0.9,line cap=round]
+% ===== 左：層構造 =====
+\begin{scope}[shift={(0,0)}]
+\node[anchor=south] at (90,0) {\scriptsize C};
+% 層1（六角形網目）
+\begin{scope}[shift={(0,12)}]
+\foreach \ox/\oy in {0/0, 52/0, 26/30, 78/30} {
+  \begin{scope}[shift={(\ox,\oy)}]
+    \draw (0,0) -- (15,-8.7) -- (30,0) -- (30,17.3) -- (15,26) -- (0,17.3) -- cycle;
+  \end{scope}
+}
+\node[anchor=west] at (110,26) {\scriptsize 層1};
+\end{scope}
+% 層2
+\begin{scope}[shift={(14,52)}]
+\foreach \ox/\oy in {0/0, 52/0, 26/30, 78/30} {
+  \begin{scope}[shift={(\ox,\oy)}]
+    \draw[gray!70] (0,0) -- (15,-8.7) -- (30,0) -- (30,17.3) -- (15,26) -- (0,17.3) -- cycle;
+  \end{scope}
+}
+\node[anchor=west] at (124,66) {\scriptsize 層2};
+\end{scope}
+% 層3
+\begin{scope}[shift={(28,92)}]
+\foreach \ox/\oy in {0/0, 52/0, 26/30, 78/30} {
+  \begin{scope}[shift={(\ox,\oy)}]
+    \draw[gray!70] (0,0) -- (15,-8.7) -- (30,0) -- (30,17.3) -- (15,26) -- (0,17.3) -- cycle;
+  \end{scope}
+}
+\node[anchor=west] at (138,106) {\scriptsize 層3};
+\end{scope}
+% 層間距離 c
+\draw (150,30) -- (172,30) (150,70) -- (172,70);
+\draw[<->] (166,30) -- (166,70);
+\node[anchor=west,align=left] at (168,50) {\scriptsize 層どうしの間の\\[-1bp]\scriptsize 距離 $c$};
+\draw (150,70) -- (172,70) (150,110) -- (172,110);
+\draw[<->] (166,70) -- (166,110);
+\node[anchor=west,align=left] at (168,90) {\scriptsize 層どうしの間の\\[-1bp]\scriptsize 距離 $c$};
+\end{scope}
+% ===== 右：単位格子 =====
+\begin{scope}[shift={(280,20)}]
+% 単位格子（菱形柱：底面60°）
+\coordinate (P1) at (0,60);
+\coordinate (P2) at (60,60);
+\coordinate (P3) at (90,108);
+\coordinate (P4) at (30,108);
+\coordinate (Q1) at (0,160);
+\coordinate (Q2) at (60,160);
+\coordinate (Q3) at (90,208);
+\coordinate (Q4) at (30,208);
+\draw (P1) -- (P2) -- (P3) -- (P4) -- cycle;
+\draw (Q1) -- (Q2) -- (Q3) -- (Q4) -- cycle;
+\draw (P1) -- (Q1) (P2) -- (Q2) (P3) -- (Q3) (P4) -- (Q4);
+% 底面の原子
+\foreach \p in {(P1),(P2),(P3),(P4),(30,60),(45,84)} \fill[gray!70] \p circle[radius=4.6];
+% 上面の原子
+\foreach \p in {(Q1),(Q2),(Q3),(Q4),(30,160),(45,184)} \fill[gray!70] \p circle[radius=4.6];
+% 中間層の原子（層2）
+\foreach \p in {(30,110),(90,110),(0,110),(60,110)} \fill[gray!70] \p circle[radius=4.6];
+% 60°角
+\draw (60,60) -- (78,84);
+\draw[dashed] (30,108) -- (30,60);
+\node at (52,78) {\scriptsize 60°};
+% 寸法 b
+\draw[<->] (30,214) -- (90,214);
+\node[anchor=north,align=center] at (60,217) {\scriptsize 層内の隣接する\\[-1bp]\scriptsize 炭素原子間の距離 $b$};
+% 寸法 c
+\draw[<->] (104,60) -- (104,110);
+\node[anchor=west,align=left] at (106,85) {\scriptsize 層どうしの\\[-1bp]\scriptsize 間の距離 $c$};
+\node[anchor=south] at (45,52) {\scriptsize 単位格子};
+\end{scope}
+\end{tikzpicture}
+
+図2　黒鉛における炭素原子の配列と単位格子
+\end{center}
+
+ⅳ　黒鉛の単位格子に含まれる炭素原子の個数を記せ。
+
+ⅴ　黒鉛の結晶の密度\(d\)〔g/cm$^3$〕を\(b\)，\(c\)，\(M\)，\(N_{\mathrm{A}}\)を使った式で記せ。
+
+問2　次の文章を読み，以下のⅰとⅱの問いに答えよ。
+
+強酸や強塩基は，水溶液中でほぼ完全に電離している。一方，弱酸や弱塩基は水溶液中で一部しか電離しておらず，電離して生じたイオンと電離していない分子が共存して平衡状態にある。これを電離平衡の状態という。
+
+電離平衡における平衡定数を電離定数といい，一定温度では一定の値になる。純粋な水も，弱酸や弱塩基と同様に水分子の一部が電離して，式①の電離平衡に達している。このときの電離定数\(K\)は，式②で表される。
+
+\begin{center}
+\(\mathrm{H_2O} \rightleftarrows \mathrm{H^+} + \mathrm{OH^-}\)　　……①
+
+\[ K = \frac{[\mathrm{H^+}][\mathrm{OH^-}]}{[\mathrm{H_2O}]} \quad……② \]
+\end{center}
+
+水に酸を溶かすと，水溶液中の\([\mathrm{H^+}]\)はアなる。このとき，式①に示す水の電離平衡がイに移動して，\([\mathrm{OH^-}]\)はウなる。一方，水に塩基を溶かすと\([\mathrm{OH^-}]\)はエなるが，水の電離平衡がオに移動して，\([\mathrm{H^+}]\)はカなる。
+
+水分子は，ごく一部だけが電離するので，\([\mathrm{H_2O}]\)は一定とみなすことができ，一定温度では\(K[\mathrm{H_2O}]\)も一定となる。これを\(K_{\mathrm{W}}\)とすると，式③が得られる。
+
+\begin{center}
+\[ K_{\mathrm{W}} = K[\mathrm{H_2O}] = [\mathrm{H^+}][\mathrm{OH^-}] \quad……③ \]
+\end{center}
+
+したがって，\([\mathrm{H^+}]\)と\([\mathrm{OH^-}]\)の積は一定の値となる。この\(K_{\mathrm{W}}\)を水のイオン積という。25 ℃の純粋な水では，\([\mathrm{H^+}] = [\mathrm{OH^-}] = 1.00 \times 10^{-7}\)〔mol/L〕であり，\(K_{\mathrm{W}}\)は式④の値となる。
+
+\begin{center}
+\[ K_{\mathrm{W}} = [\mathrm{H^+}][\mathrm{OH^-}] = 1.00 \times 10^{-14}\ [\mathrm{(mol/L)^2}] \quad……④ \]
+\end{center}
+
+塩化水素の水溶液（塩酸）中では，式①に示した水の電離による水素イオン\(\mathrm{H^+}\)と，式⑤に示す塩化水素HClの電離による水素イオン\(\mathrm{H^+}\)が生じている。
+
+\begin{center}
+\(\mathrm{HCl} \rightarrow \mathrm{H^+} + \mathrm{Cl^-}\)　　……⑤
+\end{center}
+
+このため，塩酸中の水素イオンの濃度\([\mathrm{H^+}]\)は，式⑥のように，水の電離で生じる水素イオンの濃度\([\mathrm{H^+}]_{\mathrm{水}}\)と，HClの電離で生じる水素イオンの濃度\([\mathrm{H^+}]_{\mathrm{HCl}}\)の合計となる。
+
+\begin{center}
+\([\mathrm{H^+}] = [\mathrm{H^+}]_{\mathrm{水}} + [\mathrm{H^+}]_{\mathrm{HCl}}\)　　……⑥
+\end{center}
+
+塩酸の濃度がある程度大きいときは\([\mathrm{H^+}]_{\mathrm{HCl}}\)が大きく，\([\mathrm{H^+}]_{\mathrm{水}}\)を無視できる。一般に塩酸の濃度が\(10^{-5}\) mol/Lより大きければ，\([\mathrm{H^+}]_{\mathrm{HCl}}\)をそのまま\([\mathrm{H^+}]\)の値とみなしてよい。しかし，塩酸の濃度が\(10^{-6}\) mol/Lより小さくなると\([\mathrm{H^+}]_{\mathrm{HCl}}\)が小さいため，\([\mathrm{H^+}]_{\mathrm{水}}\)が無視できなくなる。
+
+ⅰ　ア～カにあてはまる正しい言葉を選び，解答欄の適切な方を○で囲め。
+
+ア（大きく / 小さく）　　イ（左向き / 右向き）　　ウ（大きく / 小さく）
+
+エ（大きく / 小さく）　　オ（左向き / 右向き）　　カ（大きく / 小さく）
+
+ⅱ　以下の⑴～⑶の水溶液の，25 ℃における水素イオン濃度\([\mathrm{H^+}]\)〔mol/L〕を，それぞれ有効数字2桁で記せ。ただし，水溶液中のHClは完全に電離しているものとする。必要に応じて次の数値をもちいよ。\(\sqrt{5} = 2.24\)
+
+⑴　pH 2.00の塩酸
+
+⑵　⑴を100倍に希釈した水溶液
+
+⑶　⑵をさらに1000倍に希釈した水溶液

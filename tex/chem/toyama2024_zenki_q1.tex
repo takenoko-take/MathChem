@@ -1,0 +1,200 @@
+（注意）字数を指定している設問の解答では，1マスに1つの文字を書きなさい。アルファベット，数字，句読点，括弧，符号などは，［例］のようにすべて1字とみなしなさい。
+
+\medskip
+\noindent［例］\hspace{0.5em}%
+\raisebox{-0.45\height}{\begin{tikzpicture}[x=0.58cm,y=0.58cm]
+  \draw (0,0) rectangle (20,2);
+  \foreach \i in {1,...,19} \draw (\i,0) -- (\i,2);
+  \draw (0,1) -- (20,1);
+  \foreach \i/\c in {0/塩,1/化,2/ナ,3/ト,4/リ,5/ウ,6/ム,7/は,8/，,9/水,10/に,11/溶,12/け,13/る,14/と,15/電,16/離,17/し,18/て,19/N} {
+    \node[font=\small] at (\i+0.5,1.5) {\c};
+  }
+  \foreach \i/\c in {0/a,1/$+$,2/と,3/C,4/l,5/$-$,6/を,7/生,8/じ,9/る,10/。} {
+    \node[font=\small] at (\i+0.5,0.5) {\c};
+  }
+\end{tikzpicture}}
+
+\bigskip
+構造式は以下の例にならって記せ。ただし，$\ast$ は不斉炭素原子を表す。
+
+\medskip
+\begin{center}
+\begin{minipage}{0.85\linewidth}
+\centering
+［例］\par\smallskip
+\setchemfig{atom sep=23pt,bond offset=1.8pt,double bond sep=2.4pt}
+\chemfig{*6((-[:210,,,2]H_3C)-=-(-[:30]C(-[2]CH_2-[0]O-[0]C(=[2]O)-[0]\chembelow{CH}{\ast}(-[2]CH_2-[0]OH)-[0]\chemabove{CH}{\ast}(-[0]CH_3)-[6]C(=[:215]O)(-[:325]H))(=[:330]C(-[:30]H)(-[6]C(=[:215]O)(-[:325]OH))))=-=)}
+\end{minipage}
+\end{center}
+
+\bigskip
+次の文章（I），（II）を読み，以下の問いに答えよ。必要があれば，次の原子量および数値を用いよ。
+
+\medskip
+\quad $\mathrm{H} = 1.00$，$\mathrm{C} = 12.0$，$\mathrm{O} = 16.0$，$\mathrm{Na} = 23.0$，$\sqrt{2} = 1.41$，$\sqrt{3} = 1.73$，$\log_{10}2 = 0.301$，$\log_{10}3 = 0.477$，$\pi = 3.14$
+
+\medskip
+\noindent（I）単体の金属元素は，常温・常圧では \fbox{\makebox[2.2em]{\strut a}} を除き，すべてが固体である。金属結晶中の原子は \fbox{\makebox[2.2em]{\strut b}} を介した金属結合で結びついており，金属の特徴である電気伝導性は \fbox{\makebox[2.2em]{\strut b}} に起因する性質である。金属の中で最も電気伝導性が高いのは \fbox{\makebox[2.2em]{\strut c}} であり，その結晶構造は最密構造のひとつである\smash{\rlap{\raisebox{1.45ex}{\scriptsize (i)}}}\underline{面心立方格子}に分類される。
+
+\quad 固体の二酸化炭素（ドライアイス）は分子結晶に分類される。ハロゲン単体である \fbox{\makebox[2.2em]{\strut d}} も，常温・常圧では分子結晶として存在する。分子結晶は，比較的結合力の弱い分子間力とよばれる力で分子同士が結合しているため，やわらかく，\smash{\rlap{\raisebox{1.45ex}{\scriptsize (ii)}}}\underline{昇華}するものが多い。
+
+\quad ダイヤモンドは \fbox{\makebox[2.2em]{\strut e}} の同素体のひとつであり，その結晶は \fbox{\makebox[2.2em]{\strut f}} 結合によって \fbox{\makebox[2.2em]{\strut e}} 原子同士が結合した，図1に示す単位格子で構成されている。\fbox{\makebox[2.2em]{\strut f}} 結合の結晶は，黒鉛などの例外を除き，非常に硬く，電気伝導性を示さないものが多い。
+
+\quad 陽イオンと陰イオンが静電気力（クーロン力）によって結合し，規則正しく配列した結晶を \fbox{\makebox[2.2em]{\strut g}} 結晶とよぶ。\fbox{\makebox[2.2em]{\strut g}} 結晶の融点は一般的に高いが，陽イオンと陰イオンの組み合わせによって大きく変化する。例えば，ハロゲン化ナトリウムの中では \fbox{\makebox[2.2em]{\strut h}} が最も融点が高い。これは陽イオンと陰イオンの中心間距離が短いほど，より大きな静電気力が働くためである。
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[scale=2.2]
+  % Oblique projection: P(x,y,z) = (x + 0.48*z, y + 0.30*z)
+  \coordinate (c000) at (0,0);
+  \coordinate (c100) at (1,0);
+  \coordinate (c010) at (0,1);
+  \coordinate (c110) at (1,1);
+  \coordinate (c001) at (0.48,0.30);
+  \coordinate (c101) at (1.48,0.30);
+  \coordinate (c011) at (0.48,1.30);
+  \coordinate (c111) at (1.48,1.30);
+
+  \coordinate (fxy0) at (0.5,0.5);
+  \coordinate (fxy1) at (0.98,0.80);
+  \coordinate (fx0z) at (0.74,0.15);
+  \coordinate (fx1z) at (0.74,1.15);
+  \coordinate (f0yz) at (0.24,0.65);
+  \coordinate (f1yz) at (1.24,0.65);
+
+  \coordinate (t1) at (0.37,0.825);   % (0.25,0.75,0.25)
+  \coordinate (t2) at (0.87,0.325);   % (0.75,0.25,0.25)
+  \coordinate (t3) at (0.61,0.475);   % (0.25,0.25,0.75)
+  \coordinate (t4) at (1.11,0.975);   % (0.75,0.75,0.75)
+
+  % Cube frame (back dashed, front solid)
+  \draw[thin,black!60,dashed] (c000) -- (c001) -- (c101);
+  \draw[thin,black!60,dashed] (c001) -- (c011);
+  \draw[thin,black!75] (c000) -- (c100) -- (c110) -- (c010) -- cycle;
+  \draw[thin,black!75] (c100) -- (c101) -- (c111) -- (c110);
+  \draw[thin,black!75] (c010) -- (c011) -- (c111);
+
+  % Back tetrahedral bonds
+  \draw[line width=1.4pt,black!65] (t3) -- (c001);
+  \draw[line width=1.4pt,black!65] (t3) -- (fxy1);
+  \draw[line width=1.4pt,black!65] (t3) -- (f0yz);
+  \draw[line width=1.4pt,black!65] (t3) -- (fx0z);
+  \draw[line width=1.4pt,black!65] (t4) -- (c111);
+  \draw[line width=1.4pt,black!65] (t4) -- (fxy1);
+  \draw[line width=1.4pt,black!65] (t4) -- (f1yz);
+  \draw[line width=1.4pt,black!65] (t4) -- (fx1z);
+
+  % Front tetrahedral bonds
+  \draw[line width=1.4pt,black!75] (t1) -- (c010);
+  \draw[line width=1.4pt,black!75] (t1) -- (fxy0);
+  \draw[line width=1.4pt,black!75] (t1) -- (f0yz);
+  \draw[line width=1.4pt,black!75] (t1) -- (fx1z);
+  \draw[line width=1.4pt,black!75] (t2) -- (c100);
+  \draw[line width=1.4pt,black!75] (t2) -- (fxy0);
+  \draw[line width=1.4pt,black!75] (t2) -- (f1yz);
+  \draw[line width=1.4pt,black!75] (t2) -- (fx0z);
+
+  % Atoms drawn back-to-front
+  \foreach \pt in {c001,c101,c011,c111,fxy1} {
+    \shade[ball color=gray!60] (\pt) circle (0.068);
+    \draw[thin,black!70] (\pt) circle (0.068);
+  }
+  \foreach \pt in {t3,t4} {
+    \shade[ball color=gray!55] (\pt) circle (0.068);
+    \draw[thin,black!75] (\pt) circle (0.068);
+  }
+  \foreach \pt in {fx0z,fx1z,f0yz,f1yz} {
+    \shade[ball color=gray!55] (\pt) circle (0.068);
+    \draw[thin,black!75] (\pt) circle (0.068);
+  }
+  \foreach \pt in {t1,t2} {
+    \shade[ball color=gray!50] (\pt) circle (0.068);
+    \draw[thin,black!80] (\pt) circle (0.068);
+  }
+  \foreach \pt in {c000,c100,c010,c110,fxy0} {
+    \shade[ball color=gray!50] (\pt) circle (0.068);
+    \draw[thin,black!85] (\pt) circle (0.068);
+  }
+\end{tikzpicture}\\[0.4em]
+図1
+\end{center}
+
+\medskip
+\begin{enumerate}[label=問\arabic*,leftmargin=2.8em,labelwidth=2.2em,align=left,itemsep=0.85em]
+\item \fbox{\makebox[2.2em]{\strut a}} 〜 \fbox{\makebox[2.2em]{\strut h}} にあてはまる最も適切な語句や物質名を記せ。
+
+\item 下線部 (i) の面心立方格子を立方体で表し，特定の面または切断面における金属原子の詰まり方を考える。以下の (ア)〜(エ) の灰色で示した面の中から，原子が占める面積の割合が最も高い面を選び，記号で記せ。また，その原子が占める面積の割合を百分率（\%）で求めよ。有効数字を2桁とし，計算過程も記せ。
+
+\medskip
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\begin{tikzpicture}[scale=1.35]
+  \node[anchor=south west,inner sep=0] at (-0.25,1.42) {(ア)};
+  \fill[gray!35] (0,0) -- (1,0) -- (1,1) -- (0,1) -- cycle;
+  \draw[dashed,black!60] (0,0) -- (0.42,0.34) -- (1.42,0.34);
+  \draw[dashed,black!60] (0.42,0.34) -- (0.42,1.34);
+  \draw[thick] (0,0) rectangle (1,1);
+  \draw[thick] (1,0) -- (1.42,0.34) -- (1.42,1.34) -- (1,1);
+  \draw[thick] (0,1) -- (0.42,1.34) -- (1.42,1.34);
+\end{tikzpicture}
+&
+\begin{tikzpicture}[scale=1.35]
+  \node[anchor=south west,inner sep=0] at (-0.25,1.42) {(イ)};
+  \fill[gray!35] (0.21,0.17) -- (1.21,0.17) -- (1.21,1.17) -- (0.21,1.17) -- cycle;
+  \draw[dashed,black!60] (0,0) -- (0.42,0.34) -- (1.42,0.34);
+  \draw[dashed,black!60] (0.42,0.34) -- (0.42,1.34);
+  \draw[black!55] (0.21,0.17) -- (1.21,0.17) -- (1.21,1.17) -- (0.21,1.17) -- cycle;
+  \draw[thick] (0,0) rectangle (1,1);
+  \draw[thick] (1,0) -- (1.42,0.34) -- (1.42,1.34) -- (1,1);
+  \draw[thick] (0,1) -- (0.42,1.34) -- (1.42,1.34);
+\end{tikzpicture}
+&
+\begin{tikzpicture}[scale=1.35]
+  \node[anchor=south west,inner sep=0] at (-0.25,1.42) {(ウ)};
+  \fill[gray!35] (1,0) -- (0.42,0.34) -- (0.42,1.34) -- (1,1) -- cycle;
+  \draw[dashed,black!60] (0,0) -- (0.42,0.34) -- (1.42,0.34);
+  \draw[dashed,black!60] (0.42,0.34) -- (0.42,1.34);
+  \draw[black!55] (1,0) -- (0.42,0.34) -- (0.42,1.34) -- (1,1) -- cycle;
+  \draw[thick] (0,0) rectangle (1,1);
+  \draw[thick] (1,0) -- (1.42,0.34) -- (1.42,1.34) -- (1,1);
+  \draw[thick] (0,1) -- (0.42,1.34) -- (1.42,1.34);
+\end{tikzpicture}
+&
+\begin{tikzpicture}[scale=1.35]
+  \node[anchor=south west,inner sep=0] at (-0.25,1.42) {(エ)};
+  \fill[gray!35] (0,0) -- (1,1) -- (0.42,1.34) -- cycle;
+  \draw[dashed,black!60] (0,0) -- (0.42,0.34) -- (1.42,0.34);
+  \draw[dashed,black!60] (0.42,0.34) -- (0.42,1.34);
+  \draw[black!55] (0,0) -- (1,1) -- (0.42,1.34) -- cycle;
+  \draw[thick] (0,0) rectangle (1,1);
+  \draw[thick] (1,0) -- (1.42,0.34) -- (1.42,1.34) -- (1,1);
+  \draw[thick] (0,1) -- (0.42,1.34) -- (1.42,1.34);
+\end{tikzpicture}
+\end{tabular}
+\end{center}
+
+\item 下線部 (ii) はどのような現象か。30字以内で説明せよ。
+
+\item 面心立方格子を単位格子とする金属において，単位格子中に占める原子の体積の割合（\smash{\rlap{\raisebox{1.45ex}{\scalebox{0.45}{じゅうてん}}}}充填率）は 74\% であるが，図1に示すダイヤモンドの結晶の充填率は 34\% である。ダイヤモンドの結晶の充填率が金属結晶に比べて低い理由を，原子同士の結合のしかたに着目して80字以内で説明せよ。
+\end{enumerate}
+
+\bigskip
+\noindent（II）食酢中の酢酸濃度を求めるために，以下の手順で中和滴定を行った。
+
+\medskip
+\begin{description}[leftmargin=4.2em,labelwidth=3.6em,style=sameline,itemsep=0.4em]
+\item[{［操作1］}] $0.945\,\mathrm{g}$ のシュウ酸二水和物 \ce{(COOH)2.2H2O}（式量 126）をビーカーに量りとり，少量の純水を加えて完全に溶解させた。この水溶液を $100\,\mathrm{mL}$ のメスフラスコに移し，ビーカーに付着したシュウ酸水溶液も少量の純水ですすぎ入れた後，標線まで純水を加えシュウ酸標準溶液を調製した。
+\item[{［操作2］}] シュウ酸標準溶液 $10.0\,\mathrm{mL}$ をホールピペットでコニカルビーカーに量りとり，$\mathrm{pH}$ 指示薬（フェノールフタレイン）溶液を2〜3滴加え，ビュレットから水酸化ナトリウム水溶液を滴下して中和滴定を行った。3回の中和滴定実験の結果，中和に必要な水酸化ナトリウム水溶液の滴下量の平均値は $15.00\,\mathrm{mL}$ であった。
+\item[{［操作3］}] 食酢 $10.0\,\mathrm{mL}$ をホールピペットで $100\,\mathrm{mL}$ のメスフラスコに移し，標線まで純水を加えて試料水溶液を調製した。調製した試料水溶液 $10.0\,\mathrm{mL}$ をホールピペットでコニカルビーカーに量りとり，$\mathrm{pH}$ 指示薬（フェノールフタレイン）溶液を2〜3滴加え，ビュレットから操作2で濃度を決定した水酸化ナトリウム水溶液を滴下して中和滴定を行った。3回の中和滴定実験の結果，中和に必要な水酸化ナトリウム水溶液の滴下量の平均値は $7.50\,\mathrm{mL}$ であった。
+\end{description}
+
+\medskip
+\begin{enumerate}[label=問\arabic*,leftmargin=2.8em,labelwidth=2.2em,align=left,itemsep=0.85em,start=5]
+\item 操作2の中和滴定で求めた水酸化ナトリウム水溶液のモル濃度を有効数字3桁で求めよ。計算過程も記せ。
+
+\item 操作3の中和滴定で求めた試料水溶液中の酢酸濃度から食酢中の酢酸のモル濃度を有効数字3桁で求めよ。計算過程も記せ。ただし，食酢に含まれている酸は全て酢酸とする。
+
+\item 弱酸の電離定数 $K_{\mathrm{a}}$ の値の常用対数に負の符号をつけたものを電離指数 $\mathrm{p}K_{\mathrm{a}}\,( = -\log_{10}K_{\mathrm{a}})$ とよぶ。濃度 $C_{\mathrm{A}}$〔\(\mathrm{mol/L}\)〕の酢酸溶液と濃度 $C_{\mathrm{B}}$〔\(\mathrm{mol/L}\)〕の酢酸ナトリウム溶液を同体積混合した溶液の $\mathrm{pH}$ を，$C_{\mathrm{A}}$，$C_{\mathrm{B}}$，$\mathrm{p}K_{\mathrm{a}}$ を用いて表せ。導出過程も記せ。ただし，酢酸の電離度は1より十分に小さく酢酸の電離によって生じる酢酸イオンは無視することができ，酢酸ナトリウムは水溶液中で完全に電離しているものとする。
+
+\item 操作3で，水酸化ナトリウム水溶液を $5.00\,\mathrm{mL}$ 滴下した時の $25\,^\circ\mathrm{C}$ での試料水溶液の $\mathrm{pH}$ を小数点第2位まで求めよ。計算過程も記せ。ただし，酢酸の $25\,^\circ\mathrm{C}$ での $\mathrm{p}K_{\mathrm{a}}$ は $4.76$ とし，問7の条件が成立しているものとする。また，微量に存在している $\mathrm{pH}$ 指示薬などの物質の影響はないものとする。
+\end{enumerate}

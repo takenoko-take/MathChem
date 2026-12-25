@@ -1,0 +1,53 @@
+以下の問いに答えよ。なお途中の式や考え方等も記入すること。
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2.4em,labelsep=0.6em,itemsep=0.4\baselineskip,topsep=0.6\baselineskip]
+\item 次の {\setlength{\fboxsep}{2.5pt}\fbox{\strut\makebox[2.4em]{ア}}} ～ {\setlength{\fboxsep}{2.5pt}\fbox{\strut\makebox[2.4em]{エ}}} に適当な数を入れよ。
+\[\cos 3\alpha = {\setlength{\fboxsep}{2.5pt}\fbox{\strut\makebox[2.4em]{ア}}}\,\cos\alpha + {\setlength{\fboxsep}{2.5pt}\fbox{\strut\makebox[2.4em]{イ}}}\,\cos^3\alpha, \ \sin 3\alpha = {\setlength{\fboxsep}{2.5pt}\fbox{\strut\makebox[2.4em]{ウ}}}\,\sin\alpha + {\setlength{\fboxsep}{2.5pt}\fbox{\strut\makebox[2.4em]{エ}}}\,\sin^3\alpha\]
+\end{enumerate}
+
+下図のように，原点 \(\mathrm{O}\) を中心として，半径 \(a\) の円 \(\mathrm{O}\) が固定されている。半径 \(b\,(< a)\) の円 \(\mathrm{C}\) が円 \(\mathrm{O}\) に内接しながらすべることなく時計の針と同じ向きに回り，円 \(\mathrm{C}\) の中心 \(\mathrm{C}\) は \(\mathrm{O}\) の回りに時計の針と反対向きに回転していく。はじめに円 \(\mathrm{C}\) の中心 \(\mathrm{C}\) は点 \((a - b, 0)\) にあるものとし，このとき，円 \(\mathrm{O}\) 上の点 \(\mathrm{A}(a, 0)\) に重なっている円 \(\mathrm{C}\) 上の点を \(\mathrm{P}\) とする。円 \(\mathrm{C}\) が回転して，\(\angle\mathrm{COA} = \theta\) となったときの点 \(\mathrm{P}\) の座標を \((x, y)\) とする。
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2.4em,labelsep=0.6em,itemsep=0.4\baselineskip,topsep=0.5\baselineskip,start=2]
+\item 円 \(\mathrm{O}\) と円 \(\mathrm{C}\) の接点を \(\mathrm{B}\) とする。このとき，\(\angle\mathrm{BCP}\) の大きさを求めよ。
+\item \(x\) と \(y\) を，それぞれ，\(a\)，\(b\) および \(\theta\) を用いて表せ。
+\item \(a : b = 4 : 1\) の関係があるとする。このとき，\(\theta\) を消去して，\(x\) と \(y\) の間に成り立つ関係式を求めよ。また，点 \(\mathrm{P}\) のえがく曲線の長さを \(a\) で表せ。ただし，\(0 \leqq \theta \leqq 2\pi\) とする。
+\item \(a : b = 3 : 1\) の関係があるとする。このとき，\(0 \leqq \theta \leqq 2\pi\) として，点 \(\mathrm{P}\) のえがく曲線の長さを \(a\) で表せ。また，この曲線で囲まれた部分の面積を \(a\) で表せ。
+\end{enumerate}
+
+\vspace{0.5\baselineskip}
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \def\R{3.2}
+  \def\r{0.8}
+  \def\th{30}
+  \pgfmathsetmacro{\d}{\R - \r}
+  \pgfmathsetmacro{\angCP}{\th - 4*\th}
+
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (\R,0);
+  \coordinate (B) at ({\R*cos(\th)},{\R*sin(\th)});
+  \coordinate (C) at ({\d*cos(\th)},{\d*sin(\th)});
+  \coordinate (P) at ({\d*cos(\th) + \r*cos(\angCP)},{\d*sin(\th) + \r*sin(\angCP)});
+
+  % Axes
+  \draw[-latex, line width=0.6pt] (-3.9,0) -- (3.9,0);
+  \draw[-latex, line width=0.6pt] (0,-3.8) -- (0,3.8);
+
+  % Circles
+  \draw[line width=0.6pt] (O) circle (\R);
+  \draw[line width=0.6pt] (C) circle (\r);
+
+  % Segments
+  \draw[line width=0.6pt] (O) -- (B);
+  \draw[line width=0.6pt] (C) -- (P);
+
+  % Labels
+  \node[anchor=east, inner sep=3pt] at (0,3.75) {\(y\)};
+  \node[anchor=south, inner sep=3pt] at (3.8,0) {\(x\)};
+  \node[anchor=north east, inner sep=2.5pt] at (O) {\(\mathrm{O}\)};
+  \node[anchor=north west, inner sep=2.5pt] at (A) {\(\mathrm{A}(a, 0)\)};
+  \node[anchor=west, inner sep=3pt] at (B) {\(\mathrm{B}\)};
+  \node[anchor=south east, inner sep=3pt] at (C) {\(\mathrm{C}\)};
+  \node[anchor=south west, inner sep=0.5pt] at ([shift={(0.08,-0.32)}]P) {\(\mathrm{P}\)};
+\end{tikzpicture}
+\end{center}

@@ -1,0 +1,31 @@
+以下，\(a\)，\(b\)は自然数とし，\(a\)，\(b\)の最小公倍数を\(L\)，最大公約数を\(G\)とする。
+\par\medskip\noindent たとえば，\(a\)，\(b\)を素因数分解し，\(a=2^{3}\cdot 3\cdot 5\)，\(b=2^{2}\cdot 3^{2}\cdot 7\)のとき，\(a\)，\(b\)の最大公約数は\(2^{2}\cdot 3\)で，\(a\)，\(b\)は両方ともこれを公約数にもつ。これを図\(1\)の\begin{tikzpicture}[baseline=-0.32em,scale=0.33]\draw[line width=0.5pt] (0,0.4513) arc[start angle=50,end angle=-50,radius=0.59] arc[start angle=-130,end angle=-230,radius=0.59] -- cycle;\end{tikzpicture}におき，それ以外に\(a\)がもつ\(2\cdot 5\)を\begin{tikzpicture}[baseline=-0.32em,scale=0.33]\draw[line width=0.5pt] (0,0.4513) arc[start angle=50,end angle=310,radius=0.59] arc[start angle=-130,end angle=-230,radius=0.59] -- cycle;\end{tikzpicture}におき，\(b\)がもつ\(3\cdot 7\)を\begin{tikzpicture}[baseline=-0.32em,scale=0.33]\draw[line width=0.5pt] (0,0.4513) arc[start angle=130,end angle=-130,radius=0.59] arc[start angle=-50,end angle=50,radius=0.59] -- cycle;\end{tikzpicture}におくと考える。すると，\(a=(2\cdot 5)\cdot(2^{2}\cdot 3)\)，\(b=(2^{2}\cdot 3)\cdot(3\cdot 7)\)で，\(L=(2\cdot 5)\cdot(2^{2}\cdot 3)\cdot(3\cdot 7)\)が成り立つ。\(a=2\)，\(b=6\)のときは図\(2\)のように考え，\begin{tikzpicture}[baseline=-0.32em,scale=0.33]\draw[line width=0.5pt] (0,0.4513) arc[start angle=50,end angle=310,radius=0.59] arc[start angle=-130,end angle=-230,radius=0.59] -- cycle;\end{tikzpicture}には入るべき素因数がないから，そこには\(1\)を記入することにする。必要があれば，この考え方をヒントにして，次の問いに答えよ。
+\par\medskip\noindent\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[line width=0.5pt] (0,0) rectangle (5.1,3.4);
+  \node[anchor=north west,inner sep=4pt] at (0,3.4) {\small 図\(1\)};
+  \draw[line width=0.55pt] (1.81,1.58) circle[radius=1.25];
+  \draw[line width=0.55pt] (3.29,1.58) circle[radius=1.25];
+  \node[fill=white,inner sep=1.8pt] at (1.81,2.83) {\(a\)};
+  \node[fill=white,inner sep=1.8pt] at (3.29,2.83) {\(b\)};
+  \node at (1.28,1.58) {\small \(2\cdot 5\)};
+  \node at (2.55,1.58) {\small \(2^{2}\cdot 3\)};
+  \node at (3.82,1.58) {\small \(3\cdot 7\)};
+\end{tikzpicture}\hspace{0.8em}%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[line width=0.5pt] (0,0) rectangle (5.1,3.4);
+  \node[anchor=north west,inner sep=4pt] at (0,3.4) {\small 図\(2\)};
+  \draw[line width=0.55pt] (1.81,1.58) circle[radius=1.25];
+  \draw[line width=0.55pt] (3.29,1.58) circle[radius=1.25];
+  \node[fill=white,inner sep=1.8pt] at (1.81,2.83) {\(a\)};
+  \node[fill=white,inner sep=1.8pt] at (3.29,2.83) {\(b\)};
+  \node at (1.28,1.58) {\small \(1\)};
+  \node at (2.55,1.58) {\small \(2\)};
+  \node at (3.82,1.58) {\small \(3\)};
+\end{tikzpicture}
+\end{center}
+\par\medskip\noindent (1)\quad \(2310\)を素因数分解すると\fbox{\strut \makebox[2.8em]{ア}}となる。次に，\(L=2310\)になるような\(a\)，\(b\)について\((a,\,b)\)は\fbox{\strut \makebox[2.8em]{イ}}通りある。ただし，たとえば\((a,\,b)=(1,\,2310)\)と\((a,\,b)=(2310,\,1)\)は異なる組であると考える。この区別は以下の設問でも適用する。
+\par\medskip\noindent (2)\quad \(x\)，\(y\)，\(z\)は\(0\)以上の整数で，
+\par\smallskip\noindent\hspace*{4em}\(x+y+z=4\)
+\par\smallskip\noindent\hspace*{2em}を満たすとき，\((x,\,y,\,z)\)は\fbox{\strut \makebox[2.8em]{ウ}}通りある。ただし，たとえば\((x,\,y,\,z)=(4,\,0,\,0)\)，\((0,\,0,\,4)\)は異なる組である。
+\par\medskip\noindent (3)\quad \(L=1680\)になるような\(a\)，\(b\)について\((a,\,b)\)は\fbox{\strut \makebox[2.8em]{エ}}通りある。

@@ -1,0 +1,38 @@
+\noindent
+\begin{minipage}[t]{0.60\textwidth}
+\vspace{0pt}
+四角形 \(\mathrm{ABCD}\) は円に内接している。辺 \(\mathrm{AB}\) の延長と辺 \(\mathrm{DC}\) の延長の交点を \(\mathrm{P}\)，二つの線分 \(\mathrm{AC}\) と \(\mathrm{BD}\) の交点を \(\mathrm{Q}\) とする。\(\mathrm{AB} = 1\)，\(\mathrm{BP} = 1\)，\(\triangle\mathrm{QDC}\) の面積は \(\triangle\mathrm{QAB}\) の面積の \(4\) 倍である。
+
+\vspace{0.8em}
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=0.5em,topsep=0pt]
+  \item 線分 \(\mathrm{PC}\) の長さを求めなさい。
+  \item \(\triangle\mathrm{QBC}\) の面積は \(\triangle\mathrm{QAB}\) の面積の何倍であるかを求めなさい。
+\end{enumerate}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+\vspace{0.2em}
+\centering
+\begin{tikzpicture}[scale=1.05,line join=round,line cap=round]
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (-2.346,-1.514);
+  \coordinate (A) at (-0.950,1.349);
+  \coordinate (B) at (-1.648,-0.083);
+  \coordinate (C) at (-1.281,-1.040);
+  \coordinate (D) at (1.630,0.256);
+  \coordinate (Q) at (-1.141,-0.030);
+
+  \draw[line width=0.5pt] (O) circle (1.65);
+  \draw[line width=0.5pt] (P) -- (A) -- (D) -- (P);
+  \draw[line width=0.5pt] (A) -- (C);
+  \draw[line width=0.5pt] (B) -- (D);
+  \draw[line width=0.5pt] (B) -- (C);
+
+  \node[above] at (A) {\(\mathrm{A}\)};
+  \node[left] at (B) {\(\mathrm{B}\)};
+  \node[below=2.5pt] at (C) {\(\mathrm{C}\)};
+  \node[right] at (D) {\(\mathrm{D}\)};
+  \node[below left] at (P) {\(\mathrm{P}\)};
+  \node[below right=2pt] at (Q) {\(\mathrm{Q}\)};
+\end{tikzpicture}
+\end{minipage}

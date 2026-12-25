@@ -1,0 +1,58 @@
+\textbf{以下の文章の空欄に適切な数を入れて文章を完成させなさい。}
+
+\vspace{0.5em}
+袋が \(2\) つ（袋 \(1\) と袋 \(2\)）および赤玉 \(2\) 個，白玉 \(4\) 個が用意されている。それぞれの袋に玉が \(3\) 個ずつ入った状態として，次の \(3\) つがあり得る。
+
+\vspace{0.4em}
+\hspace*{1.8em}状態 \(A\)：袋 \(1\) に入っている赤玉が \(0\) 個である状態\\[0.25em]
+\hspace*{1.8em}状態 \(B\)：袋 \(1\) に入っている赤玉が \(1\) 個である状態\\[0.25em]
+\hspace*{1.8em}状態 \(C\)：袋 \(1\) に入っている赤玉が \(2\) 個である状態
+
+\vspace{0.4em}
+上記の各状態に対して，次の \(2\) 段階からなる操作 \(\mathrm{T}\) を考える。
+
+\vspace{0.6em}
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=black, line width=1.1pt, text width=0.78\textwidth, inner xsep=14pt, inner ysep=10pt] (box) {
+    袋 \(1\) から玉を \(1\) 個無作為に取り出し，それを袋 \(2\) に入れる。次に，袋 \(2\) から玉を \(1\) 個無作為に取り出し，それを袋 \(1\) に入れる。
+  };
+  \node[fill=white, inner xsep=4pt, inner ysep=1pt, anchor=west] at ([xshift=6pt]box.north west) {\textbf{操作 \(\mathrm{T}\)}};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.7em, topsep=0.5em]
+\item \(X\)，\(Y\) をそれぞれ \(A\)，\(B\)，\(C\) のいずれかとする。状態 \(X\) に対し操作 \(\mathrm{T}\) を \(1\) 回施した結果，状態 \(Y\) になる確率を \(P(X \to Y)\) で表す。このとき
+\[
+  \begin{aligned}
+    P(A \to A) &= {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（あ）}}}, &
+    P(A \to B) &= {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（い）}}}, &
+    P(B \to A) &= {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（う）}}}, \\[0.4em]
+    P(B \to B) &= {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（え）}}}, &
+    P(C \to A) &= {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（お）}}}, &
+    P(C \to B) &= {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（か）}}}
+  \end{aligned}
+\]
+である。
+
+\item 以下，\(n\) を自然数とし，状態 \(B\) から始めて操作 \(\mathrm{T}\) を繰り返し施す。操作 \(\mathrm{T}\) を \(n\) 回施し終えたとき，状態 \(A\) である確率を \(a_n\)，状態 \(B\) である確率を \(b_n\)，状態 \(C\) である確率を \(c_n\) とする。\(n \geqq 2\) とするとき，\(a_n\)，\(b_n\) と \(a_{n-1}\)，\(b_{n-1}\)，\(c_{n-1}\) の間には次の関係式が成り立つ。
+\[
+  \begin{cases}
+    a_n = {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（あ）}}}\,a_{n-1} + {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（う）}}}\,b_{n-1} + {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（お）}}}\,c_{n-1} \\[0.5em]
+    b_n = {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（い）}}}\,a_{n-1} + {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（え）}}}\,b_{n-1} + {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（か）}}}\,c_{n-1}
+  \end{cases}
+\]
+したがって \(b_n\) と \(b_{n-1}\) の間には次の関係式が成り立つことがわかる。
+\[
+  b_n = {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（き）}}}\,b_{n-1} + {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（く）}}}
+\]
+これより \(n \geqq 1\) に対して \(b_n\) を \(n\) の式で表すと
+\[
+  b_n = {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（け）}}} + {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（こ）}}}\left({\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（さ）}}}\right)^n
+\]
+となる。さらに \(d_n = \dfrac{a_n}{\left({\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（あ）}}}\right)^n}\) とおくとき，\(d_n\) を \(n\) の式で表すと
+\[
+  d_n = {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（し）}}}\left\{\left({\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（す）}}}\right)^n - \left({\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.6em][c]{\rule[-0.2em]{0pt}{1.0em}（せ）}}}\right)^n\right\}
+\]
+となる。
+\end{enumerate}

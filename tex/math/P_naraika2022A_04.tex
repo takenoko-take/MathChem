@@ -1,0 +1,30 @@
+\begin{minipage}[t]{0.67\textwidth}
+\vspace{0pt}
+以下の問に答えよ。ただし，答のみ記入すればよい。\par\medskip
+\(xy\) 平面上の原点 \(\mathrm{O}\) の位置に点 \(\mathrm{P}\) がある。\(\mathrm{P}\) は \(1\) 秒経過するごとに右・左・上のいずれかに \(1\) だけ移動する。いずれの方向も，移動する確率は \(\dfrac{1}{3}\) とし，\(t\) 秒後に \(\mathrm{P}\) のいる位置を \(\mathrm{P}_t\) と表すことにする。
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=0.50cm,y=0.50cm,>=latex]
+\draw[line width=0.35pt] (-3,-1.0) -- (-3,4.9)
+  (-2,-1.0) -- (-2,4.9)
+  (-1,-1.0) -- (-1,4.9)
+  (1,-1.0) -- (1,4.9)
+  (2,-1.0) -- (2,4.9)
+  (3,-1.0) -- (3,4.9);
+\draw[line width=0.35pt] (-3.6,1) -- (3.6,1)
+  (-3.6,2) -- (3.6,2)
+  (-3.6,3) -- (3.6,3)
+  (-3.6,4) -- (3.6,4);
+\draw[->,line width=0.9pt] (-3.9,0) -- (3.95,0) node[below=2pt] {\(x\)};
+\draw[->,line width=0.9pt] (0,-1.15) -- (0,5.2) node[left=2pt] {\(y\)};
+\node[below left,inner sep=2.5pt] at (0,0) {\(\mathrm{O}\)};
+\end{tikzpicture}
+\end{minipage}\par\smallskip
+\begin{enumerate}[label=(\arabic*),start=9,leftmargin=2.6em,itemsep=.8em]
+\item \(\mathrm{P}_3\) となり得る点は \(10\) 個存在する。それらのうち，\(x\) 座標の値が正のものをすべて求めよ。
+\item \(\mathrm{P}\) を \(3\) 秒間観察したとき，\(\mathrm{O}\) と \(\mathrm{P}_3\) の距離が \(2\) 以下となる確率を求めよ。
+\item \(\mathrm{P}\) を \(36\) 秒間観察したところ，\(\mathrm{P}_{36}\) は座標軸上になく，\(\mathrm{O}\) と \(\mathrm{P}_{36}\) の距離は \(6\sqrt{13}\) で，\(\mathrm{P}_{36}\) から \(x\) 軸に下した垂線と \(x\) 軸との交点 \(\mathrm{Q}\) に対し，三角形 \(\mathrm{OQP}_{36}\) の面積は \(108\) であった。\(\mathrm{P}_{36}\) の座標として考えられるものを \(4\) つすべて求めよ。
+\item (3) において，\(\mathrm{P}\) が \(36\) 秒間に右に進んだ回数の合計として考えられる値をすべて求めよ。
+\end{enumerate}

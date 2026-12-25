@@ -1,0 +1,38 @@
+図のような，\(1\) 辺の長さが \(3\) の正方形 \(\mathrm{ABCD}\) がある。また，この正方形の辺上を動く点 \(\mathrm{P}\) が \(\mathrm{A}\) の位置にある。\(1\) 個のさいころと \(1\) 枚の硬貨を同時に \(1\) 回投げる試行に対して，\(\mathrm{P}\) は次の規則に従うものとする。
+
+\vspace{0.3em}
+\hspace*{2.2em}硬貨の表が出るとき，さいころの目と同じ長さを時計回りに動く。
+
+\hspace*{2.2em}硬貨の裏が出るとき，さいころの目と同じ長さを反時計回りに動く。
+
+\vspace{0.8em}
+\begin{center}
+\begin{tikzpicture}[x=0.88cm, y=0.88cm]
+  \coordinate (A) at (0, 3);
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (3, 0);
+  \coordinate (D) at (3, 3);
+  \coordinate (E) at (2, 3);
+
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \fill (E) circle (1.6pt);
+
+  % Dimension arcs matching original diagram
+  \draw (E) to[bend left=28] node[midway, fill=white, inner sep=1pt, font=\small] {\(1\)} (D);
+  \draw (D) to[bend left=20] node[midway, fill=white, inner sep=1pt, font=\small] {\(3\)} (C);
+  \draw (B) to[bend right=20] node[midway, fill=white, inner sep=1pt, font=\small] {\(3\)} (C);
+
+  \node[above left=1pt] at (A) {\(\mathrm{A}\)};
+  \node[below left=1pt] at (B) {\(\mathrm{B}\)};
+  \node[below right=1pt] at (C) {\(\mathrm{C}\)};
+  \node[above right=1pt] at (D) {\(\mathrm{D}\)};
+  \node[above=1pt] at (E) {\(\mathrm{E}\)};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.2em, labelsep=0.5em, itemsep=0.9em, topsep=0.8em]
+\item この試行を \(2\) 回続けて行ったとき，\(\mathrm{P}\) が \(\mathrm{C}\) の位置にある確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{ア}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.3em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{イウ}}}}}\) である。
+\item この試行を \(2\) 回続けて行ったとき，\(\mathrm{P}\) が \(\mathrm{B}\) の位置にある確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{エ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.3em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{オカ}}}}}\) である。
+\item この試行を \(3\) 回続けて行ったとき，\(\mathrm{P}\) が常に反時計回りに動いて，図の点 \(\mathrm{E}\) の位置にある確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{キ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.3em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{クケ}}}}}\) である。
+\item この試行を \(3\) 回続けて行ったとき，\(\mathrm{P}\) が \(\mathrm{A}\) の位置にある確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.3em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{コサ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{シスセ}}}}}\) である。
+\end{enumerate}

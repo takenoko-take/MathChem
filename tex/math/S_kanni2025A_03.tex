@@ -1,0 +1,19 @@
+\(n\) を自然数とし，\(m\) を \(3\) 以上の整数とする。\(1\)，\(2\)，\(\cdots\)，\(m\) の \(m\) 個の数字の中から一つの数字を無作為に表示するルーレットがあり，このルーレットに表示される数字を用いてゲームの勝敗を次のように決める。
+
+\medskip
+\begin{enumerate}[label={(\roman*)},leftmargin=2.4em,itemsep=6pt,topsep=4pt,parsep=2pt]
+\item 表示された数字が \(1\) であれば勝ちとしてゲームを終了する。
+\item 表示された数字が，\(1\) 回前に表示された数字と同じであれば負けとしてゲームを終了する。（注意：\(1\) 回目に負けることはない。）
+\item ゲームの勝敗が決まらなかった場合は引き分けとし，再度ルーレットをまわして新たな数字を表示させる。
+\end{enumerate}
+
+\medskip
+\hspace{1em}ちょうど \(n\) 回目に表示された数字によって，ゲームに勝つ確率を \(a_n\)，ゲームに負ける確率を \(b_n\)，引き分けとなる確率を \(c_n\) とする。以下の設問に答えよ。
+
+\medskip
+\begin{enumerate}[label={(\arabic*)},leftmargin=2.4em,itemsep=10pt,topsep=4pt,parsep=2pt]
+\item \(\displaystyle\sum_{k=1}^{n} (a_k - b_k)\) を \(m\) を用いて表せ。
+\item \(\displaystyle\sum_{k=1}^{n} (a_k + b_k)\) を \(c_n\) を用いて表せ。
+\item \(c_n\) を \(m\) を用いて表せ。
+\item \(\dfrac{\sum\limits_{k=1}^{\infty} a_k}{\sum\limits_{k=1}^{\infty} b_k}\) を \(m\) を用いて表せ。
+\end{enumerate}

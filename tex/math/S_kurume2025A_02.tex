@@ -1,0 +1,59 @@
+\noindent \(1\)辺の長さが\(1\)の正四面体\(\mathrm{OABC}\)があり，\(\mathrm{OB}\)の中点を\(\mathrm{P}\)，\(\mathrm{OC}\)を\(1:2\)に内分する点を\(\mathrm{Q}\)とする。また，\(\overrightarrow{\mathrm{OA}}=\vec{a}\)，\(\overrightarrow{\mathrm{OB}}=\vec{b}\)，\(\overrightarrow{\mathrm{OC}}=\vec{c}\)とする。次の問いに答えよ。
+\par\medskip\noindent (1)\quad \(\displaystyle\overrightarrow{\mathrm{AP}}=\dfrac{\fbox{\strut \,ス\,}}{\fbox{\strut \,セ\,}}\,\vec{b}-\vec{a}\)，\(\displaystyle\overrightarrow{\mathrm{AQ}}=\dfrac{\fbox{\strut \,ソ\,}}{\fbox{\strut \,タ\,}}\,\vec{c}-\vec{a}\)である。\(x\)，\(y\)，\(z\)を\(0\)でない実数とし，\(\overrightarrow{\mathrm{OD}}=x\vec{a}+y\overrightarrow{\mathrm{OP}}+z\overrightarrow{\mathrm{OQ}}\)とする。内積\(\overrightarrow{\mathrm{OD}}\cdot\overrightarrow{\mathrm{AP}}=0\)であるとき\(\displaystyle\dfrac{z}{x}=-\fbox{\strut \,チ\,}\)である。このとき，さらに内積\(\overrightarrow{\mathrm{OD}}\cdot\overrightarrow{\mathrm{AQ}}=0\)であるとき\(\displaystyle\dfrac{y}{x}=-\fbox{\strut \,ツ\,}\)となる。
+\par\medskip\noindent (2)\quad 平面\(\mathrm{APQ}\)上の点\(\mathrm{H}\)について\(\mathrm{OH}\)は平面\(\mathrm{APQ}\)と垂直であるとする。
+\par\smallskip\noindent\hspace*{2em}このとき，\(\displaystyle\overrightarrow{\mathrm{OH}}=-\dfrac{\fbox{\strut \,テ\,}}{10}\,\vec{a}+\dfrac{\fbox{\strut \,ト\,}}{10}\,\vec{b}+\dfrac{\fbox{\strut \,ナ\,}}{10}\,\vec{c}\)である。
+\par\medskip\noindent\begin{center}
+\begin{tikzpicture}[scale=1.0,line join=round,line cap=round]
+  % Plane APQ parallelogram
+  \draw (0,0) -- (4.0,0) -- (4.9,1.95) -- (0.9,1.95) -- cycle;
+  \node[above] at (2.8,1.95) {平面\(\mathrm{APQ}\)};
+
+  % Points A, P, Q and vectors AP, AQ
+  \coordinate (A) at (4.15,1.25);
+  \coordinate (Q) at (1.95,1.72);
+  \coordinate (P) at (2.05,0.45);
+  \draw[->] (A) -- (Q);
+  \draw[->] (A) -- (P);
+  \node[above] at (A) {\(\mathrm{A}\)};
+  \node[left] at (Q) {\(\mathrm{Q}\)};
+  \node[left] at (P) {\(\mathrm{P}\)};
+
+  % Vertical line OD through H
+  \coordinate (O) at (1.05,-0.55);
+  \coordinate (H) at (1.05,0.95);
+  \coordinate (D) at (1.05,2.35);
+  \draw[->] (O) -- (D);
+  \fill (H) circle (1.3pt);
+  \draw (1.05,1.13) -- (1.23,1.13) -- (1.23,0.95);
+  \node[above] at (D) {\(\mathrm{D}\)};
+  \node[below] at (O) {\(\mathrm{O}\)};
+  \node[below left,inner sep=2pt] at (H) {\(\mathrm{H}\)};
+\end{tikzpicture}
+\end{center}
+\par\smallskip\noindent\hspace*{2em}さらに，直線\(\mathrm{CH}\)と平面\(\mathrm{OAB}\)の交点を\(\mathrm{R}\)とすると\(\displaystyle\overrightarrow{\mathrm{OR}}=\dfrac{1}{\fbox{\strut \,ニ\,}}\overrightarrow{\mathrm{AB}}\)となり，\(\mathrm{OR}\)と\(\mathrm{AB}\)は平行であることがわかる。
+\par\medskip\noindent\begin{center}
+\begin{tikzpicture}[scale=1.0,line join=round,line cap=round]
+  % Plane OAB parallelogram
+  \draw (-0.15,0) -- (4.05,0) -- (4.50,1.95) -- (0.30,1.95) -- cycle;
+  \node[above] at (2.4,1.95) {平面\(\mathrm{OAB}\)};
+
+  % Triangle OAB
+  \coordinate (O) at (1.05,0.26);
+  \coordinate (B) at (1.90,1.76);
+  \coordinate (A) at (3.92,1.80);
+  \draw (O) -- (B) -- (A) -- cycle;
+  \node[right,inner sep=2pt,yshift=-2pt] at (O) {\(\mathrm{O}\)};
+  \node[below right,inner sep=2pt] at (B) {\(\mathrm{B}\)};
+  \node[below right,inner sep=1.5pt] at (A) {\(\mathrm{A}\)};
+
+  % Line CR through H
+  \coordinate (R) at (0.48,0.14);
+  \coordinate (C) at (1.20,3.80);
+  \coordinate (H) at (0.744,1.480);
+  \draw (R) -- (C);
+  \fill (H) circle (1.3pt);
+  \node[left,inner sep=2pt] at (C) {\(\mathrm{C}\)};
+  \node[right,inner sep=2pt] at (H) {\(\mathrm{H}\)};
+  \node[left,inner sep=2pt] at (R) {\(\mathrm{R}\)};
+\end{tikzpicture}
+\end{center}

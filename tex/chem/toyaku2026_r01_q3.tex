@@ -1,0 +1,151 @@
+問1〜問6に記号で答えなさい。
+
+\medskip
+\noindent 問1\quad 実験操作 a〜e のうち，化学変化を\textbf{伴わないもの}はどれか。1 つ選びなさい。
+
+\medskip
+\begin{tabular}{@{}l@{\quad}p{0.88\linewidth}@{}}
+a & 硫酸銅(II)水溶液を白金電極を用いて電気分解して，発生した気体を集めた。 \\[3pt]
+b & ヨウ素を融点に近い温度まで加熱して，発生した気体を集めた。 \\[3pt]
+c & 常温の水にナトリウムの単体を加えて，発生した気体を集めた。 \\[3pt]
+d & 炭酸カルシウムに塩酸を加えて，発生した気体を集めた。 \\[3pt]
+e & 酸化マンガン(IV)に過酸化水素水を加えて，発生した気体を集めた。
+\end{tabular}
+
+\medskip
+\noindent 問2\quad 図は銅 \(\ce{Cu}\) の結晶の単位格子を示したものである。\(\ce{Cu}\) \(16\,\mathrm{g}\) の体積を測定したところ，\(1.8\,\mathrm{cm^3}\) であった。\(\ce{Cu}\) の単位格子の体積は何 \(\mathrm{cm^3}\) か。最も近い数値を a〜f から選びなさい。ただし，\(\ce{Cu}\) の原子量は \(64\)，アボガドロ定数 \(N_{\mathrm{A}}\) は \(6.0\times 10^{23}/\mathrm{mol}\) とする。
+
+\begin{center}
+\begin{tikzpicture}[scale=1.05]
+  % Front face corners
+  \coordinate (FBL) at (0,0);
+  \coordinate (FBR) at (1.8,0);
+  \coordinate (FTR) at (1.8,1.8);
+  \coordinate (FTL) at (0,1.8);
+  % Back face corners (oblique projection)
+  \coordinate (BBL) at (0.65,0.52);
+  \coordinate (BBR) at (2.45,0.52);
+  \coordinate (BTR) at (2.45,2.32);
+  \coordinate (BTL) at (0.65,2.32);
+
+  % Hidden back edges (thin)
+  \draw[line width=0.5pt] (FBL)--(BBL)--(BBR);
+  \draw[line width=0.5pt] (BBL)--(BTL);
+
+  % Dashed face-center axes
+  \coordinate (CL) at (0.325,1.16);
+  \coordinate (CR) at (2.125,1.16);
+  \coordinate (CB) at (1.225,0.26);
+  \coordinate (CT) at (1.225,2.06);
+  \coordinate (CF) at (0.90,0.90);
+  \coordinate (CK) at (1.55,1.42);
+  \draw[dashed, line width=0.5pt] (CL)--(CR);
+  \draw[dashed, line width=0.5pt] (CB)--(CT);
+  \draw[dashed, line width=0.5pt] (CF)--(CK);
+
+  % Visible cube edges (thicker)
+  \draw[line width=1.1pt] (FBL)--(FBR)--(FTR)--(FTL)--cycle;
+  \draw[line width=1.1pt] (FTL)--(BTL)--(BTR)--(BBR)--(FBR);
+  \draw[line width=1.1pt] (FTR)--(BTR);
+
+  % Back atoms first
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (BBL) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (CK) circle (0.145);
+  % Side/top/bottom face atoms
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (CL) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (CR) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (CB) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (CT) circle (0.145);
+  % Back-right, back-top-left, back-top-right corners
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (BBR) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (BTL) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (BTR) circle (0.145);
+  % Front corners and front face center
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (CF) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (FBL) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (FBR) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (FTR) circle (0.145);
+  \filldraw[fill=black!18, draw=black, line width=0.55pt] (FTL) circle (0.145);
+
+  \node at (1.225,-0.52) {図};
+\end{tikzpicture}
+\end{center}
+
+\begin{tabular}{@{}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
+a\quad \(1.2\times 10^{-23}\) & b\quad \(2.4\times 10^{-23}\) & c\quad \(3.6\times 10^{-23}\) \\[4pt]
+d\quad \(4.8\times 10^{-23}\) & e\quad \(6.0\times 10^{-23}\) & f\quad \(7.2\times 10^{-23}\)
+\end{tabular}
+
+\medskip
+\noindent 問3\quad ベンゼン \(3.90\,\mathrm{g}\) を \(500\,\mathrm{g}\) のテトラクロロメタン（四塩化炭素）に溶かした溶液の凝固点を測定したところ，\(-25.9\,^\circ\mathrm{C}\) であった。テトラクロロメタンのモル凝固点降下〔\(\mathrm{K\cdot kg/mol}\)〕として，最も近い数値を a〜f から選びなさい。ただし，ベンゼンの分子量は \(78\)，テトラクロロメタンの凝固点は \(-22.9\,^\circ\mathrm{C}\) とする。
+
+\medskip
+\begin{tabular}{@{}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
+a\quad \(15\) & b\quad \(30\) & c\quad \(45\) \\[4pt]
+d\quad \(60\) & e\quad \(75\) & f\quad \(90\)
+\end{tabular}
+
+\medskip
+\noindent 問4\quad ある揮発性物質の液体 \(3.0\,\mathrm{g}\) を \(77\,^\circ\mathrm{C}\)，\(1.0\times 10^{5}\,\mathrm{Pa}\) のもとで完全に気体にしたところ，体積は \(1.5\,\mathrm{L}\) であった。この物質の分子量として最も近い数値を a〜f から選びなさい。ただし，気体定数 \(R\) は \(8.3\times 10^{3}\,\mathrm{Pa\cdot L/(K\cdot mol)}\) とし，気体は理想気体としてふるまうものとする。
+
+\medskip
+\begin{tabular}{@{}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
+a\quad \(32\) & b\quad \(45\) & c\quad \(58\) \\[4pt]
+d\quad \(78\) & e\quad \(87\) & f\quad \(93\)
+\end{tabular}
+
+\medskip
+\noindent 問5\quad 容積が \(1.0\,\mathrm{L}\) の真空の密閉容器に，水素 \(\ce{H2}\) とヨウ素 \(\ce{I2}\) を封入し，\(700\,\mathrm{K}\) に保ったところ，ヨウ化水素 \(\ce{HI}\) が生じ，①式で示される平衡状態に達した。
+
+\[\ce{H2(\text{気}) + I2(\text{気}) <=> 2HI(\text{気})} \qquad \cdots\,\text{①}\]
+
+なお，①式の反応が平衡状態にあるときの濃度平衡定数 \(K_{\mathrm{c}}\) は，②式で表される。
+
+\[K_{\mathrm{c}} = \dfrac{[\ce{HI}]^2}{[\ce{H2}][\ce{I2}]} \qquad \cdots\,\text{②}\]
+
+また，この平衡反応の正反応の反応速度（\(\ce{HI}\) の生成速度）を \(v_1\)，逆反応の反応速度（\(\ce{HI}\) の分解速度）を \(v_2\) とすると，\(v_1\)，\(v_2\) はそれぞれ③式，④式で表される。
+
+\begin{align*}
+v_1 &= k_1[\ce{H2}][\ce{I2}] & & \text{（\(k_1\) は正反応の反応速度定数）} && \cdots\,\text{③} \\
+v_2 &= k_2[\ce{HI}]^2 & & \text{（\(k_2\) は逆反応の反応速度定数）} && \cdots\,\text{④}
+\end{align*}
+
+この反応の \(K_{\mathrm{c}}\) を，\(k_1\) と \(k_2\) を用いて表した式として適切なものを a〜f から選びなさい。ただし，物質はすべて気体であるものとし，気体はすべて理想気体としてふるまうものとする。
+
+\medskip
+\begin{tabular}{@{}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
+a\quad \(\dfrac{k_1}{k_2}\) & b\quad \(\dfrac{k_2}{k_1}\) & c\quad \(\dfrac{k_1}{k_1 + k_2}\) \\[10pt]
+d\quad \(\dfrac{k_2}{(k_1 + k_2)^2}\) & e\quad \(\dfrac{k_1}{k_2 - k_1}\) & f\quad \(\dfrac{k_2}{(k_2 - k_1)^2}\)
+\end{tabular}
+
+\medskip
+\noindent 問6\quad 実在気体に関する次の文を読み，\fbox{\makebox[1.8em]{\strut ア}} と \fbox{\makebox[1.8em]{\strut イ}} に入る語の組合せ a〜h のうち，正しいものを 1 つ選びなさい。
+
+\medskip
+窒素 \(\ce{N2}\) の \(1\,\mathrm{mol}\) の体積は，\(0\,^\circ\mathrm{C}\)，\(1.013\times 10^{5}\,\mathrm{Pa}\) では \(22.41\,\mathrm{L}\) であり，同温・同圧での理想気体の体積に近い値となる。一方，アンモニア \(\ce{NH3}\) の \(1\,\mathrm{mol}\) の体積は，\(0\,^\circ\mathrm{C}\)，\(1.013\times 10^{5}\,\mathrm{Pa}\) では \(22.09\,\mathrm{L}\) であり，理想気体の場合より小さい体積を示す。これは，\(\ce{NH3}\) が \fbox{\makebox[1.8em]{\strut ア}} 分子であるため，分子間に比較的強い分子間力がはたらいていることが原因と考えられる。しかし，\(\ce{NH3}\) のような気体でも，分子間力の影響が小さくなる \fbox{\makebox[1.8em]{\strut イ}} の条件下では，理想気体に近いふるまいをするようになる。
+
+\medskip
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|}
+\cline{2-3}
+\multicolumn{1}{c|}{} & \makebox[6.5em]{ア} & \makebox[8em]{イ} \\
+\hline
+a & 極性 & 低温・低圧 \\
+\hline
+b & 極性 & 低温・高圧 \\
+\hline
+c & 極性 & 高温・低圧 \\
+\hline
+d & 極性 & 高温・高圧 \\
+\hline
+e & 無極性 & 低温・低圧 \\
+\hline
+f & 無極性 & 低温・高圧 \\
+\hline
+g & 無極性 & 高温・低圧 \\
+\hline
+h & 無極性 & 高温・高圧 \\
+\hline
+\end{tabular}
+\end{center}

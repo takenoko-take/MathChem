@@ -1,0 +1,26 @@
+図において，4点 \(\mathrm{A}\)，\(\mathrm{B}\)，\(\mathrm{C}\)，\(\mathrm{D}\) は同一円周上にあり，直線 \(\mathrm{BA}\) と直線 \(\mathrm{CD}\) の交点を \(\mathrm{E}\) とする。\(\angle\mathrm{AED} = 36^\circ\) で，弧 \(\mathrm{AB}\)，弧 \(\mathrm{BC}\) および弧 \(\mathrm{CD}\) はすべて長さが等しいとき，\(\angle\mathrm{ACD}\) の大きさを求めよ。
+
+\vspace{1.0\baselineskip}
+\hfill
+\begin{tikzpicture}[scale=1.0]
+  \def\r{1.5}
+  \pgfmathsetmacro{\xE}{2*\r*cos(18)}
+
+  \coordinate (O) at (0,0);
+  \coordinate (A) at ({18}:\r);
+  \coordinate (B) at ({126}:\r);
+  \coordinate (C) at ({-126}:\r);
+  \coordinate (D) at ({-18}:\r);
+  \coordinate (E) at (\xE,0);
+
+  \draw[line width=0.6pt] (O) circle (\r);
+  \draw[line width=0.6pt] (B) -- (E);
+  \draw[line width=0.6pt] (C) -- (E);
+
+  \node[anchor=south west, inner sep=3pt] at (A) {\(\mathrm{A}\)};
+  \node[anchor=south east, inner sep=3pt] at (B) {\(\mathrm{B}\)};
+  \node[anchor=north east, inner sep=3pt] at (C) {\(\mathrm{C}\)};
+  \node[anchor=north west, inner sep=3pt] at (D) {\(\mathrm{D}\)};
+  \node[anchor=west, inner sep=3.5pt] at (E) {\(\mathrm{E}\)};
+\end{tikzpicture}
+\hspace*{2.5em}

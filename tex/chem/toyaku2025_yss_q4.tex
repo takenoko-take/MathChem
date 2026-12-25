@@ -1,0 +1,123 @@
+問1～問7に記号で答えなさい。
+
+問1　分子式が \ce{C5H10} であるシクロアルカンには，何種類の構造異性体があるか。a～eから選びなさい。ただし，立体異性体は考えないものとする。
+\begin{center}
+\begin{tabular}{lllll}
+a\quad $3$ & b\quad $4$ & c\quad $5$ & d\quad $6$ & e\quad $7$
+\end{tabular}
+\end{center}
+
+問2　有機化合物Xに固体の水酸化ナトリウムを加えて加熱し，生じた気体に濃塩酸を付けたガラス棒を近づけると，白煙が生じた。この実験結果からXに含まれることが確認できた元素をa～eから1つ選びなさい。
+\begin{center}
+\begin{tabular}{lllll}
+a\quad 炭素 & b\quad 水素 & c\quad 窒素 & d\quad 硫黄 & e\quad 臭素
+\end{tabular}
+\end{center}
+
+問3　カルボン酸に関する記述a～eのうち，\textbf{誤っているもの}を1つ選びなさい。
+
+a　酒石酸はヒドロキシ酸である。\par
+b　乳酸は不斉炭素原子をもつ。\par
+c　マレイン酸とフマル酸は，互いにシス－トランス異性体（幾何異性体）の関係にある。\par
+d　安息香酸は，炭酸（\ce{CO2 + H2O}）よりも弱い酸である。\par
+e　酢酸は，極性をもたない溶媒中では二量体を形成する。
+
+問4　アニリンを無水酢酸（分子量：102）でアセチル化してアセトアニリド（分子量：135）$5.40\,\mathrm{g}$ を得た。アニリンと反応した無水酢酸は何 $\mathrm{g}$ か。最も近い数値をa～eから選びなさい。
+\begin{center}
+\begin{tabular}{lll}
+a\quad 1.80 & b\quad 2.50 & c\quad 3.65\\
+d\quad 4.08 & e\quad 5.10 &
+\end{tabular}
+\end{center}
+
+問5　図1に示したアセチレンを出発物質とする反応経路に関する記述a～eのうち，下線部が\textbf{誤っているもの}を1つ選びなさい。
+\begin{center}
+\begin{tikzpicture}[x=11mm,y=11mm,compound/.style={draw,thick,minimum height=8mm,inner xsep=5pt}]
+\node (acetylene) at (-.45,0) {\ce{CH#CH}};
+\node[compound] (A) at (3.9,0) {化合物 A};
+\node[below=1mm] at (A.south) {（不安定）};
+\node[compound] (B) at (7.6,0) {化合物 B};
+\node[compound] (D) at (3.9,-2.5) {化合物 D};
+\node (acid) at (7.6,-2.5) {\ce{CH3COOH}};
+\draw[->,thick] (acetylene.east)--node[above]{\ce{H2O}} node[below]{\ce{HgSO4}（触媒）} (A.west);
+\draw[->,thick] (A.east)--(B.west);
+\draw[->,thick] (B.south)--node[right=2mm,compound]{反応操作 C} (acid.north);
+\draw[->,thick] (acetylene.south) |- node[pos=.75,above]{\ce{CH3COOH}} node[pos=.75,below]{触媒} (D.west);
+\end{tikzpicture}\par 図1
+\end{center}
+
+a　化合物Aは\underline{ヒドロキシ基}をもつ。\par
+b　化合物Aはアセチレンの\underline{加水分解}によって生成する。\par
+c　化合物AとBは，互いに\underline{構造異性体}の関係にある。\par
+d　反応操作Cの試薬として，硫酸酸性の\underline{二クロム酸}\allowbreak \underline{カリウム}\allowbreak \underline{水溶液}を用いることができる。\par
+e　化合物Dは\underline{酢酸ビニル}である。
+
+問6　図2は，ナトリウムフェノキシドを出発物質としたアセチルサリチル酸およびサリチル酸メチルを合成する反応経路である。\par
+記述a～dのうち，図の \fbox{\strut ア} ～ \fbox{\strut エ} の反応操作を正しく表しているものを1つ選びなさい。
+\begin{center}
+\begingroup
+\setchemfig{atom sep=4.4mm}
+\begin{tikzpicture}[x=10mm,y=10mm,every node/.style={inner sep=2pt,font=\small}]
+\node (phenoxide) at (0,0) {\chemfig{*6(=-=(-[:30]ONa)-=-)}};
+\node (salt) at (3.25,0) {\chemfig{*6(=-(-[:-30]COONa)=(-[:30]OH)-=-)}};
+\node (salicylic) at (6.65,0) {\chemfig{*6(=-(-[:-30]COOH)=(-[:30]OH)-=-)}};
+\node (acetyl) at (11.25,1.12) {\chemfig{*6(=-(-[:-30]COOH)=(-[:30]O-[:0]COCH_3)-=-)}};
+\node (methyl) at (11.25,-1.12) {\chemfig{*6(=-(-[:-30]COOCH_3)=(-[:30]OH)-=-)}};
+\draw[->] (phenoxide.east)--node[above]{\fbox{\strut ア}} (salt.west);
+\draw[->] (salt.east)--node[above]{\fbox{\strut イ}} (salicylic.west);
+\draw (salicylic.east)--(8.55,0);
+\draw[->] (8.55,0) |- node[pos=.78,above]{\fbox{\strut ウ}} (acetyl.west);
+\draw[->] (8.55,0) |- node[pos=.78,above]{\fbox{\strut エ}} (methyl.west);
+\end{tikzpicture}
+\endgroup\par 図2
+\end{center}
+
+a　\fbox{\strut ア} では，高温・高圧のもとで \ce{CO} を反応させる。\par
+b　\fbox{\strut イ} では，\ce{NaHCO3} 水溶液を加えて塩基性にする。\par
+c　\fbox{\strut ウ} では，濃硫酸を触媒として \ce{(CH3CO)2O} を反応させる。\par
+d　\fbox{\strut エ} では，\ce{CH3OH} と少量の \ce{NaOH} を加えて加熱する。
+
+問7　2種類の有機化合物とそれらを見分ける方法の組合せa～eのうち，適切なもの（一方の化合物のみが反応するもの）を1つ選びなさい。
+\begin{center}
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\setchemfig{atom sep=4.55mm}
+\begin{tabular}{|c|c@{\quad}c@{\quad}c|m{.42\linewidth}|}
+\cline{2-5}
+\multicolumn{1}{c|}{} & \multicolumn{3}{c|}{有機化合物} & \multicolumn{1}{c|}{見分ける方法} \\ \hline
+a & \chemfig{CH_3CH_2-C(=[2]O)-H} & と & \chemfig{H-C(=[2]O)-OH} &
+アンモニア性硝酸銀溶液を加えて加温すると銀が析出する \\[5pt] \hline
+b & \chemfig{CH_3-C(=[2]O)-OH} & と & \chemfig{CH_3-CH(-[2]OH)-CH_2CH_3} &
+ヨウ素と水酸化ナトリウム水溶液を加えて加温すると黄色結晶が生じる \\[5pt] \hline
+c & \ce{HC#CH} & と &
+\begin{tikzpicture}[baseline=(current bounding box.center),x=5.2mm,y=5.2mm,
+  atom/.style={inner sep=1pt}]
+\foreach \i in {0,...,5}{
+  \pgfmathsetmacro{\phi}{30+60*\i}
+  \node[atom] (C\i) at (\phi:1) {C};
+}
+\draw (C0)--(C1)--(C2)--(C3)--(C4)--(C5);
+\draw[double] (C5)--(C0);
+\foreach \i in {0,5}{
+  \pgfmathsetmacro{\phi}{30+60*\i}
+  \node[atom] (H) at (\phi:2) {H};
+  \draw (C\i)--(H);
+}
+\foreach \i in {1,2,3,4}{
+  \pgfmathsetmacro{\phi}{30+60*\i}
+  \foreach \offset in {-17,17}{
+    \pgfmathsetmacro{\hangle}{\phi+\offset}
+    \node[atom] (H) at (\hangle:1.98) {H};
+    \draw (C\i)--(H);
+  }
+}
+\end{tikzpicture} &
+臭素水を少量加えて振り混ぜると臭素の赤褐色が消える \\[5pt] \hline
+d & \chemfig{CH_3-OH} & と & \chemfig{*6(=-=(-[:30]OH)-=-)} &
+ナトリウムの単体を加えると水素が発生する \\[5pt] \hline
+e & \chemfig{*6(=-=(-[:30]CH_2-OH)-=-)} & と & \chemfig{*6(=-=(-[:30]C(=[2]O)-OH)-=-)} &
+塩化鉄（Ⅲ）水溶液を加えると呈色する \\[5pt] \hline
+\end{tabular}
+\endgroup
+\end{center}

@@ -2,7 +2,8 @@
 questions.json
 lists.json
 *.pdf
+!tex/chem/figures/ct_*.pdf
 *.report.txt
-tex/
+*.zip
 __pycache__/
 *.pyc

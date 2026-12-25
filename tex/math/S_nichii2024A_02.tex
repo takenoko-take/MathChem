@@ -1,0 +1,17 @@
+以下では \(m = 1\)，\(2\)，\(3\)，\(\cdots\)，\(n = 0\)，\(1\)，\(2\)，\(\cdots\)，\(k = 0\)，\(1\)，\(2\)，\(\cdots\)，\(m\) とする。中が見えない袋の中に，互いに区別のつかない白玉が \(m\) 個，互いに区別のつかない赤玉が \(n\) 個入っている。この袋の中から無作為に \(1\) 個の玉を取り出し，その玉の色を確認したあとに取り出した玉を袋の中に戻すという操作を \(m\) 回繰り返す。この試行において赤玉が \(k\) 回取り出される確率を \(p_{m,n}(k)\) とし，\(q_{m,n}\)，\(R_n\)，\(S_n(k)\) を次式で定めるとき，以下の各問いに答えよ。
+\[
+q_{m,n} = \sum_{k=0}^{m} 2^k \cdot p_{m,n}(k)\text{，}\quad R_n = \lim_{m \to \infty} q_{m,n}\text{，}\quad S_n(k) = \lim_{m \to \infty} p_{m,n}(k)
+\]
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.6em, topsep=0.4em]
+\item \(q_{m,n}\) は
+\[
+q_{m,n} = \left(\dfrac{\rule[-5.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.4em][c]{\rule[-0.25ex]{0pt}{2.2ex}ア}}}}{\rule{0pt}{17.5pt}\text{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.4em][c]{\rule[-0.25ex]{0pt}{2.2ex}イ}}}}\right)^{\text{\setlength{\fboxrule}{0.4pt}\setlength{\fboxsep}{1.2pt}\fbox{\makebox[1.4em][c]{\rule[-0.1ex]{0pt}{1.6ex}ウ}}}}
+\]
+と表せる。\text{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.4em][c]{\rule[-0.25ex]{0pt}{2.2ex}ア}}}，\text{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.4em][c]{\rule[-0.25ex]{0pt}{2.2ex}イ}}}，\text{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.4em][c]{\rule[-0.25ex]{0pt}{2.2ex}ウ}}} に入る適切な \(m\)，\(n\) の整式を求めよ。答えのみでよい。
+\item 極限 \(R_n\) を \(n\) を用いて表せ。答えのみでよい。
+\item 極限 \(S_n(k)\) を \(n\)，\(k\) を用いて表せ。答えのみでよい。
+\item 次の極限値を求めよ。
+\[
+\lim_{N \to \infty} \left\{ \dfrac{1}{N^4} \sum_{n=1}^{N} R_n \cdot S_n(3) \right\}
+\]
+\end{enumerate}

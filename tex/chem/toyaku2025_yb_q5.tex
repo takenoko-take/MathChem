@@ -1,0 +1,116 @@
+問1と問2に答えなさい。
+
+問1　化合物AとBは，多数のグルコースが脱水縮合した構造をもつ高分子化合物（多糖）で，図1に示すように，それぞれ，らせん構造あるいは繊維状の構造をとり，いずれも $(\ce{C6H10O5})_n$ で表される。AおよびBに関する記述a～eのうち，\textbf{誤っているもの}を1つ選びなさい。
+\begin{center}
+\begin{tikzpicture}[x=10mm,y=10mm,font=\small,
+  atom/.style={transform shape=false,font=\scriptsize,fill=white,inner sep=.5pt},
+  glucose/.pic={
+    \draw (0,0)--(.22,.03)--(.43,.19)--(.63,-.14)
+      --(.99,-.07)--(1.24,.14)--(1.13,.41)--(.78,.37)--(.43,.19);
+    \draw[line width=1pt] (.43,.19)--(.63,-.14)--(.99,-.07);
+    \draw (.78,.37)--(.63,.62)--(.43,.65);
+    \node[atom] at (.43,.65) {HO};
+    \node[atom] at (1.13,.41) {O};
+  },
+  numbered/.pic={
+    \node[transform shape=false,font=\tiny] at (1.31,.18) {1};
+    \node[transform shape=false,font=\tiny] at (.97,-.24) {2};
+    \node[transform shape=false,font=\tiny] at (.61,-.30) {3};
+    \node[transform shape=false,font=\tiny] at (.33,.25) {4};
+    \node[transform shape=false,font=\tiny] at (.83,.49) {5};
+    \node[transform shape=false,font=\tiny] at (.61,.46) {6};
+  }]
+\draw (0,0) rectangle (4.95,-8.45);
+\draw (5.08,0) rectangle (13.65,-7.2);
+\node[anchor=north west,font=\small\bfseries] at (.05,-.05) {化合物 A};
+\node[anchor=north west,font=\small\bfseries] at (5.13,-.05) {化合物 B};
+\node[anchor=west] at (2.05,-.79) {グルコース単位\textsuperscript{*}};
+\node[anchor=west] at (5.24,-.79) {グルコース単位\textsuperscript{*}};
+\draw (2.62,-1.31)--(2.62,-1.15)--(3.17,-1.15)--(3.19,-1.04)
+  --(3.21,-1.15)--(3.94,-1.15)--(3.94,-1.31);
+\draw (5.44,-1.31)--(5.44,-1.15)--(6.14,-1.15)--(6.16,-1.04)
+  --(6.18,-1.15)--(6.91,-1.15)--(6.91,-1.31);
+\begin{scope}[shift={(2.49,-3.41)}]
+\foreach \i in {0,...,6}{
+  \pgfmathsetmacro{\edgeStart}{112-360*\i/7}
+  \pgfmathsetmacro{\edgeDirection}{\edgeStart-90-180/7}
+  \begin{scope}[shift={(\edgeStart:1.82)},rotate=\edgeDirection]
+    \pic[transform shape] {glucose};
+    \draw (1.24,.14)--(1.39,0)--(1.58,0);
+    \node[atom] at (0,0) {O};
+    \ifnum\i=0 \pic[transform shape] {numbered}; \fi
+  \end{scope}
+}
+\end{scope}
+\draw (2.42,-2.02)--(2.21,-1.82) (2.16,-1.87)--(2.26,-1.77);
+\node[align=left] at (2.48,-5.72) {グルコース単位6～7個\\でひと巻き};
+\draw[->,line width=1.6pt] (2.48,-6.13)--(2.48,-6.62);
+\foreach \x in {2.19,2.39,2.59,2.79}
+  \draw[thick] (\x,-7.17) ellipse[x radius=.43,y radius=.55];
+\node at (2.48,-8.11) {らせん構造};
+\foreach \i in {0,...,4}{
+  \pgfmathsetmacro{\x}{5.73+1.49*\i}
+  \pgfmathtruncatemacro{\flip}{1-2*mod(\i,2)}
+  \begin{scope}[shift={(\x,-2.02)},yscale=\flip]
+    \pic[transform shape] {glucose};
+    \draw (1.24,.14)--(1.49,0);
+    \node[atom] at (0,0) {O};
+    \ifnum\i=0 \pic[transform shape] {numbered}; \fi
+  \end{scope}
+}
+\draw (5.36,-1.87)--(5.73,-2.02) (5.40,-1.99)--(5.50,-1.76);
+\node[atom] at (13.18,-2.02) {O};
+\draw (13.25,-2.02)--(13.48,-2.12) (13.39,-2.23)--(13.49,-1.99);
+\draw[->,line width=1.6pt] (9.22,-2.95)--(9.22,-3.53);
+\foreach \y in {-4.12,-4.54,-4.96}
+  \draw[very thick] plot[smooth] coordinates {(5.85,\y) (6.4,\y+.04)
+    (7.35,\y) (8.25,\y+.07) (9.24,\y+.01) (10.15,\y+.06) (11.25,\y) (12.55,\y+.04)};
+\node at (9.22,-5.55) {繊維状構造};
+\node[anchor=north west,align=left,text width=8.15cm] at (5.16,-7.44)
+  {* グルコース単位の2位と3位のヒドロキシ基は省略している};
+\end{tikzpicture}\par 図1
+\end{center}
+
+a　Aは，多数のグルコースが $\alpha$-1,4-グリコシド結合を形成してできている。\par
+b　Aは，ヨウ素デンプン反応を示す。\par
+c　Bは，ヒトの消化酵素で加水分解されてグルコースを生じる。\par
+d　A，Bいずれも，希硫酸を加えて加熱すると加水分解される。\par
+e　A，Bいずれも，分子内でヒドロキシ基が水素結合を形成している。
+
+問2　図2に示す高分子化合物について，（1）と（2）に答えなさい。
+\begin{center}
+\begin{tikzpicture}[x=10mm,y=10mm,atom/.style={inner sep=1.6pt}]
+\node[atom] (N1) at (0,0) {$\mathrm{N}$};
+\node[atom] (C6) at (1.35,0) {$(\ce{CH2})_6$};
+\node[atom] (N2) at (2.70,0) {$\mathrm{N}$};
+\node[atom] (C1) at (3.35,0) {$\mathrm{C}$};
+\node[atom] (C4) at (4.70,0) {$(\ce{CH2})_4$};
+\node[atom] (C2) at (6.05,0) {$\mathrm{C}$};
+\node[atom] (H1) at (0,.65) {$\mathrm{H}$};
+\node[atom] (H2) at (2.70,.65) {$\mathrm{H}$};
+\node[atom] (O1) at (3.35,-.65) {$\mathrm{O}$};
+\node[atom] (O2) at (6.05,-.65) {$\mathrm{O}$};
+\draw[thick] (-.71,0)--(N1) (N1)--(C6) (C6)--(N2) (N2)--(C1)
+  (C1)--(C4) (C4)--(C2) (C2)--(6.76,0) (N1)--(H1) (N2)--(H2);
+\draw[thick,double] (C1)--(O1) (C2)--(O2);
+\draw[thick] (-.30,.95)--(-.42,.95)--(-.42,-.95)--(-.30,-.95)
+  (6.35,.95)--(6.48,.95)--(6.48,-.95)--(6.35,-.95);
+\node[anchor=north west,inner sep=1pt] at (6.50,-.83) {$n$};
+\end{tikzpicture}\par 図2
+\end{center}
+
+（1）この高分子化合物の名称はどれか。a～eから選びなさい。
+\begin{center}
+\begin{tabular}{lll}
+a\quad アラミド繊維 & b\quad ビニロン & c\quad ナイロン6 \\
+d\quad ナイロン66 & e\quad アルキド樹脂 &
+\end{tabular}
+\end{center}
+
+（2）この高分子化合物の平均分子量は $2.26\times10^5$ であった。この高分子1分子中に含まれるアミド結合はいくつか。最も近い数値をa～fから選びなさい。ただし，原子量は $\mathrm{H}=1.0$，$\mathrm{C}=12$，$\mathrm{N}=14$，$\mathrm{O}=16$ とする。
+\begin{center}
+\begin{tabular}{lll}
+a\quad $5.00\times 10^{2}$ & b\quad $1.00\times 10^{3}$ & c\quad $2.00\times 10^{3}$ \\
+d\quad $5.00\times 10^{3}$ & e\quad $1.00\times 10^{4}$ & f\quad $2.00\times 10^{4}$
+\end{tabular}
+\end{center}

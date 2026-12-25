@@ -1,0 +1,88 @@
+次の文章を読み，設問(1)～(6)に答えよ。
+
+ベンゼン環にアルキル基が結合した化合物を，アルキルベンゼンという。ベンゼンに塩化アルミニウムを触媒としてクロロアルカン（塩化アルキル）を反応させると，以下のように反応しアルキルベンゼンが得られる。この反応では，ベンゼン環に複数のアルキル基が導入された化合物も生じる。
+
+\begin{center}
+\setchemfig{atom sep=14pt}
+\schemestart
+\chemfig{*6(=-=-=-)} \+ \chemfig{R-Cl}
+\arrow{->[\ce{AlCl3}]}
+\chemfig{*6(=-=(-R)-=-)} \+ \ce{HCl}
+\schemestop
+\quad （Rはアルキル基を表す。）
+\end{center}
+
+塩化アルミニウムの存在下でベンゼンにクロロメタン \ce{CH3Cl} を反応させたところ，トルエンの他に，複数のメチル基が導入された化合物A，B，C，Dが得られた。①\underline{化合物Aは}\allowbreak \underline{，炭素を}\allowbreak \underline{$90.6\%$}\allowbreak \underline{（質量\%）含み}，②\underline{温度}\allowbreak \underline{$167\,^\circ\mathrm{C}$}\allowbreak \underline{，圧力}\allowbreak \underline{$1.00 \times 10^{5}\,\mathrm{Pa}$}\allowbreak \underline{において気}\allowbreak \underline{体であり，}\allowbreak \underline{密度が}\allowbreak \underline{$2.90\,\mathrm{g/L}$}\allowbreak \underline{であった}。化合物Bは化合物Aの異性体であることがわかった。③\underline{化合物A，}\allowbreak \underline{Bを（ア）}\allowbreak \underline{と濃硫酸の}\allowbreak \underline{混合物で処}\allowbreak \underline{理し，ベン}\allowbreak \underline{ゼン環の水}\allowbreak \underline{素原子1つ}\allowbreak \underline{をニトロ基}\allowbreak \underline{で置換する}\allowbreak \underline{と，化合物}\allowbreak \underline{Aからは1}\allowbreak \underline{種類の生成}\allowbreak \underline{物，化合物}\allowbreak \underline{Bからは2}\allowbreak \underline{種類の（イ}\allowbreak \underline{）異性体が}\allowbreak \underline{得られた}。
+
+また，化合物C，Dの組成を調べたところ，分子式はどちらも \ce{C9H12} であった。化合物C，Dの水素原子1つを塩素原子で置き換えたとき，化合物Cでは生じる（イ）異性体が4種類であったのに対し，化合物Dでは生じる（イ）異性体が6種類であった。
+
+ベンゼンの一置換体E，F，Gがある。それぞれ $1\,\mathrm{mol}$ の化合物E，F，Gは，パラジウム触媒の存在下で $1\,\mathrm{mol}$ の水素と反応し，いずれも化合物Cの異性体である同一の化合物Hを与えた。化合物E，Gが互いに（イ）異性体の関係にあったのに対し，化合物E，Fは互いに立体異性体の1つである（ウ）異性体の関係にあった。
+
+\noindent (1)　以下の問(a)～(c)に答えよ。
+
+(a)　下線部①の結果より，化合物Aの組成式を求めよ。計算過程も示せ。
+
+(b)　下線部②の結果より，化合物Aの分子量を有効数字3桁の数値で求めよ。計算過程も示せ。ただしAの気体は理想気体としてふるまうものとする。
+
+(c)　化合物Aの分子式を求めよ。
+
+\noindent (2)　下線部③の反応で，化合物Aから生成する化合物の構造式を示せ。
+
+\noindent (3)　空欄（ア）～（ウ）にあてはまる適切な語句を記せ。
+
+\noindent (4)　化合物Aの化合物名を記せ。（イ）異性体の区別ができるように記すこと。
+
+\noindent (5)　化合物C，D，G，Hの構造式をそれぞれ示せ。
+
+\noindent (6)　以下の図2に示す化合物は，いずれも化合物Cの異性体である。これらの化合物について，以下の問(a)～(c)に答えよ。なお図中で，五員環をつなぐ炭素原子から伸びる4本の結合のうち，実線で示す2本の結合は紙面上に，くさび形太線（\tikz[baseline=-.35ex]\fill (0,0) -- (.45,.052) -- (.45,-.052) -- cycle;）で示す結合は紙面の手前に，破線（\tikz[baseline=-.35ex]\draw[dashed] (0,0) -- (.45,0);）で示す結合は紙面の奥に，それぞれ存在する。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={inner sep=1.1pt}]
+\foreach \x/\y/\name/\lu/\ll/\tl/\bl/\br/\ru/\rl in {
+  0/0/I/HC/HC/CH2/CH2/CH2/CH/CH,
+  4.3/0/J/HC/HC/CH2/CH2/CH/CH2/CH,
+  0/-2.2/K/HC/H2C/CH/CH2/CH/CH2/CH,
+  4.3/-2.2/L/HC/HC/CH/CH/CH2/CH2/CH2} {
+  \begin{scope}[shift={(\x,\y)}]
+  \node (c) at (0,0) {\ce{C}};
+  \node (tl) at (-.34,.55) {\ce{\tl}};
+  \node (bl) at (-.34,-.55) {\ce{\bl}};
+  \node (lu) at (-1.19,.34) {\ce{\lu}};
+  \node (ll) at (-1.19,-.34) {\ce{\ll}};
+  \node (tr) at (.69,.36) {\ce{CH2}};
+  \node (br) at (.69,-.36) {\ce{\br}};
+  \node (ru) at (1.54,.25) {\ce{\ru}};
+  \node (rl) at (1.54,-.25) {\ce{\rl}};
+  \draw (c) -- (tl) (c) -- (bl) (tr) -- (ru);
+  \draw[dashed] (c) -- (tr);
+  \fill (c.-29) -- ([yshift=2pt]br.west) -- ([yshift=-2pt]br.west) -- cycle;
+  \ifdim\y pt=0pt
+    \draw (tl) -- (lu) (bl) -- (ll);
+    \draw[double] (lu) -- (ll);
+  \else
+    \draw[double] (tl) -- (lu);
+    \draw (lu) -- (ll);
+    \ifdim\x pt=0pt \draw (bl) -- (ll);
+    \else \draw[double] (bl) -- (ll); \fi
+  \fi
+  \if I\name
+    \draw[double] (ru) -- (rl);
+    \draw (br) -- (rl);
+  \else
+    \draw (ru) -- (rl);
+    \if L\name \draw (br) -- (rl);
+    \else \draw[double] (br) -- (rl); \fi
+  \fi
+  \node at (.15,-1.01) {化合物 \name};
+  \end{scope}
+}
+\end{tikzpicture}
+
+図2　化合物Cの異性体
+\end{center}
+
+(a)　化合物がもつ2つの五員環のうち，いずれかが同一平面上に環の構成原子のすべてを含むものを1つ選び，I～Lの記号で答えよ。
+
+(b)　水素原子を1つだけ塩素原子に置き換えたとき，3種類以下の異性体を与える化合物を1つ選び，I～Lの記号で答えよ。
+
+(c)　鏡像異性体をもつ化合物を1つ選び，I～Lの記号で答えよ。

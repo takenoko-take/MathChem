@@ -1,0 +1,46 @@
+\(xy\) 座標平面上に下図の太線で示すような格子状の道路を設定し，この道路のみを通って移動する点を考える。今，ある点が，点 \(\mathrm{A}(0,\,1)\) から点 \(\mathrm{B}(1,\,0)\) まで最短の道のりで移動する。この点が移動する経路と，\(x\) 軸，\(y\) 軸によって囲まれた範囲の面積を \(S\) とする。囲まれる部分がないときは \(S = 0\) とする。
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % 座標軸
+  \draw[->, line width=0.5pt] (0,0) -- (5.7,0) node[below] {\(x\)};
+  \draw[->, line width=0.5pt] (0,0) -- (0,6.4) node[left] {\(y\)};
+
+  % 太線の格子状道路 (x: 0..4.8, y: 0..5.6)
+  \foreach \k in {0,1,2,3,4} {
+    \draw[line width=1.2pt] ({1.2*\k},0) -- ({1.2*\k},5.6);
+  }
+  \foreach \k in {0,1,2,3,4,5} {
+    \draw[line width=1.2pt] (0,{1.12*\k}) -- (4.8,{1.12*\k});
+  }
+
+  % y軸目盛りラベル
+  \node[left=5pt] at (0,5.6) {\(1\)};
+  \node[left=5pt] at (0,4.48) {\(\dfrac{4}{5}\)};
+  \node[left=5pt] at (0,3.36) {\(\dfrac{3}{5}\)};
+  \node[left=5pt] at (0,2.24) {\(\dfrac{2}{5}\)};
+  \node[left=5pt] at (0,1.12) {\(\dfrac{1}{5}\)};
+  \node[left=5pt] at (0,0) {\(0\)};
+
+  % x軸目盛りラベル
+  \node[below=5pt] at (0,0) {\(0\)};
+  \node[below=5pt] at (1.2,0) {\(\dfrac{1}{4}\)};
+  \node[below=5pt] at (2.4,0) {\(\dfrac{1}{2}\)};
+  \node[below=5pt] at (3.6,0) {\(\dfrac{3}{4}\)};
+  \node[below=5pt] at (4.8,0) {\(1\)};
+
+  % 点A, Bラベル
+  \node[above right=2pt] at (0,5.6) {\(\mathrm{A}\)};
+  \node[above right=2pt] at (4.8,0) {\(\mathrm{B}\)};
+\end{tikzpicture}
+\end{center}
+
+以下の設問に答えよ。なお，答えの導出過程は枠内に簡潔に記入し，各設問の答えは指定欄にそれぞれ記入すること。
+
+\smallskip
+\begin{enumerate}[label={(\arabic*)},leftmargin=2.4em,itemsep=8pt,topsep=4pt,parsep=2pt]
+\item \(\mathrm{A}\) から \(\mathrm{B}\) へ移動する道順が何通りあるか求めよ。
+\item \(\mathrm{A}\) から \(\mathrm{B}\) へ移動する道順で，\(S\) が \(\dfrac{2}{5}\) となるものは何通りあるか求めよ。
+\item \(\mathrm{A}\) から \(\mathrm{B}\) へ移動する道順で，\(S\) が \(\dfrac{3}{4}\) となるものは何通りあるか求めよ。
+\item \(\mathrm{A}\) から \(\mathrm{B}\) へ移動する経路の途中の点の座標を \((x,\,y)\) と表す。\((3)\) で求めた道順をすべて考えた時に，\(x + y\) のとりうる値の範囲を求めよ。
+\end{enumerate}

@@ -1,0 +1,25 @@
+コイン ①，\(\cdots\)，⑥ が下図のようにマス目の中に置かれている。
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+\rule[-0.45em]{0pt}{1.65em}\makebox[1.4em][c]{①} & \makebox[1.4em][c]{②} & \makebox[1.4em][c]{③} \\ \hline
+\rule[-0.45em]{0pt}{1.65em}\makebox[1.4em][c]{④} & \makebox[1.4em][c]{⑤} & \makebox[1.4em][c]{⑥} \\ \hline
+\end{tabular}
+\end{center}
+
+これらのコインから無作為にひとつを選び，そのコインのあるマス目と辺を共有して隣接するマス目のコインを裏返す操作を考える。例えば，① を選べば，②，④ を裏返し，② を選べば，①，③，⑤ を裏返す。最初はすべてのコインが表向きに置かれていたとする。正の整数 \(n\) に対し，\(n\) 回目の操作終了時点ですべてのコインが裏向きである確率を \(p_{n}\) とするとき，以下の問に答えよ。
+
+\vspace{0.4\baselineskip}
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.8em, itemsep=0.5\baselineskip]
+\item \(p_{2}\) を求めよ。
+\item コイン ①，\(\cdots\)，⑥ をグループ \(A\)，\(B\) に分けることによって，\(n\) 回目の操作終了時点ですべてのコインが裏向きであるための必要十分条件を次の形に表すことができる。\par
+\vspace{0.35\baselineskip}
+\hspace*{2em}%
+\begin{minipage}{\dimexpr\linewidth-2em\relax}
+\(n\) 回目の操作終了時点までに \(A\) に属する各コインはそれぞれ奇数回選ばれ，\(B\) に属する各コインはそれぞれ偶数回選ばれる。
+\end{minipage}\par
+\vspace{0.35\baselineskip}
+どのようにグループ分けすればよいかを答えよ。
+\item \(p_{4}\) を求めよ。
+\end{enumerate}

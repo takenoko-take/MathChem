@@ -1,0 +1,49 @@
+\begin{minipage}[t]{0.58\textwidth}
+\vspace{0pt}
+楕円 \(\dfrac{x^2}{4} + y^2 = 1\) に \(4\) 点で外接する長方形 \(\mathrm{ABCD}\) を考えるとき，次の問いに答えよ。
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.6em, topsep=0.6em]
+\item 直線 \(\mathrm{AD}\) の方程式が \(ax + by + c = 0\) であるとする。原点から辺 \(\mathrm{AD}\) への距離 \(d_1\) と原点から辺 \(\mathrm{AB}\) への距離 \(d_2\) を \(a\)，\(b\) で表せ。
+\item この長方形の対角線の長さ \(L\) を求めよ。
+\item この長方形の面積 \(S\) の最大値およびそのときの長方形の頂点の座標を求めよ。
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.39\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=0.92cm, y=0.92cm, >=latex]
+  % Ellipse x^2/4 + y^2 = 1 and tangent rectangle at normal angle 62 deg
+  % n1 = (cos 62, sin 62) = (0.46947, 0.88295), d1 = sqrt(4 cos^2 + sin^2) = 1.2890
+  % n2 = (-sin 62, cos 62) = (-0.88295, 0.46947), d2 = sqrt(4 sin^2 + cos^2) = 1.8271
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-1.0081, 1.9959);
+  \coordinate (B) at (-2.2184, -0.2804);
+  \coordinate (C) at (1.0081, -1.9959);
+  \coordinate (D) at (2.2184, 0.2804);
+  \coordinate (H1) at (0.6052, 1.1381);
+  \coordinate (H2) at (-1.6132, 0.8578);
+
+  % Axes
+  \draw[->] (-2.90, 0) -- (3.00, 0) node[below] {\(x\)};
+  \draw[->] (0, -2.50) -- (0, 2.50) node[left] {\(y\)};
+  \node[below left] at (O) {\(\mathrm{O}\)};
+
+  % Ellipse
+  \draw (0, 0) ellipse (2 and 1);
+
+  % Tangent rectangle
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % Perpendiculars from origin to AD and AB
+  \draw (O) -- (H1);
+  \draw (O) -- (H2);
+
+  % Labels
+  \node[above left] at (A) {\(\mathrm{A}\)};
+  \node[below left] at (B) {\(\mathrm{B}\)};
+  \node[below right] at (C) {\(\mathrm{C}\)};
+  \node[above right] at (D) {\(\mathrm{D}\)};
+  \node[right] at (0.30, 0.56) {\(d_1\)};
+  \node at (-1.12, 0.29) {\(d_2\)};
+\end{tikzpicture}
+\end{minipage}

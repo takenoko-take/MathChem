@@ -1,0 +1,154 @@
+次の文章を読み，下の問いに答えよ。構造式は次の例にならって記せ。（配点25\%）
+
+\medskip
+\begin{center}
+（例）\quad
+{\setchemfig{atom sep=18pt,bond offset=1.5pt}%
+\chemfig{CH_3-C(-[2]CH_3)(-[6]CH_3)-O-*6(=-=(-[:0]C(=[2]O)-[:0]CH_2-[:-60]C(-[:-120]H)=[:0]C(-[:60]H)-[:-60]CH_2-[:0]OH)-=-)}}
+\end{center}
+
+\medskip
+　アルケンは分子中の炭素原子間に二重結合を一つもち，ほかはすべて単結合の鎖式炭化水素である。アルケンの分子式は，一般式 \fbox{\,\strut ア\,} で表される。一般に，アルケンでは，二重結合を構成する2個の炭素原子と，それに直結する4個の原子の合計6個の原子は \fbox{\,\strut イ\,} 上に存在する。たとえば，炭素数が2のアルケンである \fbox{\,\strut ウ\,} は，すべての原子が \fbox{\,\strut イ\,} 上に存在する。アルケンの二重結合は，その結合軸で自由に回転できないため，\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (a)}}\underline{炭素数が}\allowbreak\underline{4以上の}\allowbreak\underline{アルケン}\allowbreak\underline{には，原}\allowbreak\underline{子の結合}\allowbreak\underline{の順序が}\allowbreak\underline{異なる構}\allowbreak\underline{造異性体}\allowbreak\underline{と，原子}\allowbreak\underline{の結合の}\allowbreak\underline{順序は同}\allowbreak\underline{じである}\allowbreak\underline{が分子の}\allowbreak\underline{立体的な}\allowbreak\underline{構造が異}\allowbreak\underline{なる立体}\allowbreak\underline{異性体が}\allowbreak\underline{存在する。}
+
+　アルケンの反応の一つであるオゾン分解の概要を下の図に示す。\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (b)}}\underline{オゾン分}\allowbreak\underline{解は，二}\allowbreak\underline{重結合へ}\allowbreak\underline{のオゾン}\allowbreak\underline{の付加か}\allowbreak\underline{ら開始し，}\allowbreak\underline{不安定な}\allowbreak\underline{モルオゾ}\allowbreak\underline{ニドを経}\allowbreak\underline{て，その}\allowbreak\underline{異性体で}\allowbreak\underline{あるオゾ}\allowbreak\underline{ニドを生}\allowbreak\underline{成した後，}\allowbreak\underline{亜鉛など}\allowbreak\underline{の還元剤}\allowbreak\underline{を用いて}\allowbreak\underline{処理する}\allowbreak\underline{ことによ}\allowbreak\underline{り，カル}\allowbreak\underline{ボニル化}\allowbreak\underline{合物が得}\allowbreak\underline{られる反}\allowbreak\underline{応である。}また，アルケンを硫酸酸性の過マンガン酸カリウム水溶液に加えて加熱すると，オゾン分解と同様の生成物が得られる。ただし，この反応はオゾン分解と異なり，生成物がアルデヒドである場合はアルデヒドがさらに酸化されたカルボン酸が得られる。
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[x=0.92cm,y=0.92cm]
+  % ===== アルケン =====
+  \node[inner sep=1.2pt,font=\small] (c1) at (0,0) {C};
+  \node[inner sep=1.2pt,font=\small] (c2) at (0.85,0) {C};
+  \draw[line width=0.7pt] (0.16,0.055) -- (0.69,0.055);
+  \draw[line width=0.7pt] (0.16,-0.055) -- (0.69,-0.055);
+  \node[inner sep=1.2pt,font=\small] (r1) at (-0.42,0.58) {R$^1$};
+  \node[inner sep=1.2pt,font=\small] (r2) at (-0.42,-0.58) {R$^2$};
+  \node[inner sep=1.2pt,font=\small] (r3) at (1.27,0.58) {R$^3$};
+  \node[inner sep=1.2pt,font=\small] (r4) at (1.27,-0.58) {R$^4$};
+  \draw[line width=0.7pt] (c1) -- (r1);
+  \draw[line width=0.7pt] (c1) -- (r2);
+  \draw[line width=0.7pt] (c2) -- (r3);
+  \draw[line width=0.7pt] (c2) -- (r4);
+
+  % 矢印1: オゾン(O3)
+  \draw[->,line width=0.8pt] (1.42,0) -- (2.98,0);
+  \node[above=2pt,font=\footnotesize] at (2.20,0) {オゾン(\ce{O3})};
+
+  % ===== モルオゾニド =====
+  \draw[line width=0.75pt] (3.32,1.15) -- (3.12,1.15) -- (3.12,-1.05) -- (3.32,-1.05);
+  \draw[line width=0.75pt] (5.48,1.15) -- (5.68,1.15) -- (5.68,-1.05) -- (5.48,-1.05);
+
+  \node[inner sep=1.2pt,font=\small] (mo1) at (4.40,0.88) {O};
+  \node[inner sep=1.2pt,font=\small] (mo2) at (3.76,0.44) {O};
+  \node[inner sep=1.2pt,font=\small] (mo3) at (5.04,0.44) {O};
+  \node[inner sep=1.2pt,font=\small] (mc1) at (3.97,-0.25) {C};
+  \node[inner sep=1.2pt,font=\small] (mc2) at (4.83,-0.25) {C};
+  \draw[line width=0.7pt] (mo2) -- (mo1) -- (mo3) -- (mc2) -- (mc1) -- (mo2);
+
+  \node[inner sep=1.2pt,font=\small] (mr1) at (3.48,-0.25) {R$^1$};
+  \node[inner sep=1.2pt,font=\small] (mr2) at (3.97,-0.78) {R$^2$};
+  \node[inner sep=1.2pt,font=\small] (mr3) at (5.32,-0.25) {R$^3$};
+  \node[inner sep=1.2pt,font=\small] (mr4) at (4.83,-0.78) {R$^4$};
+  \draw[line width=0.7pt] (mc1) -- (mr1);
+  \draw[line width=0.7pt] (mc1) -- (mr2);
+  \draw[line width=0.7pt] (mc2) -- (mr3);
+  \draw[line width=0.7pt] (mc2) -- (mr4);
+  \node[below=2pt,font=\small] at (4.40,-1.10) {モルオゾニド};
+
+  % 矢印2
+  \draw[->,line width=0.8pt] (5.80,0) -- (7.02,0);
+
+  % ===== オゾニド =====
+  \node[inner sep=1.2pt,font=\small] (oo1) at (8.05,0.68) {O};
+  \node[inner sep=1.2pt,font=\small] (oo2) at (8.80,0.68) {O};
+  \node[inner sep=1.2pt,font=\small] (oc1) at (7.75,0.0) {C};
+  \node[inner sep=1.2pt,font=\small] (oc2) at (9.10,0.0) {C};
+  \node[inner sep=1.2pt,font=\small] (oo3) at (8.425,-0.55) {O};
+  \draw[line width=0.7pt] (oo1) -- (oo2) -- (oc2) -- (oo3) -- (oc1) -- (oo1);
+
+  \node[inner sep=1.2pt,font=\small] (or1) at (7.30,0.34) {R$^1$};
+  \node[inner sep=1.2pt,font=\small] (or2) at (7.30,-0.34) {R$^2$};
+  \node[inner sep=1.2pt,font=\small] (or3) at (9.55,0.34) {R$^3$};
+  \node[inner sep=1.2pt,font=\small] (or4) at (9.55,-0.34) {R$^4$};
+  \draw[line width=0.7pt] (oc1) -- (or1);
+  \draw[line width=0.7pt] (oc1) -- (or2);
+  \draw[line width=0.7pt] (oc2) -- (or3);
+  \draw[line width=0.7pt] (oc2) -- (or4);
+  \node[below=2pt,font=\small] at (8.425,-1.10) {オゾニド};
+
+  % 矢印3: 亜鉛
+  \draw[->,line width=0.8pt] (9.80,0) -- (11.00,0);
+  \node[above=2pt,font=\footnotesize] at (10.40,0) {亜鉛};
+
+  % ===== 生成物 =====
+  \node[inner sep=1.2pt,font=\small] (pc1) at (11.75,0) {C};
+  \node[inner sep=1.2pt,font=\small] (po1) at (12.50,0) {O};
+  \draw[line width=0.7pt] (11.91,0.055) -- (12.34,0.055);
+  \draw[line width=0.7pt] (11.91,-0.055) -- (12.34,-0.055);
+  \node[inner sep=1.2pt,font=\small] (pr1) at (11.33,0.58) {R$^1$};
+  \node[inner sep=1.2pt,font=\small] (pr2) at (11.33,-0.58) {R$^2$};
+  \draw[line width=0.7pt] (pc1) -- (pr1);
+  \draw[line width=0.7pt] (pc1) -- (pr2);
+
+  \node[font=\small] at (12.92,0) {$+$};
+
+  \node[inner sep=1.2pt,font=\small] (po2) at (13.34,0) {O};
+  \node[inner sep=1.2pt,font=\small] (pc2) at (14.09,0) {C};
+  \draw[line width=0.7pt] (13.50,0.055) -- (13.93,0.055);
+  \draw[line width=0.7pt] (13.50,-0.055) -- (13.93,-0.055);
+  \node[inner sep=1.2pt,font=\small] (pr3) at (14.51,0.58) {R$^3$};
+  \node[inner sep=1.2pt,font=\small] (pr4) at (14.51,-0.58) {R$^4$};
+  \draw[line width=0.7pt] (pc2) -- (pr3);
+  \draw[line width=0.7pt] (pc2) -- (pr4);
+\end{tikzpicture}
+
+\smallskip
+{\small 図　オゾン分解（$\mathrm{R}^1$～$\mathrm{R}^4$ は水素または炭化水素基）}
+\end{center}
+
+　環状構造内の炭素原子間に二重結合を一つもつ炭化水素をシクロアルケンといい，アルケンとよく似た性質を示す。炭素数が6のシクロアルケンである\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (c)}}\underline{シクロヘ}\allowbreak\underline{キセン}を硫酸酸性の過マンガン酸カリウム水溶液に加えて加熱すると \fbox{\,\strut エ\,} が得られる。\fbox{\,\strut エ\,} をヘキサメチレンジアミン（$\ce{H2N-(CH2)6-NH2}$）と縮合重合することで得られる高分子化合物を \fbox{\,\strut オ\,} という。\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (d)}}\underline{\,\fbox{\,\strut オ\,}\,}\allowbreak\underline{はアミド}\allowbreak\underline{結合を分}\allowbreak\underline{子内に多}\allowbreak\underline{数もち，}\allowbreak\underline{強度や耐}\allowbreak\underline{久性に優}\allowbreak\underline{れた世界}\allowbreak\underline{初の合成}\allowbreak\underline{繊維であ}\allowbreak\underline{る。}
+
+　構造未知の化合物 $\mathrm{A}$ は，シクロヘキセンの水素原子のうち，一つ以上が他の原子団で置換された炭化水素である。\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (e)}}\underline{化合物}\allowbreak\underline{$\mathrm{A}$ の試料}\allowbreak\underline{を $76.0\,\mathrm{mg}$}\allowbreak\underline{はかり取}\allowbreak\underline{り，完全}\allowbreak\underline{燃焼させ}\allowbreak\underline{たところ，}\allowbreak\underline{$242\,\mathrm{mg}$}\allowbreak\underline{の二酸化}\allowbreak\underline{炭素と}\allowbreak\underline{$90.0\,\mathrm{mg}$}\allowbreak\underline{の水が生}\allowbreak\underline{成した。}化合物 $\mathrm{A}$ をオゾン分解したところ，全ての炭素原子が直鎖状につながった化合物 $\mathrm{B}$ が得られた。続いて，化合物 $\mathrm{A}$ および化合物 $\mathrm{B}$ の構造を決定するために，次の二つの実験を行った。第一に，化合物 $\mathrm{B}$ に\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (f)}}\underline{ヨウ素と}\allowbreak\underline{水酸化ナ}\allowbreak\underline{トリウム}\allowbreak\underline{水溶液を}\allowbreak\underline{加え，}ヨードホルムの黄色沈殿が生成するかどうかを観察したが，黄色沈殿は生じなかった。第二に，\raisebox{-0.74em}[0pt][0pt]{\makebox[0pt][l]{\fontsize{6.5bp}{6.5bp}\selectfont (g)}}\underline{アンモニ}\allowbreak\underline{ア性硝酸}\allowbreak\underline{銀水溶液}\allowbreak\underline{に化合物}\allowbreak\underline{$\mathrm{B}$ を加え}\allowbreak\underline{て加熱し}\allowbreak\underline{たところ，}\allowbreak\underline{フラスコ}\allowbreak\underline{内壁に金}\allowbreak\underline{属が析出}\allowbreak\underline{し，鏡の}\allowbreak\underline{ようにな}\allowbreak\underline{った。}
+
+\medskip
+\begin{itemize}[leftmargin=2.8em,labelsep=0.7em,itemsep=6pt]
+\item[問1] 空欄 \fbox{\,\strut ア\,} に入る最も適切な分子式を，自然数 $n$ を用い，$n$ の値の範囲とともに記せ。また，空欄 \fbox{\,\strut イ\,} ～ \fbox{\,\strut オ\,} に入る最も適切な語または物質名を記せ。
+
+\item[問2] 下線部(a)に関して，炭素数が4のアルケンには，構造異性体，立体異性体を合わせて4種類の異性体が存在する。これら4種類の構造式をすべて示せ。
+
+\item[問3] 下線部(b)の考え方にもとづいて，次の(あ)～(お)のうち，オゾンによる劣化を受けやすいと予測される高分子化合物を二つ選び記号で答えよ。
+
+\smallskip
+\begin{tabular}{@{}l@{\hspace{1.4em}}l@{\hspace{1.4em}}l@{}}
+(あ) 天然ゴム & (い) ポリエチレン & \makebox[12.5em][l]{(う) ポリメタクリル酸メチル} \\
+(え) シリコーンゴム & \multicolumn{2}{l}{(お) スチレン-ブタジエンゴム} \\
+\end{tabular}
+
+\item[問4] 下線部(c)に関して，次の(か)～(こ)のうち，シクロヘキセンに関する記述として正しいものを二つ選び記号で答えよ。
+\begin{itemize}[leftmargin=1.8em,labelsep=0.4em,itemsep=1pt,topsep=2pt]
+\item[(か)] 単体のナトリウムを加えると水素ガスが発生する。
+\item[(き)] 赤褐色の臭素水に加えて撹拌すると溶液が無色になる。
+\item[(く)] ニンヒドリン水溶液を加えて温めると青紫色に呈色する。
+\item[(け)] 白金やニッケルを触媒として水素ガスを作用させると飽和炭化水素になる。
+\item[(こ)] 不斉炭素原子をもつ。
+\end{itemize}
+
+\item[問5] 下線部(d)に関して，強度や耐久性に優れる理由を，アミド結合間にはたらく引力に着目して説明せよ。ただし，引力については，どの原子間にはたらくか明記すること。
+
+\item[問6] 下線部(e)の実験結果をもとに，化合物 $\mathrm{A}$ の組成式を決定せよ。所定の欄に計算過程を示せ。
+
+\item[問7] 下線部(f)に関して，次の(さ)～(そ)のうち，ヨードホルムの黄色沈殿を生成する化合物を一つ選び記号で答えよ。
+
+\medskip
+{\setchemfig{atom sep=16pt,bond offset=1.5pt}%
+\begin{tabular}{@{}p{0.255\linewidth}@{\hspace{6pt}}p{0.315\linewidth}@{\hspace{6pt}}p{0.39\linewidth}@{}}
+(さ)\;\chemfig{CH_3-C(=[2]O)-OH} &
+(し)\;\chemfig{H-C(=[2]O)-*6(-=-=-=)} &
+(す)\;\chemfig{CH_3-CH_2-C(-[2]CH_3)(-[6]CH_3)-OH} \\[1.2em]
+(せ)\;\chemfig{CH_3-C(=[2]O)-*6(-=-=-=)} &
+(そ)\;\chemfig{CH_3-CH_2-C(=[2]O)-*6(-=-=-=)} &
+\end{tabular}}
+
+\item[問8] 下線部(g)に関して，金属が析出した理由を「酸化」または「還元」という語を用いて説明せよ。なお，解答中には反応する官能基の名称を示すこと。
+
+\item[問9] 化合物 $\mathrm{A}$ および化合物 $\mathrm{B}$ の構造式を示せ。なお，化合物 $\mathrm{A}$ の炭素数は20以下である。
+\end{itemize}

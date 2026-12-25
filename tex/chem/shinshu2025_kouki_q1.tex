@@ -1,0 +1,50 @@
+次の文章を読み，設問(1)～(7)に答えよ。
+
+　物質の状態は，温度と圧力によって決まる。温度と圧力が定まると，その物質がどの状態をとるかが決まる。横軸を温度，縦軸を圧力とする二酸化炭素の状態図を図1に示す。状態図中の固体と液体の境界線では，固体と液体が共存する。固体，液体，気体の3つの状態が共存している点を（　ア　）と呼ぶ。二酸化炭素が液体で安定に存在するためには，最低でも（　イ　）\(\times10^5\,\mathrm{Pa}\)の圧力が必要である。また，温度\(31\,^\circ\mathrm{C}\)，圧力\(7.395\times10^6\,\mathrm{Pa}\)の点を（　ウ　）と呼び，これよりも温度と圧力が高い状態では気体とも液体とも区別のつかない（　エ　）となる。（　エ　）は工業的に広く利用されている。例えば，温度や圧力を調整した（　エ　）の二酸化炭素はカフェインをよく溶かすため，コーヒー豆からカフェインを効率よく抽出することができる。圧力\(1.013\times10^5\,\mathrm{Pa}\)のもとで，ドライアイス（固体の二酸化炭素）は\(-78.5\,^\circ\mathrm{C}\)で（　オ　）し，気体へと変化する。圧力を（　イ　）\(\times10^5\,\mathrm{Pa}\)よりも高くして加熱していくと，ドライアイスは（　カ　）して液体となり，さらに蒸発して気体へと変化する。
+\begin{center}
+\begin{tikzpicture}[font=\small]
+\draw (0,6.8)--(0,0)--(8,0);
+\foreach \x/\y/\t/\p in {1.45/1.35/-78.5/1.013,3.15/2.35/-56.6/5.268,7.3/5.7/7.395/7.395}{\draw[dashed] (0,\y)--(\x,\y)--(\x,0);\fill (\x,\y) circle(2pt);}
+\foreach \x/\t in {1.45/-78.5,3.15/-56.6,7.3/31}{\node[below] at (\x,0){\(\t\)};}
+\foreach \y/\p/\e in {1.35/1.013/5,2.35/5.268/5,5.7/7.395/6}{\node[left] at (0,\y){\(\p\times10^{\e}\)};}
+\draw[thick] (.4,.95)..controls (1.6,1.3) and (2.4,1.8)..(3.15,2.35)..controls (5.6,3.1) and (6.2,3.8)..(7.3,5.7) (3.15,2.35)--(3.6,6.8);
+\node at (1.6,4){固体};\node at (4.7,4.3){液体};\node at (5.2,1.6){気体};
+\node[align=center] at (-1,4){圧\\力\\〔Pa〕};\node at (4,-.9){温度〔\(^\circ\mathrm{C}\)〕};
+\end{tikzpicture}\par
+
+図1　二酸化炭素の状態図
+\end{center}
+
+　二酸化炭素は大気中に約\(0.04\,\%\)含まれる無色・無臭の気体であり，①\underline{実験室では}\allowbreak \underline{石灰石（主}\allowbreak \underline{成分}\allowbreak \underline{\ce{CaCO3}}\allowbreak \underline{）に塩酸を}\allowbreak \underline{加えること}\allowbreak \underline{で得られる}。②\underline{二酸化炭素}\allowbreak \underline{は，水に少}\allowbreak \underline{し溶け，わ}\allowbreak \underline{ずかに電離}\allowbreak \underline{する。その}\allowbreak \underline{ため，その}\allowbreak \underline{水溶液は弱}\allowbreak \underline{い酸性を示}\allowbreak \underline{す}。上方を閉じていない試験管内にある石灰水に二酸化炭素を通じると，炭酸カルシウムの白色沈殿が生じる。③\underline{さらに，二}\allowbreak \underline{酸化炭素を}\allowbreak \underline{通じ続ける}\allowbreak \underline{と，その沈}\allowbreak \underline{殿は消失す}\allowbreak \underline{る}。
+
+(1)　図1における気体と液体の境界線では，二酸化炭素は気液平衡にある。気液平衡とはどのような状態であるかを，次の3つの語句を用いて80字以内で説明せよ。【密閉容器・蒸発・凝縮】
+
+(2)　空欄（　ア　）～（　カ　）にあてはまる適切な語句および数値を記入せよ。
+
+(3)　ドライアイスと同じ種類の結合で結晶を形成している物質を次の中から全て選択し，化学式で答えよ。
+
+　ヨウ素，黒鉛，ナフタレン，炭酸カルシウム，フッ化カルシウム
+
+　ダイヤモンド，二酸化ケイ素，塩化ナトリウム
+
+(4)　図2は，ドライアイス（固体の二酸化炭素）の結晶構造であり，その単位格子を示したものである。その1辺の長さは\(5.6\times10^{-8}\,\mathrm{cm}\)であり，これは面心立方格子の結晶構造をとる。この単位格子に含まれる二酸化炭素の分子数はいくつか答えよ。また，この結晶の密度〔\(\mathrm{g/cm^3}\)〕を有効数字2桁の数値で示せ。
+\begin{center}
+\begin{tikzpicture}[x={(3.5cm,.18cm)},y={(0cm,3.5cm)},z={(1.05cm,-.95cm)}]
+\foreach \z in {0,1}{\draw (0,0,\z)--(1,0,\z)--(1,1,\z)--(0,1,\z)--cycle;}
+\foreach \x in {0,1}{\foreach \y in {0,1}{\draw (\x,\y,0)--(\x,\y,1);}}
+\foreach \x/\y/\z/\a in {0/0/0/62,0/1/0/62,1/0/0/62,1/1/0/62,.5/.5/0/135,0/.5/.5/45,1/.5/.5/45,.5/0/.5/135,.5/1/.5/135,0/0/1/62,1/0/1/62,0/1/1/62,1/1/1/62,.5/.5/1/135}{
+\begin{scope}[shift={(\x,\y,\z)},rotate=\a]
+\draw (-.6cm,0)--(.6cm,0);
+\shade[ball color=black] (0,0) circle(7pt);
+\foreach \u in {-.6,.6}{\shadedraw[ball color=white] (\u cm,0) circle(6pt);}
+\end{scope}}
+\end{tikzpicture}\par
+
+図2　ドライアイスの単位格子
+\end{center}
+
+(5)　下線部①の反応を化学反応式で示せ。
+
+(6)　下線部②の現象について，その化学平衡の式を示せ。
+
+(7)　下線部③の反応を化学反応式で示せ。また，この水溶液を加熱した場合，沈殿物が生じる。その沈殿物の化学式を答え，沈殿物が生じる原因をルシャトリエの原理（平衡移動の原理）に基づいて80字以内で説明せよ。

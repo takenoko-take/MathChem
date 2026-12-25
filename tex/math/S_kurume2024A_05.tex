@@ -1,0 +1,39 @@
+\noindent\begin{minipage}[t]{0.61\textwidth}
+\vspace{0pt}
+異なる\(n\)個から\(r\)個を取る組合せの総数を\({}_{n}\mathrm{C}_{r}\)とする。\(k\geqq 2\)とし，下図のように，一番下の行の左から\(k\)列目のマスに\({}_{2k-1}\mathrm{C}_{1}\)をおく。次に，\({}_{2k-1}\mathrm{C}_{1}\)の上に\({}_{2k-1}\mathrm{C}_{2}\)，そのまた上に\({}_{2k-1}\mathrm{C}_{3}\)をおいて，\(k\)段目まで順に上に並べていく。このとき，左から\(k\)列目，下から\(k\)段目は\({}_{2k-1}\mathrm{C}_{k}\)となる。さらに，一番下のマスから\(k\)段目まで上に並べたら，今度は\({}_{2k-1}\mathrm{C}_{k}\)の左に\({}_{2k-1}\mathrm{C}_{k+1}\)をおき，そのまた左に\({}_{2k-1}\mathrm{C}_{k+2}\)をおき，左端まで順に左に並べていく。また，左から\(1\)列目，下から\(1\)段目のマスは\({}_{1}\mathrm{C}_{1}\)とする。
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=1.05cm,y=0.78cm]
+  \foreach \x in {0,1,2,3,4} {
+    \draw (\x,0) -- (\x,5);
+  }
+  \foreach \y in {0,1,2,3,4} {
+    \draw (0,\y) -- (5,\y);
+  }
+  \node at (0.5,3.5) {\({}_{7}\mathrm{C}_{7}\)};
+  \node at (1.5,3.5) {\({}_{7}\mathrm{C}_{6}\)};
+  \node at (2.5,3.5) {\({}_{7}\mathrm{C}_{5}\)};
+  \node at (3.5,3.5) {\({}_{7}\mathrm{C}_{4}\)};
+  \node at (0.5,2.5) {\({}_{5}\mathrm{C}_{5}\)};
+  \node at (1.5,2.5) {\({}_{5}\mathrm{C}_{4}\)};
+  \node at (2.5,2.5) {\({}_{5}\mathrm{C}_{3}\)};
+  \node at (3.5,2.5) {\({}_{7}\mathrm{C}_{3}\)};
+  \node at (0.5,1.5) {\({}_{3}\mathrm{C}_{3}\)};
+  \node at (1.5,1.5) {\({}_{3}\mathrm{C}_{2}\)};
+  \node at (2.5,1.5) {\({}_{5}\mathrm{C}_{2}\)};
+  \node at (3.5,1.5) {\({}_{7}\mathrm{C}_{2}\)};
+  \node at (0.5,0.5) {\({}_{1}\mathrm{C}_{1}\)};
+  \node at (1.5,0.5) {\({}_{3}\mathrm{C}_{1}\)};
+  \node at (2.5,0.5) {\({}_{5}\mathrm{C}_{1}\)};
+  \node at (3.5,0.5) {\({}_{7}\mathrm{C}_{1}\)};
+\end{tikzpicture}
+\end{minipage}
+\par\smallskip\noindent 左から\(i\)列目，下から\(j\)列目のマス目にある\({}_{n}\mathrm{C}_{r}\)を\(a_{i,j}\)と書く。例えば，\(a_{3,4}={}_{7}\mathrm{C}_{5}\)，\(a_{1,3}={}_{5}\mathrm{C}_{5}\)である。
+\par\medskip\noindent (1)\quad \(a_{8,8}\)の値を求めると，\(a_{8,8}=\fbox{\strut \,すせそた\,}\)である。
+\par\medskip\noindent (2)\quad \(a_{i,j}={}_{11}\mathrm{C}_{8}\)は，\(i=\fbox{\strut \,ち\,}\)，\(j=\fbox{\strut \,つ\,}\)であり，
+\par\smallskip\noindent\hspace*{2em}\(a_{i,j}={}_{203}\mathrm{C}_{97}\)は，\(i=\fbox{\strut \,てとな\,}\)，\(j=\fbox{\strut \,にぬ\,}\)であり，
+\par\smallskip\noindent\hspace*{2em}\(a_{i,j}={}_{203}\mathrm{C}_{105}\)は，\(i=\fbox{\strut \,ねの\,}\)，\(j=\fbox{\strut \,はひふ\,}\)である。
+\par\medskip\noindent (3)\quad \(n\)を\(2\)以上の整数とするとき，
+\[\sum_{j=1}^{n}a_{n,j}+\sum_{i=1}^{n-1}a_{i,n}=\fbox{\strut \,へ\,}^{\,2n-1}-\fbox{\strut \,ほ\,}\quad\text{である。}\]

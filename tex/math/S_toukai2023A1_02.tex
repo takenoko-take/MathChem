@@ -1,0 +1,41 @@
+\(k > 1\) とする。下図のような \(1\) 辺の長さが \(1\) の立方体 \(\mathrm{OADB}\text{--}\mathrm{CEFG}\) において，\(\overrightarrow{\mathrm{DL}} = k\overrightarrow{\mathrm{DF}}\) となる点を \(\mathrm{L}\) とし，直線 \(\mathrm{OL}\) と面 \(\mathrm{CEFG}\) との交点を \(\mathrm{M}\) とする。\(\overrightarrow{\mathrm{OA}} = \vec{a}\)，\(\overrightarrow{\mathrm{OB}} = \vec{b}\)，\(\overrightarrow{\mathrm{OC}} = \vec{c}\) とする。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Unit cube OADB-CEFG (all 12 edges drawn solid as in original)
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (2.05, -0.18);
+  \coordinate (B) at (0.72, 0.48);
+  \coordinate (D) at (2.77, 0.30);
+  \coordinate (C) at (0, 2.05);
+  \coordinate (E) at (2.05, 1.87);
+  \coordinate (G) at (0.72, 2.53);
+  \coordinate (F) at (2.77, 2.35);
+
+  % Bottom face
+  \draw (O) -- (A) -- (D) -- (B) -- cycle;
+  % Top face
+  \draw (C) -- (E) -- (F) -- (G) -- cycle;
+  % Vertical edges
+  \draw (O) -- (C);
+  \draw (A) -- (E);
+  \draw (B) -- (G);
+  \draw (D) -- (F);
+
+  % Vertex labels
+  \node[below=2pt] at (O) {\(\mathrm{O}\)};
+  \node[below=2pt] at (A) {\(\mathrm{A}\)};
+  \node[above left=2pt] at (B) {\(\mathrm{B}\)};
+  \node[right=2pt] at (D) {\(\mathrm{D}\)};
+  \node[left=2pt] at (C) {\(\mathrm{C}\)};
+  \node[above=2pt] at (G) {\(\mathrm{G}\)};
+  \node[above=2pt] at (F) {\(\mathrm{F}\)};
+  \node[above left=1pt] at (E) {\(\mathrm{E}\)};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.5\baselineskip, topsep=0.3\baselineskip]
+\item \(\overrightarrow{\mathrm{OM}}\) を \(\vec{a}\)，\(\vec{b}\)，\(\vec{c}\) を用いて表すと \fbox{\makebox[2.6em]{\strut \textbf{ア}}} であり，\(|\overrightarrow{\mathrm{OM}}| = \fbox{\makebox[2.6em]{\strut \textbf{イ}}}\) である。
+\item \(\cos\angle\mathrm{AOM} = \fbox{\makebox[2.6em]{\strut \textbf{ウ}}}\) であり，三角形 \(\mathrm{OAM}\) の面積は \fbox{\makebox[2.6em]{\strut \textbf{エ}}} である。また，点 \(\mathrm{C}\) から平面 \(\mathrm{OAM}\) へ下ろした垂線と，平面 \(\mathrm{OAM}\) との交点を \(\mathrm{H}\) とする。垂線 \(\mathrm{CH}\) の長さは \fbox{\makebox[2.6em]{\strut \textbf{オ}}} であり，四面体 \(\mathrm{OAMC}\) の体積は \fbox{\makebox[2.6em]{\strut \textbf{カ}}} である。
+\item 点 \(\mathrm{O}\) と異なる点 \(\mathrm{N}\) が線分 \(\mathrm{OF}\) 上にあり，\(\overrightarrow{\mathrm{ON}} \perp \overrightarrow{\mathrm{MN}}\) を満たすとき，\(\overrightarrow{\mathrm{ON}} = \fbox{\makebox[2.6em]{\strut \textbf{キ}}}\,(\vec{a} + \vec{b} + \vec{c})\) である。また，四面体 \(\mathrm{ABCN}\) の体積は \fbox{\makebox[2.6em]{\strut \textbf{ク}}} である。
+\end{enumerate}

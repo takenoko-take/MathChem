@@ -1,0 +1,70 @@
+\noindent
+\begin{minipage}[t]{0.61\textwidth}
+\vspace{0pt}
+\(1\) 辺の長さが \(1\) の正方形を底面とする立方体 \(\mathrm{OABC}\text{-}\mathrm{DEFG}\) を考える。点 \(\mathrm{O}\) を通る平面で立方体を切断し，右図のように \(3\) 点 \(\mathrm{P}\)，\(\mathrm{Q}\)，\(\mathrm{R}\) をとる。ただし，点 \(\mathrm{Q}\) は辺 \(\mathrm{BF}\) 上にあるものとする。切断面の面積を \(S\)，\(\alpha = \angle\mathrm{AOP}\)，\(\beta = \angle\mathrm{COR}\) とする。以下の問いに答えよ。ただし，答えは結果のみを解答欄に記入せよ。
+
+\vspace{0.7em}
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=0.55em,topsep=0pt]
+  \item \(\gamma = \angle\mathrm{POR}\) とする。\(\cos\gamma\) を \(\tan\alpha\)，\(\tan\beta\) を用いて表せ。
+  \item 面積 \(S\) を \(\tan\alpha\)，\(\tan\beta\) を用いて表せ。
+  \item \(\alpha + \beta = \dfrac{\pi}{4}\)，\(S = \dfrac{7}{6}\) とする。次の各問いに答えよ。
+  \begin{enumerate}[label=(\roman*),leftmargin=2.0em,itemsep=0.45em,topsep=0.4em]
+    \item \(\tan\alpha + \tan\beta\) の値を求めよ。
+    \item \(\tan\alpha \tan\beta\) の値を求めよ。
+  \end{enumerate}
+\end{enumerate}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.36\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[scale=1.18,line join=round,line cap=round]
+  % Base vertices
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (1.78,-0.24);
+  \coordinate (C) at (1.12,0.38);
+  \coordinate (B) at (2.90,0.14);
+  % Top vertices
+  \coordinate (D) at (0,4.70);
+  \coordinate (E) at (1.78,4.46);
+  \coordinate (G) at (1.12,5.08);
+  \coordinate (F) at (2.90,4.84);
+  % Cutting plane vertices (coplanar: t_Q = t_P + t_R = 0.29 + 0.42 = 0.71)
+  \coordinate (P) at (1.78,1.123);
+  \coordinate (R) at (1.12,2.354);
+  \coordinate (Q) at (2.90,3.477);
+
+  % Shaded cutting plane
+  \fill[black!20] (O) -- (P) -- (Q) -- (R) -- cycle;
+
+  % Cuboid edges (all solid, matching original diagram)
+  \draw[line width=0.8pt] (O) -- (A) -- (B) -- (C) -- cycle;
+  \draw[line width=0.8pt] (D) -- (E) -- (F) -- (G) -- cycle;
+  \draw[line width=0.8pt] (O) -- (D);
+  \draw[line width=0.8pt] (A) -- (E);
+  \draw[line width=0.8pt] (B) -- (F);
+  \draw[line width=0.8pt] (C) -- (G);
+
+  % Cutting plane boundary
+  \draw[line width=0.5pt] (O) -- (P) -- (Q) -- (R) -- cycle;
+
+  % Angle arcs for alpha and beta
+  \draw[line width=0.45pt] (-7.68:0.56) arc (-7.68:32.25:0.56);
+  \node at (10:0.78) {\(\alpha\)};
+  \draw[line width=0.45pt] (18.74:0.86) arc (18.74:64.56:0.86);
+  \node at (45:1.10) {\(\beta\)};
+
+  % Vertex labels
+  \node[below left] at (O) {\(\mathrm{O}\)};
+  \node[below] at (A) {\(\mathrm{A}\)};
+  \node[right] at (B) {\(\mathrm{B}\)};
+  \node[above right=1pt] at (1.18,0.38) {\(\mathrm{C}\)};
+  \node[above left] at (D) {\(\mathrm{D}\)};
+  \node[above] at (E) {\(\mathrm{E}\)};
+  \node[above right] at (F) {\(\mathrm{F}\)};
+  \node[above] at (G) {\(\mathrm{G}\)};
+  \node[below right=1.5pt] at (P) {\(\mathrm{P}\)};
+  \node[right] at (Q) {\(\mathrm{Q}\)};
+  \node[left] at (R) {\(\mathrm{R}\)};
+\end{tikzpicture}
+\end{minipage}

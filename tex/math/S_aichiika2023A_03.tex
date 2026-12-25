@@ -1,0 +1,28 @@
+\begin{minipage}[t]{0.64\textwidth}
+\vspace{0pt}
+原点を中心とする半径\(1\)の球面\(K\)が，平面\(z=\dfrac{1}{2}\)と交わってできる円を\(C\)とする。半径\(1\)の円板\(L\)が，\(L\)の中心\(\mathrm{P}\)で\(K\)と接しているとき，次の問いに答えよ。
+\begin{enumerate}[label=(\arabic*),leftmargin=2.4em,labelsep=0.6em,itemsep=0.45\baselineskip,topsep=0.45\baselineskip]
+\item 点\(\mathrm{P}\)は円\(C\)上の点\(\mathrm{P}_0\!\left(\dfrac{\sqrt{3}}{2},\,0,\,\dfrac{1}{2}\right)\)にあるとして，円板\(L\)上の任意の点の\(z\)座標\(t\)のとり得る値の範囲を求めよ。
+\item \(t\)は\((1)\)で得られた値をとるとし，平面\(z=t\)と円板\(L\)の共通部分を\(M\)とする。\(M\)上の点で\(z\)軸に一番近い点と\(z\)軸との距離を\(d_1\)とするとき，\(d_1\)を\(t\)で表せ。
+\item 点\(\mathrm{P}\)が\(\mathrm{P}_0\)から出発して円\(C\)上を\(1\)周するとき，円板\(L\)が通過してできる立体の体積\(V\)を求めよ。
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\textwidth}
+\vspace{0.8\baselineskip}
+\centering
+\begin{tikzpicture}[x=0.94cm,y=0.94cm,>=latex]
+\draw (0,0) circle (1.9);
+\draw (0,0) ellipse (1.9 and 0.330);
+\draw (0,0.936) ellipse (1.645 and 0.286);
+\draw[->] (0,0) -- (0,2.28) node[above] {\(z\)};
+\draw[->] (0,0) -- (2.22,-0.15) node[right] {\(y\)};
+\draw[->] (0,0) -- (-0.986,-0.447) node[below left=-1pt] {\(x\)};
+\fill (0,0) circle (1.2pt);
+\fill (0,0.936) circle (1.2pt);
+\fill (-0.590,0.669) circle (1.2pt);
+\node[left=1pt] at (-1.58,1.06) {\(C\)};
+\node[above=1pt,fill=white,inner sep=0.6pt,font=\small] at (-0.590,0.669) {\(\mathrm{P}_0\)};
+\node[right=2pt,fill=white,inner sep=0.6pt,font=\footnotesize] at (0,0.936) {\(\dfrac{1}{2}\)};
+\node at (0.58,-0.58) {\(K\)};
+\end{tikzpicture}
+\end{minipage}

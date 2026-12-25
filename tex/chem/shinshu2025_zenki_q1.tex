@@ -1,0 +1,65 @@
+次の文章を読み，設問(1)～(7)に答えよ。
+
+　物質は，温度と圧力に応じて固体，液体，気体のいずれかの状態をとる。一般に，原子，分子，イオンなどの粒子が規則正しく配列した構造をもつ固体を結晶という。一方，粒子の配列が規則的でない固体を（　ア　）という。結晶は，構成粒子とその化学結合の様式によって金属結晶，イオン結晶，分子結晶，共有結合結晶（共有結合の結晶）の4つに分類される。金属結晶中の原子はなるべく隙間が少なくなるように積み重ねた構造をとる。例えば，①\underline{単体の白金}\allowbreak \underline{\ce{Pt}}\allowbreak \underline{の結晶は面}\allowbreak \underline{心立方格子}\allowbreak \underline{をとる}。
+
+　イオン結晶では，陽イオンと陰イオンが規則正しく立体的に配列している。この配列を結晶格子といい，結晶格子の最小の繰り返し単位を単位格子という。陽イオンと陰イオンの個数の比が\(1:1\)であるイオン結晶の構造は，陰イオンの半径に対する陽イオンの半径の比の値が小さい値から大きい値へ変化するとき，②\underline{硫化亜鉛（}\allowbreak \underline{あるいは閃}\allowbreak \underline{亜鉛鉱）型}，③\underline{塩化ナトリ}\allowbreak \underline{ウム型}，④\underline{塩化セシウ}\allowbreak \underline{ム型}の順に変化する。一般に，陽イオンと陰イオンは（　イ　）力で引きつけあっている。そのため，それぞれのイオンは反対符号のイオンと接しているので，配位数が大きい結晶ほど安定である。
+
+　多数の分子が（　ウ　）力で引き合い，規則正しく配列した結晶を分子結晶という。氷は水分子からなる分子結晶である。⑤\underline{液体の水が}\allowbreak \underline{凝固して固}\allowbreak \underline{体の氷にな}\allowbreak \underline{ると，密度}\allowbreak \underline{は減少し体}\allowbreak \underline{積が増加す}\allowbreak \underline{ることが知}\allowbreak \underline{られている}。一方，⑥\underline{多数の原子}\allowbreak \underline{がすべて共}\allowbreak \underline{有結合でつ}\allowbreak \underline{ながってで}\allowbreak \underline{きた結晶を}\allowbreak \underline{共有結合結}\allowbreak \underline{晶（共有結}\allowbreak \underline{合の結晶）}\allowbreak \underline{という}。
+
+(1)　空欄（　ア　）～（　ウ　）にあてはまる適切な語句を答えよ。
+
+(2)　下線部①の白金は面心立方格子の結晶構造をとり，その単位格子の一辺の長さは\(4.0\times10^{-8}\,\mathrm{cm}\)である。以下の問い(a)～(c)に答えよ。
+
+(a)　白金の結晶構造として最も適切な図を次の（ア）～（エ）から1つ選んで答えよ。
+\begin{center}
+\begin{tikzpicture}[font=\small]
+\foreach \s/\a/\w/\h/\d/\b in {0/ア/1.55/-.22/.9/1.72,3.5/イ/1.55/-.22/.9/1.72,7/ウ/1.55/-.22/.9/1.72,10.5/エ/1.35/.06/.46/1.9}{
+\begin{scope}[xshift=\s cm,x={(\w cm,\h cm)},y={(0cm,\b cm)},z={(\d cm,.42cm)}]
+\node at (0,1.65,0){（\a）};
+\foreach \z in {0,1}{\draw (0,0,\z)--(1,0,\z)--(1,1,\z)--(0,1,\z)--cycle;}
+\foreach \x in {0,1}{\foreach \y in {0,1}{\draw (\x,\y,0)--(\x,\y,1);
+\foreach \z in {0,1}{\shadedraw[ball color=gray] (\x,\y,\z) circle(5pt);}}}
+\end{scope}}
+\foreach \x/\y in {1.225/.96,4.725/2.03,4.725/.1,3.95/1.07,5.5/.85,4.275/.75,5.175/1.17,7.45/1.07,9/.85,11.1/1.35,11.7/.87}{\shadedraw[ball color=gray] (\x,\y) circle(5pt);}
+\end{tikzpicture}
+\end{center}
+
+(b)　白金原子の半径は何\(\mathrm{cm}\)になるか，有効数字2桁の数値で求めよ。計算過程も示せ。このとき，白金原子は球形であり，最も近い原子は互いに接しているものとする。
+
+(c)　白金原子を球と考え，結晶の全体積に対する原子が占める割合を充填率という。円周率 \(\pi\) を用いて，面心立方格子の充填率（\(\%\)）を表す式を書くと，次式で表される。
+\[\text{面心立方格子の充填率（\(\%\)）}=100\times\text{（　エ　）}\times\pi\]
+（　エ　）にあてはまる数値を有効数字2桁で求めよ。計算過程も示せ。
+
+(3)　下線部②の硫化亜鉛と同じ結晶構造をとる化合物として，次の未知のある化合物AB（A：金属元素，B：非金属元素）を考える。図1に，硫化亜鉛型結晶ABの単位格子を示す。以下の問い(a)～(c)に答えよ。
+\begin{center}
+\begin{tikzpicture}[x={(4.2cm,-.28cm)},y={(0cm,4cm)},z={(.82cm,1.48cm)},font=\small]
+\foreach \z in {0,1}{\draw (0,0,\z)--(1,0,\z)--(1,1,\z)--(0,1,\z)--cycle;}
+\foreach \x in {0,1}{\foreach \y in {0,1}{\draw (\x,\y,0)--(\x,\y,1);}}
+\foreach \x/\y/\z in {0/0/0,1/1/0,1/0/1,0/1/1}{
+\coordinate (B) at ({.25+.5*\x},{.25+.5*\y},{.25+.5*\z});
+\draw[thick] (\x,\y,\z)--(B)--(.5,.5,\z) (.5,\y,.5)--(B)--(\x,.5,.5);}
+\foreach \x/\y/\z in {0/0/0,0/0/1,0/1/0,0/1/1,1/0/0,1/0/1,1/1/0,1/1/1,.5/.5/0,.5/.5/1,.5/0/.5,.5/1/.5,0/.5/.5,1/.5/.5}{\shadedraw[ball color=gray] (\x,\y,\z) circle(7pt);}
+\draw (1,1,1)--++(1.4cm,0) node[right]{Aイオン} (.75,.75,.25)--++(3cm,0) node[right]{Bイオン};
+\foreach \x/\y/\z in {.25/.25/.25,.75/.75/.25,.75/.25/.75,.25/.75/.75}{\shade[ball color=black] (\x,\y,\z) circle(10pt);}
+\end{tikzpicture}\par
+
+図1　硫化亜鉛型結晶ABの単位格子（A：金属元素，B：非金属元素）
+\end{center}
+
+(a)　ABの単位格子に含まれるAイオンとBイオンの数の総数を整数で答えよ。計算過程も示せ。
+
+(b)　ABの単位格子の一辺の長さは\(6.5\times10^{-8}\,\mathrm{cm}\)であり，ABの密度は\(5.7\,\mathrm{g/cm^3}\)である。このABの候補として適切な硫化亜鉛型結晶を次の中から1つ選んで答えよ。計算過程も示せ。
+
+　【　\ce{ZnS}，　\ce{CdS}，　\ce{CuI}，　\ce{AgI}　】
+
+(c)　ABは難溶性塩であり，\(20\,^\circ\mathrm{C}\)でのABの溶解度積 \(K_{\mathrm{sp}}\) は \(2.0\times10^{-14}\,(\mathrm{mol/L})^2\) とする。\(1.0\,\mathrm{L}\)のABの飽和水溶液に溶けているABの溶解量は何\(\mathrm{mg}\)になるか，有効数字2桁の数値で求めよ。計算過程も示せ。
+
+(4)　下線部③の塩化ナトリウムはベンゼン等の無極性溶媒に溶けにくく，極性をもつ水に溶ける。この理由を60字以内で説明せよ。
+
+(5)　下線部④の塩化セシウム \ce{CsCl} の結晶構造において，1個の \ce{Cs+} に接している \ce{Cl-} は何個になるか，整数で答えよ。
+
+(6)　下線部⑤について，液体の水に比べて氷の密度が低くなる理由を60字以内で説明せよ。
+
+(7)　下線部⑥について，次の選択肢から該当する共有結合結晶（共有結合の結晶）をすべて選んで答えよ。
+
+　【　ヨウ素，　石英，　塩化ナトリウム，　銅，　ドライアイス，　ダイヤモンド，　ナフタレン　】

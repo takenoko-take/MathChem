@@ -1,0 +1,264 @@
+問1〜問5に答えなさい。
+
+\medskip
+\noindent 問1\quad 分子式 \ce{C4H7O2Cl} で表されるカルボン酸に関する (1) と (2) に答えなさい。
+
+\medskip
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=0.8em]
+\item 何種類の構造異性体があるか。a〜f から選びなさい。ただし，立体異性体については考えないものとする。
+
+\smallskip
+\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad $2$ & b\quad $3$ & c\quad $4$ \\
+d\quad $5$ & e\quad $6$ & f\quad $7$ \\
+\end{tabular}
+
+\item (1) の構造異性体のうち，不斉炭素原子をもつものは何種類あるか。a〜f から選びなさい。
+
+\smallskip
+\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad $1$ & b\quad $2$ & c\quad $3$ \\
+d\quad $4$ & e\quad $5$ & f\quad $6$ \\
+\end{tabular}
+\end{enumerate}
+
+\bigskip
+\noindent 問2\quad 化合物 a〜e のうち，構成するすべての原子が同一平面上にあるものを1つ選びなさい。
+
+\smallskip
+\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad アセトン & b\quad クメン & c\quad シクロヘキセン \\
+d\quad プロペン & e\quad ホルムアルデヒド & \\
+\end{tabular}
+
+\bigskip
+\noindent 問3\quad 次のアニリンからアセトアミノフェンを合成する反応経路について，(1) と (2) に答えなさい。
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95,line cap=round,line join=round,every node/.style={font=\small}]
+  % Helper macro for pointy-top benzene ring centered at (#1,#2), radius 0.55
+  \newcommand{\pring}[2]{%
+    \draw[line width=0.65pt] (#1,{#2+0.55}) -- ({#1+0.476},{#2+0.275}) -- ({#1+0.476},{#2-0.275}) -- (#1,{#2-0.55}) -- ({#1-0.476},{#2-0.275}) -- ({#1-0.476},{#2+0.275}) -- cycle;
+    \draw[line width=0.65pt] ({#1-0.02},{#2+0.44}) -- ({#1-0.38},{#2+0.23});
+    \draw[line width=0.65pt] ({#1+0.39},{#2+0.22}) -- ({#1+0.39},{#2-0.22});
+    \draw[line width=0.65pt] ({#1-0.02},{#2-0.44}) -- ({#1-0.38},{#2-0.23});
+  }
+  % Top row: y = 3.8
+  % 1. Aniline (x=0)
+  \pring{0}{3.8}
+  \draw[line width=0.65pt] (0,4.35) -- (0,4.72);
+  \node[anchor=south,inner sep=1.5pt] at (0,4.72) {\ce{NH2}};
+
+  % Arrow 1
+  \draw[->,line width=0.65pt] (0.75,3.8) -- (2.55,3.8);
+  \node[anchor=south] at (1.65,3.86) {\ce{(CH3CO)2O}};
+
+  % 2. Acetanilide (x=3.3)
+  \pring{3.3}{3.8}
+  \draw[line width=0.65pt] (3.3,4.35) -- (3.3,4.72);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=south,inner sep=2pt] at (3.3,4.72) {ア};
+
+  % Arrow 2
+  \draw[->,line width=0.65pt] (4.05,3.8) -- (5.85,3.8);
+  \node[anchor=south] at (4.95,3.86) {操作 1};
+
+  % 3. p-nitroacetanilide (x=6.6)
+  \pring{6.6}{3.8}
+  \draw[line width=0.65pt] (6.6,4.35) -- (6.6,4.72);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=south,inner sep=2pt] at (6.6,4.72) {ア};
+  \draw[line width=0.65pt] (6.6,3.25) -- (6.6,2.88);
+  \node[anchor=north,inner sep=1.5pt] at (6.6,2.88) {\ce{NO2}};
+
+  % Vertical arrow down (操作 2)
+  \draw[->,line width=0.65pt] (6.6,2.40) -- (6.6,1.42);
+  \node[anchor=west] at (6.72,1.91) {操作 2};
+
+  % Bottom row: y = 0
+  % 4. p-aminoacetanilide (x=6.6)
+  \pring{6.6}{0}
+  \draw[line width=0.65pt] (6.6,0.55) -- (6.6,0.78);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=south,inner sep=2pt] at (6.6,0.78) {ア};
+  \draw[line width=0.65pt] (6.6,-0.55) -- (6.6,-0.88);
+  \node[anchor=north,inner sep=1.5pt] at (6.6,-0.88) {\ce{NH2}};
+
+  % Arrow left (NaNO2, HCl aq / 0 C)
+  \draw[<-,line width=0.65pt] (4.05,0) -- (5.85,0);
+  \node[anchor=south,align=center] at (4.95,0.06) {\ce{NaNO2}\\\ce{HCl}\hspace{0.25em}aq};
+  \node[anchor=north] at (4.95,-0.06) {$0\,^\circ\mathrm{C}$};
+
+  % 5. Diazonium salt (x=3.3)
+  \pring{3.3}{0}
+  \draw[line width=0.65pt] (3.3,0.55) -- (3.3,0.78);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=south,inner sep=2pt] at (3.3,0.78) {ア};
+  \draw[line width=0.65pt] (3.3,-0.55) -- (3.3,-0.82);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=north,inner sep=2pt] at (3.3,-0.82) {イ};
+
+  % Arrow left (H2O / 5 C 以上)
+  \draw[<-,line width=0.65pt] (0.75,0) -- (2.55,0);
+  \node[anchor=south] at (1.65,0.06) {\ce{H2O}};
+  \node[anchor=north] at (1.65,-0.06) {$5\,^\circ\mathrm{C}$以上};
+
+  % 6. Acetaminophen (x=0)
+  \pring{0}{0}
+  \draw[line width=0.65pt] (0,0.55) -- (0,0.78);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=south,inner sep=2pt] at (0,0.78) {ア};
+  \draw[line width=0.65pt] (0,-0.55) -- (0,-0.82);
+  \node[draw,minimum width=1.15cm,minimum height=0.58cm,anchor=north,inner sep=2pt] at (0,-0.82) {ウ};
+  \node[anchor=north] at (0,-1.52) {アセトアミノフェン};
+\end{tikzpicture}
+\end{center}
+
+\medskip
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=0.8em]
+\item 構造式中の \fbox{\strut\makebox[2em]{ア}}〜\fbox{\strut\makebox[2em]{ウ}} を占める部分として適切なものを a〜f からそれぞれ選びなさい。
+
+\smallskip
+\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad $-$\ce{OH} & b\quad $-$\ce{OCH3} & c\quad $-$\ce{N+#NCl-} \\
+d\quad $-$\ce{COOCH3} & e\quad $-$\ce{NHCOCH3} & f\quad $-$\ce{NHCOOCH3} \\
+\end{tabular}
+
+\item 操作1と2にあてはまる操作を a〜e からそれぞれ選びなさい。
+
+\smallskip
+\begin{enumerate}[label=\alph*,leftmargin=2em,itemsep=0.25em]
+\item 濃硫酸を加えて加熱する。
+\item 鉄粉を触媒として塩素を作用させる。
+\item 濃硝酸と濃硫酸の混合物を作用させる。
+\item ニッケルを触媒として水素と反応させる。
+\item メタノールと少量の濃硫酸を加えて加熱する。
+\end{enumerate}
+\end{enumerate}
+
+\bigskip
+\noindent 問4\quad 図はミルセンの構造式である。ミルセンを用いて以下のような実験を行った。(1) と (2) に答えなさい。
+
+\noindent ただし，原子量は $\mathrm{H} = 1.0$，$\mathrm{C} = 12$ とし，$0\,^\circ\mathrm{C}$，$1.013 \times 10^{5}\,\mathrm{Pa}$ における気体のモル体積は $22.4\,\mathrm{L/mol}$ とする。
+
+\begin{center}
+\setchemfig{atom sep=22pt,bond offset=1.5pt,double bond sep=2.5pt}
+\chemfig{CH_3-C(-[6]CH_3)=CH-CH_2-CH_2-C(=[6]CH_2)-CH=CH_2}
+
+\medskip
+\fbox{\strut 図}
+\end{center}
+
+\begin{description}[leftmargin=4.2em,labelwidth=3.8em,labelsep=0.4em,itemsep=0.5em]
+\item[実験I：] $27.2\,\mathrm{mg}$ のミルセンに水素を完全に付加させたところ，$0\,^\circ\mathrm{C}$，$1.013 \times 10^{5}\,\mathrm{Pa}$ で \fbox{\strut\makebox[2em]{ア}} $\mathrm{mL}$ の水素が付加し，飽和炭化水素を生成した。
+\item[実験II：] ミルセンをオゾン分解\textsuperscript{＊}したところ，3種類のカルボニル化合物 A，B，C が得られた。フェーリング液にAの水溶液を加えて加熱すると，赤色の沈殿を生じた。Aは白金や銅を触媒として，メタノールを空気中で酸化すると得られる有機化合物であった。また，Bは酢酸カルシウムの熱分解（乾留）によって得られる有機化合物であった。
+\end{description}
+
+\medskip
+\begin{center}
+\fbox{\parbox{0.93\linewidth}{%
+\vspace{0.4em}
+\noindent 次に示すように，オゾン \ce{O3} をアルケンに作用させ亜鉛などの還元剤で処理すると，オゾニドを経てアルデヒドまたはケトンなどのカルボニル化合物が生成する。この一連の反応をオゾン分解\textsuperscript{＊}という。
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[scale=0.88,line cap=round,line join=round,every node/.style={font=\small,inner sep=1.2pt}]
+  % Alkene
+  \node (AC1) at (0,0) {C};
+  \node (AC2) at (0.85,0) {C};
+  \node (AR1) at (-0.35,0.72) {$\mathrm{R^1}$};
+  \node (AR2) at (-0.35,-0.72) {$\mathrm{R^2}$};
+  \node (AR3) at (1.2,0.72) {$\mathrm{R^3}$};
+  \node (AR4) at (1.2,-0.72) {$\mathrm{R^4}$};
+  \draw[line width=0.6pt] ([yshift=1.4pt]AC1.east) -- ([yshift=1.4pt]AC2.west);
+  \draw[line width=0.6pt] ([yshift=-1.4pt]AC1.east) -- ([yshift=-1.4pt]AC2.west);
+  \draw[line width=0.6pt] (AC1) -- (AR1);
+  \draw[line width=0.6pt] (AC1) -- (AR2);
+  \draw[line width=0.6pt] (AC2) -- (AR3);
+  \draw[line width=0.6pt] (AC2) -- (AR4);
+  \node at (0.425,-1.45) {アルケン};
+
+  % Arrow 1
+  \draw[->,line width=0.6pt] (1.65,0) -- (2.95,0);
+  \node[anchor=south] at (2.3,0.12) {\ce{O3}};
+
+  % Ozonide (5-membered ring)
+  \node (OC1) at (4.1,0.05) {C};
+  \node (OC2) at (5.4,0.05) {C};
+  \node (Otop) at (4.75,0.68) {O};
+  \node (Obl) at (4.42,-0.72) {O};
+  \node (Obr) at (5.08,-0.72) {O};
+  \node (OR1) at (3.62,0.76) {$\mathrm{R^1}$};
+  \node (OR2) at (3.32,-0.32) {$\mathrm{R^2}$};
+  \node (OR3) at (5.88,0.76) {$\mathrm{R^3}$};
+  \node (OR4) at (6.18,-0.32) {$\mathrm{R^4}$};
+  \draw[line width=0.6pt] (OC1) -- (Otop) -- (OC2);
+  \draw[line width=0.6pt] (OC1) -- (Obl) -- (Obr) -- (OC2);
+  \draw[line width=0.6pt] (OC1) -- (OR1);
+  \draw[line width=0.6pt] (OC1) -- (OR2);
+  \draw[line width=0.6pt] (OC2) -- (OR3);
+  \draw[line width=0.6pt] (OC2) -- (OR4);
+  \node at (4.75,-1.45) {オゾニド};
+
+  % Arrow 2
+  \draw[->,line width=0.6pt] (6.6,0) -- (8.3,0);
+  \node[anchor=south] at (7.45,0.12) {還元剤};
+
+  % Carbonyl products
+  \node (PC1) at (9.4,0) {C};
+  \node (PO1) at (10.25,0) {O};
+  \node (PR1) at (9.05,0.72) {$\mathrm{R^1}$};
+  \node (PR2) at (9.05,-0.72) {$\mathrm{R^2}$};
+  \draw[line width=0.6pt] ([yshift=1.4pt]PC1.east) -- ([yshift=1.4pt]PO1.west);
+  \draw[line width=0.6pt] ([yshift=-1.4pt]PC1.east) -- ([yshift=-1.4pt]PO1.west);
+  \draw[line width=0.6pt] (PC1) -- (PR1);
+  \draw[line width=0.6pt] (PC1) -- (PR2);
+
+  \node at (10.82,0) {$+$};
+
+  \node (PO2) at (11.4,0) {O};
+  \node (PC2) at (12.25,0) {C};
+  \node (PR3) at (12.6,0.72) {$\mathrm{R^3}$};
+  \node (PR4) at (12.6,-0.72) {$\mathrm{R^4}$};
+  \draw[line width=0.6pt] ([yshift=1.4pt]PO2.east) -- ([yshift=1.4pt]PC2.west);
+  \draw[line width=0.6pt] ([yshift=-1.4pt]PO2.east) -- ([yshift=-1.4pt]PC2.west);
+  \draw[line width=0.6pt] (PC2) -- (PR3);
+  \draw[line width=0.6pt] (PC2) -- (PR4);
+
+  \node[align=center] at (10.82,-1.65) {カルボニル化合物\\（アルデヒドまたはケトン）};
+\end{tikzpicture}
+\end{center}
+
+\smallskip
+\begin{center}
+$\mathrm{R^1}$〜$\mathrm{R^4}$は水素またはアルキル基
+\end{center}
+\vspace{0.2em}
+}}
+\end{center}
+
+\medskip
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=0.8em]
+\item \fbox{\strut\makebox[2em]{ア}} にあてはまる数値として最も近いものを a〜f から選びなさい。
+
+\smallskip
+\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad $2.24$ & b\quad $4.48$ & c\quad $8.96$ \\
+d\quad $13.4$ & e\quad $17.9$ & f\quad $22.4$ \\
+\end{tabular}
+
+\item A，B，C の構造式を書きなさい。ただし，構造式は，例にならって\textbf{すべての原子および価標（共有結合を表す線）を略さずに}書きなさい。
+
+\medskip
+\noindent 例：
+
+\begin{center}
+\setchemfig{atom sep=19pt,bond offset=1.5pt,double bond sep=2.4pt}
+\chemfig{H-C(-[2]H)(-[6]H)-C(-[2]O-[2]H)(-[6]H)-C(-[2]H)(-[6]H)-C(=[2]O)-O-C(-[2]H)(-[6]H)-H}
+\end{center}
+\end{enumerate}
+
+\bigskip
+\noindent 問5\quad 化合物Xは，分子式 \ce{C8H8O2} で表されるベンゼンの一置換体である。Xは銀鏡反応を示し，不斉炭素原子をもっている。Xの構造式を書きなさい。ただし，構造式は，例にならって\textbf{すべての原子および価標（共有結合を表す線）を略さずに}書きなさい。なお，ベンゼン環を構成する炭素原子およびそれに結合した水素原子は省略してよい。
+
+\medskip
+\noindent 例：
+
+\begin{center}
+\setchemfig{atom sep=19pt,bond offset=1.5pt,double bond sep=2.4pt}
+\chemfig{H-C(-[2]H)(-[6]H)-*6(-=-(-[0]C(-[2]H)(-[6]H)-C(-[2]O-[2]H)(-[6]H)-C(-[2]H)(-[6]H)-C(=[2]O)-O-C(-[2]H)(-[6]H)-[0]H)=-=-)}
+\end{center}

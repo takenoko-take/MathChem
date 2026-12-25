@@ -1,0 +1,68 @@
+{%
+\setlength{\fboxsep}{2pt}%
+\textbf{以下の文章の空欄に適切な数または式を入れて文章を完成させなさい。ただし，空欄（か），（そ）には \(n\) の式を入れ，それ以外の空欄には数を入れなさい。}
+
+\vspace{4pt}
+袋が1つ，赤玉3個，白玉3個が用意されている。赤玉が少なくとも1個袋に入った状態に対して，操作 \(\mathrm{T}\) の手順を以下のように定める。
+
+\vspace{6pt}
+\hspace{2.2em}\begin{tikzpicture}
+  \node[inner xsep=14pt, inner ysep=8pt, text width=350bp, align=left, anchor=north west] (opbox) at (0,0) {%
+    袋から玉を1個無作為に取り出し，それが赤玉であれば袋に戻し，白玉であれば袋に戻さない。%
+  };
+  \node[anchor=west, inner xsep=4pt, inner ysep=0pt] (optitle) at ([xshift=6pt,yshift=2pt]opbox.north west) {\textbf{操作 T}};
+  \draw[line width=1.0pt]
+    ([xshift=6pt,yshift=-6pt]opbox.north west) |- ([yshift=-2pt]opbox.south east) -- ([yshift=2pt]opbox.north east) -- ([xshift=2pt]optitle.east);
+  \draw[line width=1.6pt]
+    ([xshift=6pt,yshift=-6pt]opbox.north west) -- ([xshift=6pt,yshift=-2pt]opbox.south west);
+\end{tikzpicture}
+\vspace{6pt}
+
+\(n\) は自然数とする。
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.2em, labelsep=0.7em, itemsep=6pt, topsep=3pt]
+\item 赤玉3個と白玉3個が袋に入った状態から始めて，操作 \(\mathrm{T}\) を \(n\) 回施し終えたとき，袋の中に入っている白玉の個数が3個である確率を \(a_n\)，2個である確率を \(b_n\)，1個である確率を \(c_n\) とする。このとき，次の関係式
+
+\vspace{3pt}
+\hspace{1.2em}\(\displaystyle
+\begin{cases}
+a_{n+1} = \text{\fbox{\strut （あ）}}\, a_n \\[5pt]
+b_{n+1} = \text{\fbox{\strut （い）}}\, a_n + \text{\fbox{\strut （う）}}\, b_n \\[5pt]
+c_{n+1} = \text{\fbox{\strut （え）}}\, b_n + \text{\fbox{\strut （お）}}\, c_n
+\end{cases}
+\)
+\vspace{3pt}
+
+が成り立つ。これより，\(a_n\)，\(b_n\)，\(c_n\) をそれぞれ \(n\) の式で表すと
+
+\vspace{3pt}
+\hspace{1.2em}\(\displaystyle
+\begin{aligned}
+a_n &= \text{\fbox{\strut （か）}} \\[5pt]
+b_n &= \text{\fbox{\strut （き）}}\left\{\left(\text{\fbox{\strut （く）}}\right)^n - \left(\text{\fbox{\strut （け）}}\right)^n\right\} \\[5pt]
+c_n &= \text{\fbox{\strut （こ）}}\left\{\left(\text{\fbox{\strut （さ）}}\right)^{n-1} + \text{\fbox{\strut （し）}}\left(\text{\fbox{\strut （す）}}\right)^{n-1} + \left(\text{\fbox{\strut （せ）}}\right)^{n-1}\right\}
+\end{aligned}
+\)
+\vspace{3pt}
+
+である。ただし，\fbox{\strut （さ）} \(>\) \fbox{\strut （せ）} とする。
+
+\item 赤玉が少なくとも1個袋に入った状態に対して，ゲーム \(\mathrm{T}\) のルールを以下のように定める。
+
+\vspace{5pt}
+\begin{tikzpicture}
+  \node[inner xsep=14pt, inner ysep=8pt, text width=350bp, align=left, anchor=north west] (gmbox) at (0,0) {%
+    操作 \(\mathrm{T}\) を1回施し，その結果，白玉が3個袋に入っている場合に限り1点を得る。%
+  };
+  \node[anchor=west, inner xsep=4pt, inner ysep=0pt] (gmtitle) at ([xshift=6pt,yshift=2pt]gmbox.north west) {\textbf{ゲーム T}};
+  \draw[line width=1.0pt]
+    ([xshift=6pt,yshift=-6pt]gmbox.north west) |- ([yshift=-2pt]gmbox.south east) -- ([yshift=2pt]gmbox.north east) -- ([xshift=2pt]gmtitle.east);
+  \draw[line width=1.6pt]
+    ([xshift=6pt,yshift=-6pt]gmbox.north west) -- ([xshift=6pt,yshift=-2pt]gmbox.south west);
+\end{tikzpicture}
+\vspace{5pt}
+
+\hspace{1em}赤玉3個と白玉3個が袋に入った状態から始めて，ゲーム \(\mathrm{T}\) を \(n\) 回行い終えたとき，1回目から \(n\) 回目までに得た点の合計を \(X_n\) とし，\(Y_n = 2^{X_n}\) と定める。このとき，\(Y_n\) の期待値は \fbox{\strut （そ）} であり，分散は\\[3pt]
+\fbox{\strut （た）}\(\,2^{n-1} + \text{\fbox{\strut （ち）}}\,n^2 + \text{\fbox{\strut （つ）}}\,n + \text{\fbox{\strut （て）}}\) である。
+\end{enumerate}
+}

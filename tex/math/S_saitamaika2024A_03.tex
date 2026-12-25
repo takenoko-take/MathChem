@@ -1,0 +1,69 @@
+次の文章を読み，後の問い（(1)～(4)）の各枠に当てはまる符号または数字をマークせよ。
+
+\vspace{0.45em}
+図のような \(\mathrm{OA} = 3\)，\(\mathrm{OC} = 2\sqrt{2}\) である長方形 \(\mathrm{OABC}\) がある。線分 \(\mathrm{OA}\) を \(2 : 1\) に内分する点を \(\mathrm{D}\)，線分 \(\mathrm{DB}\) を \(2 : 1\) に内分する点を \(\mathrm{E}\) とする。\(\mathrm{OB}\) と \(\mathrm{CE}\) の交点を \(\mathrm{P}\) とする。
+
+\vspace{-0.2em}\begin{center}
+\begin{tikzpicture}[x=0.88cm, y=0.88cm]
+  \coordinate (O) at (0, 0);
+  \coordinate (D) at (2, 0);
+  \coordinate (A) at (3, 0);
+  \coordinate (Q) at (8, 0);
+  \coordinate (C) at (0, {2*sqrt(2)});
+  \coordinate (B) at (3, {2*sqrt(2)});
+  \coordinate (E) at ({8/3}, {4*sqrt(2)/3});
+  \coordinate (P) at ({24/11}, {16*sqrt(2)/11});
+  \coordinate (R) at (3, {5*sqrt(2)/4});
+
+  % Rectangle and extended base
+  \draw (O) -- (Q);
+  \draw (O) -- (C) -- (B) -- (A);
+
+  % Internal segments
+  \draw (O) -- (B);
+  \draw (D) -- (B);
+  \draw (C) -- (Q);
+
+  % Labels
+  \node[below left, inner sep=2pt] at (O) {\(\mathrm{O}\)};
+  \node[below, inner sep=3pt] at (D) {\(\mathrm{D}\)};
+  \node[below, inner sep=3pt] at (A) {\(\mathrm{A}\)};
+  \node[below, inner sep=3pt] at (Q) {\(\mathrm{Q}\)};
+  \node[above left, inner sep=2pt] at (C) {\(\mathrm{C}\)};
+  \node[above, inner sep=3pt] at (B) {\(\mathrm{B}\)};
+  \node[above left, inner sep=2.5pt] at (P) {\(\mathrm{P}\)};
+  \node[below left, inner sep=2.5pt] at (E) {\(\mathrm{E}\)};
+  \node[above right, inner sep=2pt] at (R) {\(\mathrm{R}\)};
+\end{tikzpicture}
+\end{center}\vspace{-0.2em}
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.45em, topsep=0.25em]
+\item \(\overrightarrow{\mathrm{OE}}\) は
+
+\vspace{0.25em}
+\hspace*{2.0em}\(\overrightarrow{\mathrm{OE}} = \dfrac{1}{\rule{0pt}{18.0pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{22}}}}}\left(\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{23}}}}\,\overrightarrow{\mathrm{OB}} + \text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{24}}}}\,\overrightarrow{\mathrm{OD}}\right)\)
+
+\vspace{0.25em}
+であり，\(\overrightarrow{\mathrm{OP}}\) は
+
+\vspace{0.25em}
+\hspace*{2.0em}\(\overrightarrow{\mathrm{OP}} = \dfrac{\rule[-6.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{25}}}}}{\rule{0pt}{18.0pt}\mbox{\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{26}}}}\hspace{0.18em}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{27}}}}}}\,\overrightarrow{\mathrm{OB}}\)
+
+\vspace{0.25em}
+である。
+\item \(\mathrm{CP}\) の延長と \(\mathrm{OA}\) の延長が交わる点を \(\mathrm{Q}\) とすると，\(\mathrm{Q}\) は \(\mathrm{OA}\) を \(\dfrac{\rule[-6.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{28}}}}}{\rule{0pt}{18.0pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{29}}}}} : 1\) に外分する。
+\item \(\mathrm{PQ}\) と \(\mathrm{AB}\) の交点を \(\mathrm{R}\) とする。このとき，\(\overrightarrow{\mathrm{CP}}\) と \(\overrightarrow{\mathrm{DB}}\) の内積 \(\overrightarrow{\mathrm{CP}} \cdot \overrightarrow{\mathrm{DB}} = \text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{30}}}}\) なので，
+
+\vspace{0.25em}
+\hspace*{2.0em}\(\angle\mathrm{BER} = \dfrac{\rule[-6.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{31}}}}}{\rule{0pt}{18.0pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{32}}}}}\pi\)
+
+\vspace{0.25em}
+である。
+\item \(\triangle\mathrm{AQR}\) と \(\triangle\mathrm{ABD}\) の面積比は
+
+\vspace{0.25em}
+\hspace*{2.0em}\(\dfrac{\triangle\mathrm{AQR}}{\triangle\mathrm{ABD}} = \dfrac{\rule[-6.5pt]{0pt}{1pt}\mbox{\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{33}}}}\hspace{0.18em}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{34}}}}}}{\rule{0pt}{18.0pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{35}}}}}\)
+
+\vspace{0.25em}
+である。
+\end{enumerate}

@@ -1,0 +1,26 @@
+\(\mathrm{AB}=4\)，\(\mathrm{AD}=2\sqrt{2}\)，\(\mathrm{AE}=1\) である直方体 \(\mathrm{ABCD\text{--}EFGH}\)（図を参照のこと）について考える。辺 \(\mathrm{EF}\) の中点を \(\mathrm{M}\) とする。\par\smallskip
+点 \(\mathrm{P}\) が辺 \(\mathrm{GH}\) 上を動くとき，内積 \(\overrightarrow{\mathrm{PA}}\cdot\overrightarrow{\mathrm{PM}}\) の最小値を求めよ。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=0.9pt,line join=round]
+  \coordinate (E) at (0,0);
+  \coordinate (F) at (5.6,-0.22);
+  \coordinate (H) at (1.45,0.45);
+  \coordinate (G) at (7.05,0.23);
+  \coordinate (A) at (0,1.55);
+  \coordinate (B) at (5.6,1.33);
+  \coordinate (D) at (1.45,2.00);
+  \coordinate (C) at (7.05,1.78);
+  \draw (A)--(B)--(C)--(D)--cycle;
+  \draw (E)--(F)--(G)--(H)--cycle;
+  \draw (A)--(E) (B)--(F) (C)--(G) (D)--(H);
+  \node[left] at (A) {A};
+  \node[below right,inner sep=2.5pt] at (B) {B};
+  \node[right] at (C) {C};
+  \node[above] at (D) {D};
+  \node[left] at (E) {E};
+  \node[below] at (F) {F};
+  \node[right] at (G) {G};
+  \node[below right,inner sep=1.8pt] at (H) {H};
+\end{tikzpicture}
+\end{center}

@@ -1,0 +1,205 @@
+問１　スクロース（\ce{C12H22O11}）をある濃度の塩酸中で加熱すると，以下の①式で表される加水分解反応が進行し，グルコース（\ce{C6H12O6}）とフルクトース（\ce{C6H12O6}）が生成する。
+
+\[
+\underset{\text{（スクロース）}}{\ce{C12H22O11}} + \ce{H2O} \longrightarrow
+\underset{\text{（グルコース）}}{\ce{C6H12O6}} +
+\underset{\text{（フルクトース）}}{\ce{C6H12O6}}
+\quad \cdots\cdots\ \text{①}
+\]
+
+次のスクロースの加水分解実験（\textbf{実験１}および\textbf{実験２}）に関する文を読み，(1)～(4) に答えなさい。ただし，スクロースの加水分解反応は一次反応であるものとする。
+
+\textbf{実験１}：\ \(0.30\,\mathrm{mol/L}\) のスクロース水溶液を用いて，塩酸酸性条件下，異なる３つの温度のもとで加水分解反応を行い，反応の経過に伴って変化するスクロース濃度を測定した。そのときの反応時間〔分〕と反応液中のスクロース濃度〔\(\mathrm{mol/L}\)〕の関係をグラフとして図１に表した。ただし，（ア）～（ウ）における塩酸の濃度は同一であるものとする。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+% grid
+\foreach \x in {0,100,...,600} {
+  \draw[gray!45] ({\x*0.0085},0) -- ({\x*0.0085},3.15);
+  \node[below] at ({\x*0.0085},0) {\x};
+}
+\foreach \y in {0.00,0.05,...,0.35} {
+  \draw[gray!45] (0,{\y*9}) -- (5.1,{\y*9});
+  \node[left] at (0,{\y*9}) {\y};
+}
+\draw (0,0) rectangle (5.1,3.15);
+% curves
+\draw[very thick, domain=0:600, samples=100, smooth] plot ({\x*0.0085},{9*0.30*exp(-0.000442*\x)});
+\draw[very thick, domain=0:600, samples=100, smooth] plot ({\x*0.0085},{9*0.30*exp(-0.00190*\x)});
+\draw[very thick, domain=0:600, samples=100, smooth] plot ({\x*0.0085},{9*0.30*exp(-0.00300*\x)});
+% labels
+\node at (6.1,2.12) {（ア）};
+\draw[->] (5.62,2.10) -- (5.15,2.10);
+\node at (6.1,1.00) {（イ）};
+\draw[->] (5.62,0.98) -- (5.15,0.92);
+\node at (6.1,0.35) {（ウ）};
+\draw[->] (5.62,0.38) -- (5.15,0.53);
+% axis labels
+\node[rotate=90] at (-1.15,1.57) {スクロース濃度};
+\node at (-0.55,3.55) {〔\(\mathrm{mol/L}\)〕};
+\node at (2.35,-0.78) {時間};
+\node at (4.95,-0.78) {〔分〕};
+\node at (2.55,-1.35) {図１};
+\end{tikzpicture}
+\end{center}
+
+\textbf{実験２}：\ \(0.20\,\mathrm{mol/L}\) のスクロース水溶液を用いて，\textbf{実験１}と同一の塩酸酸性条件下，ある温度のもとで加水分解反応を行い，反応の経過に伴って変化するスクロース濃度を測定した。そのときの反応時間〔分〕と反応液中のスクロース濃度〔\(\mathrm{mol/L}\)〕の関係をグラフとして図２に表した。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\foreach \x in {0,100,...,600} {
+  \draw[gray!45] ({\x*0.0085},0) -- ({\x*0.0085},3.0);
+  \node[below] at ({\x*0.0085},0) {\x};
+}
+\foreach \y in {0.00,0.05,...,0.25} {
+  \draw[gray!45] (0,{\y*12}) -- (5.1,{\y*12});
+  \node[left] at (0,{\y*12}) {\y};
+}
+\draw (0,0) rectangle (5.1,3.0);
+\draw[very thick, domain=0:600, samples=100, smooth] plot ({\x*0.0085},{12*0.20*exp(-0.00200*\x)});
+\node[rotate=90] at (-1.15,1.5) {スクロース濃度};
+\node at (-0.55,3.4) {〔\(\mathrm{mol/L}\)〕};
+\node at (2.35,-0.78) {時間};
+\node at (4.95,-0.78) {〔分〕};
+\node at (2.55,-1.35) {図２};
+\end{tikzpicture}
+\end{center}
+
+(1)\ \ 図１のグラフ（ア）～（ウ）のうち，反応温度が最も高いと考えられるのはどれか。a～c から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.5cm}p{4.5cm}p{4.5cm}@{}}
+a\ \ （ア） & b\ \ （イ） & c\ \ （ウ） \\
+\end{tabular}
+\end{center}
+
+(2)\ \ 図１のグラフ（ア）において，反応開始後 400 分における反応液のグルコース濃度〔\(\mathrm{mol/L}\)〕はいくらか。最も近い数値を a～e から選びなさい。ただし，スクロースの加水分解によって生じたグルコースとフルクトースは，いずれも反応液中で他の物質とは反応せず安定に存在するものとする。また，反応前後において水溶液の体積変化は無視できるものとする。
+
+\begin{center}
+\begin{tabular}{@{}p{4.2cm}p{4.2cm}p{4.2cm}@{}}
+a\ \ \(1\times 10^{-3}\) & b\ \ \(5\times 10^{-3}\) & c\ \ \(1\times 10^{-2}\) \\
+d\ \ \(5\times 10^{-2}\) & e\ \ \(1\times 10^{-1}\) & \\
+\end{tabular}
+\end{center}
+
+(3)\ \ 一般に，反応物 A のモル濃度 [A] が，反応時間の経過（\(\Delta t\)）に伴って半分の濃度になったとき，この時間経過のうちに A が減少する平均反応速度 \(\overline{v}_{\frac{1}{2}}\) は，次のように表される。
+
+\[
+\overline{v}_{\frac{1}{2}}=\frac{[\mathrm{A}]}{2\Delta t}
+\]
+
+図１のグラフ（イ）とグラフ（ウ）において，反応開始時のスクロースのモル濃度が半分の濃度に減少するまでの平均分解速度をそれぞれ \(\overline{v}_{\frac{1}{2}(\text{イ})}\) と \(\overline{v}_{\frac{1}{2}(\text{ウ})}\) としたとき，\(\overline{v}_{\frac{1}{2}(\text{ウ})}\) の値は \(\overline{v}_{\frac{1}{2}(\text{イ})}\) の値の何倍になるか。最も近い数値を a～e から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.2cm}p{4.2cm}p{4.2cm}@{}}
+a\ \ 0.29 & b\ \ 0.57 & c\ \ 0.90 \\
+d\ \ 1.1 & e\ \ 1.8 & \\
+\end{tabular}
+\end{center}
+
+(4)\ \ \textbf{実験２}における反応温度は，\textbf{実験１}，図１のグラフ（ア）～（ウ）の反応温度のどれと一致すると考えられるか。a～c から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.5cm}p{4.5cm}p{4.5cm}@{}}
+a\ \ （ア）の反応温度 & b\ \ （イ）の反応温度 & c\ \ （ウ）の反応温度 \\
+\end{tabular}
+\end{center}
+
+問２　\textbf{実験Ⅰ}と\textbf{Ⅱ}に関する文を読み，(1) と (2) に答えなさい。ただし，気体は理想気体としてふるまうものとする。
+
+\textbf{実験Ⅰ}：容積が自由に変えられる真空の密閉容器に圧力 \(1.0\times 10^{5}\,\mathrm{Pa}\)，温度 \(27\,^\circ\mathrm{C}\) のもとで，空気を \(0.63\,\mathrm{L}\) 封入した。この密閉容器を持って M 岳の山頂に移動し，そこで密閉容器内の温度を \(27\,^\circ\mathrm{C}\) に保ちながら放置したところ，容積は \(1.0\,\mathrm{L}\) となった。\\
+\textbf{実験Ⅱ}：\textbf{実験Ⅰ}の後すぐに，M 岳山頂で図３に示したようにビーカーに純水を入れて加熱したところ，\(87\,^\circ\mathrm{C}\) で沸騰した。このとき，純水の中で発生して水面近くまで上昇したある気泡の体積を測定したところ \(3.6\times 10^{-4}\,\mathrm{L}\) であった。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+% Legend
+\draw[->, thick, double, double distance=1.5pt] (-6.1,2.85) -- (-4.9,2.85);
+\node[right] at (-4.8,2.85) {: 大気圧};
+\draw[->, very thick] (-6.1,2.05) -- (-4.9,2.05);
+\node[right] at (-4.8,2.05) {: 蒸気圧};
+% beaker and water
+\fill[cyan!12] (-1.8,0) rectangle (1.8,2.55);
+\draw[thick] (-1.8,0) -- (-1.8,3.35);
+\draw[thick] (1.8,0) -- (1.8,3.35);
+\draw[thick] (-1.8,0) -- (1.8,0);
+\draw[gray!70] (-1.8,2.55) -- (1.8,2.55);
+% arrows at surface
+\foreach \x in {-1.55,-0.85,-0.15,0.55,1.25} {
+  \draw[->, thick, double, double distance=1.3pt] (\x,3.25) -- (\x,2.75);
+  \draw[->, very thick] ({\x+0.35},2.62) -- ({\x+0.35},3.18);
+}
+% bubble
+\draw[thick] (0.3,1.85) circle (0.50);
+\draw[->, very thick] (0.3,2.02) -- (0.3,2.25);
+\draw[->, very thick] (0.3,1.68) -- (0.3,1.45);
+\draw[->, very thick] (0.18,1.85) -- (-0.05,1.85);
+\draw[->, very thick] (0.42,1.85) -- (0.65,1.85);
+\draw[->, thick, double, double distance=1.3pt] (0.3,2.85) -- (0.3,2.48);
+\draw[->, thick, double, double distance=1.3pt] (0.3,0.95) -- (0.3,1.32);
+\draw[->, thick, double, double distance=1.3pt] (-0.45,1.85) -- (-0.08,1.85);
+\draw[->, thick, double, double distance=1.3pt] (1.05,1.85) -- (0.68,1.85);
+% small bubbles
+\draw (1.25,1.25) circle (0.11);
+\draw (1.38,0.95) circle (0.07);
+\draw (1.15,0.65) circle (0.09);
+% pointer and label
+\node[align=center] at (-4.0,1.05) {気泡\\（体積：\(3.6\times 10^{-4}\,\mathrm{L}\)）};
+\draw[->] (-2.25,1.05) -- (-0.05,1.55);
+\node at (0,-1.05) {図３};
+\end{tikzpicture}
+\end{center}
+
+(1)\ \ \textbf{実験Ⅰ}において，M 岳山頂の大気圧〔Pa〕はいくらか。最も近い数値を a～f から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.2cm}p{4.2cm}p{4.2cm}@{}}
+a\ \ \(1.6\times 10^{4}\) & b\ \ \(3.7\times 10^{4}\) & c\ \ \(6.3\times 10^{4}\) \\
+d\ \ \(1.6\times 10^{5}\) & e\ \ \(3.7\times 10^{5}\) & f\ \ \(6.3\times 10^{5}\) \\
+\end{tabular}
+\end{center}
+
+(2)\ \ \textbf{実験Ⅱ}において，体積を測定したある気泡中の水蒸気の物質量〔mol〕はいくらか。最も近い数値を a～f から選びなさい。ただし，気体定数 \(R\) は \(8.3\times 10^{3}\,\mathrm{Pa\cdot L/(K\cdot mol)}\) とする。
+
+\begin{center}
+\begin{tabular}{@{}p{4.2cm}p{4.2cm}p{4.2cm}@{}}
+a\ \ \(3.1\times 10^{-6}\) & b\ \ \(7.6\times 10^{-6}\) & c\ \ \(9.1\times 10^{-6}\) \\
+d\ \ \(3.1\times 10^{-5}\) & e\ \ \(7.6\times 10^{-5}\) & f\ \ \(9.1\times 10^{-5}\) \\
+\end{tabular}
+\end{center}
+
+問３　次の文を読み，(1) と (2) に答えなさい。
+
+同位体のなかには，原子核が不安定で，放射線と呼ばれる粒子や電磁波を自発的に出して壊れ，より安定な原子に変わるものがある。この現象は壊変と呼ばれており，壊変を起こす同位体を放射性同位体という。粒子を放出する代表的な壊変には，\(\alpha\) 壊変と \(\beta\) 壊変がある。\\
+\(\alpha\) 壊変では，陽子２個，中性子２個からなる \ce{^{4}_{2}He} の原子核が放出される（\(\alpha\) 線）。\\
+\(\beta\) 壊変では，原子核の中で中性子１個が陽子１個と電子１個に変換され，陽子は原子核にとどまるが，電子が放出される（\(\beta\) 線）。
+
+(1)\ \ 壊変前の原子の原子番号を \(Z\)，質量数を \(A\) とすると，\(\alpha\) 壊変や \(\beta\) 壊変後の原子の原子番号と質量数を表す数式の組合せとして正しいものを a～f から選びなさい。
+
+\begin{center}
+\begin{tabular}{|c|cc|cc|}
+\hline
+\multicolumn{1}{|c|}{} & \multicolumn{2}{c|}{\(\alpha\) 壊変} & \multicolumn{2}{c|}{\(\beta\) 壊変} \\ \hline
+ & 原子番号 & 質量数 & 原子番号 & 質量数 \\ \hline
+a & \(Z-2\) & \(A-2\) & \(Z-1\) & \(A-1\) \\ \hline
+b & \(Z-2\) & \(A-2\) & \(Z-1\) & \(A\) \\ \hline
+c & \(Z-4\) & \(A-2\) & \(Z\) & \(A-1\) \\ \hline
+d & \(Z-4\) & \(A-2\) & \(Z\) & \(A\) \\ \hline
+e & \(Z-2\) & \(A-4\) & \(Z+1\) & \(A-1\) \\ \hline
+f & \(Z-2\) & \(A-4\) & \(Z+1\) & \(A\) \\ \hline
+\end{tabular}
+\end{center}
+
+(2)\ \ 原子番号 89 のアクチニウムの放射性同位体である \ce{^{225}_{89}Ac} は，\(\alpha\) 壊変を \(X\) 回，\(\beta\) 壊変を \(Y\) 回起こし，最終的に原子番号 81 のタリウムの安定同位体である \ce{^{205}_{81}Tl} に変化する。\(X\) と \(Y\) にあてはまる数値の組合せとして正しいものを a～f から選びなさい。
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+ & \(X\) & \(Y\) \\ \hline
+a & 3 & 2 \\ \hline
+b & 3 & 3 \\ \hline
+c & 4 & 4 \\ \hline
+d & 4 & 3 \\ \hline
+e & 5 & 2 \\ \hline
+f & 5 & 1 \\ \hline
+\end{tabular}
+\end{center}

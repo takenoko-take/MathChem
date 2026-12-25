@@ -1,0 +1,111 @@
+\(a\)，\(b\)は正の実数で\(a > b\)とし，\(\alpha\)は\(\tan\alpha = \dfrac{b}{a}\)を満たす角とする。ただし，\(0 < \alpha < \dfrac{\pi}{4}\)とする。このとき，次の(1)と(2)に答えよ。
+
+\begin{enumerate}[label=(\arabic*), leftmargin=*, align=left, itemsep=0.5em, topsep=0.5em]
+\item 座標平面上に原点\(\mathrm{O}\)を中心とし，半径が\(a\)で中心角は\(\dfrac{\pi}{2}\)より小さい扇形\(\mathrm{BOA}\)がある。ただし，点\(\mathrm{A}\)の座標は\((a, 0)\)であり，点\(\mathrm{B}\)は第1象限にある。この扇形を\(y\)軸方向に\(\dfrac{b}{a}\)倍に縮小した図形を\(\mathrm{COA}\)で表す。ここで点\(\mathrm{C}\)は，点\(\mathrm{B}\)の座標を\((x_0, y_0)\)としたときに座標が\(\left(x_0, \dfrac{b}{a}y_0\right)\)となる点であり，\(\angle\mathrm{COA} = \dfrac{\pi}{4}\)とする。図形\(\mathrm{COA}\)は図1の灰色部分である。
+  \begin{enumerate}[label=(\roman*), leftmargin=*, align=left, itemsep=0.35em, topsep=0.35em]
+  \item 扇形\(\mathrm{BOA}\)の中心角\(\angle\mathrm{BOA}\)を\(\alpha\)を用いて表せ。
+  \item 図形\(\mathrm{COA}\)の面積を\(a\)，\(b\)，\(\alpha\)を用いて表せ。
+  \item 図形\(\mathrm{COA}\)を楕円\(\dfrac{x^2}{b^2} + \dfrac{y^2}{a^2} = 1\)によって2つの図形に分けたとき，原点\(\mathrm{O}\)を含む方の図形の面積を\(m\)，点\(\mathrm{A}\)を含む方の図形の面積を\(n\)とする。\(m\)と\(n\)を\(a\)，\(b\)，\(\alpha\)を用いてそれぞれ表せ。
+  \end{enumerate}
+
+\item 座標平面上で次の不等式の表す4つの領域を考える。
+\[\begin{aligned}
+  \dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} &\leqq 1\text{ の表す領域を } U_0\text{，} & \dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} &\geqq 1\text{ の表す領域を } U_1 \\
+  \dfrac{x^2}{b^2} + \dfrac{y^2}{a^2} &\leqq 1\text{ の表す領域を } V_0\text{，} & \dfrac{x^2}{b^2} + \dfrac{y^2}{a^2} &\geqq 1\text{ の表す領域を } V_1
+\end{aligned}\]
+とする。さらに\(S = U_0 \cap V_0\)，\(T = (U_0 \cap V_1) \cup (U_1 \cap V_0)\)の面積をそれぞれ\(s\)，\(t\)とする。図2において，灰色部分が領域\(S\)，4つの斜線部分が領域\(T\)である。
+  \begin{enumerate}[label=(\roman*), leftmargin=*, align=left, itemsep=0.35em, topsep=0.35em]
+  \item \(s = t\)となるときの\(\alpha\)の値を求めよ。
+  \item \(a\)，\(b\)が\(a^2 + b^2 = 1\)を満たしながら変化するとき，\(S \cup T\)の面積が最大となる\(\alpha\)の値を\(\alpha_0\)とする。\(\alpha = \alpha_0\)のとき，\(s\)と\(t\)の大小を比較せよ。
+  \end{enumerate}
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{c@{\hspace{1.4cm}}c}
+\begin{tikzpicture}[scale=1.0, >=stealth]
+  % b/a = 0.70, a = 2.8, b = 1.96
+  \pgfmathsetmacro{\aa}{2.8}
+  \pgfmathsetmacro{\bb}{1.96}
+  \pgfmathsetmacro{\tC}{atan(\aa/\bb)}
+  \pgfmathsetmacro{\xO}{\aa*cos(\tC)}
+  \pgfmathsetmacro{\yB}{\aa*sin(\tC)}
+  \pgfmathsetmacro{\yC}{\bb*sin(\tC)}
+
+  % Shaded region COA
+  \fill[black!22] (0,0) -- (\aa,0) arc [x radius=\aa, y radius=\bb, start angle=0, end angle=\tC] -- cycle;
+
+  % Quarter circle and quarter ellipse
+  \draw[line width=0.55pt] (0,\aa) arc [radius=\aa, start angle=90, end angle=0];
+  \draw[line width=0.55pt] (0,\bb) arc [x radius=\aa, y radius=\bb, start angle=90, end angle=0];
+
+  % Segments OB, OC, vertical line from x_0 to B
+  \draw[line width=0.55pt] (0,0) -- (\xO,\yB);
+  \draw[line width=0.55pt] (0,0) -- (\xO,\yC);
+  \draw[line width=0.55pt] (\xO,0) -- (\xO,\yB);
+
+  % Angle pi/4 arc and label
+  \draw[line width=0.45pt] (0.48,0) arc [radius=0.48, start angle=0, end angle=45];
+  \node[font=\small] at (0.74,0.26) {\(\frac{\pi}{4}\)};
+
+  % Axes
+  \draw[->, line width=0.55pt] (-0.35,0) -- (\aa+0.55,0);
+  \draw[->, line width=0.55pt] (0,-0.35) -- (0,\aa+0.55);
+
+  % Labels
+  \node[below left] at (0,0) {\(\mathrm{O}\)};
+  \node[below] at (\aa+0.55,0) {\(x\)};
+  \node[left] at (0,\aa+0.55) {\(y\)};
+  \node[left] at (0,\aa) {\(a\)};
+  \node[left] at (0,\bb) {\(b\)};
+  \node[below] at (\aa,0) {\(a\)};
+  \node[above right] at (\aa-0.02,0.02) {\(\mathrm{A}\)};
+  \node[above right] at (\xO-0.02,\yB-0.02) {\(\mathrm{B}\)};
+  \node[right] at (\xO+0.02,\yC+0.05) {\(\mathrm{C}\)};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[scale=1.0, >=stealth]
+  % b/a = 0.70, a = 2.3, b = 1.61
+  \pgfmathsetmacro{\aa}{2.3}
+  \pgfmathsetmacro{\bb}{1.61}
+
+  % Region T = (U_0 \cap V_1) \cup (U_1 \cap V_0): hatch both ellipses, then cover S = U_0 \cap V_0
+  \begin{scope}
+    \clip (0,0) ellipse [x radius=\aa, y radius=\bb];
+    \foreach \t in {-3.8,-3.67,...,3.8} {
+      \draw[line width=0.35pt] (\t-0.9,-2.5) -- (\t+0.9,2.5);
+    }
+  \end{scope}
+  \begin{scope}
+    \clip (0,0) ellipse [x radius=\bb, y radius=\aa];
+    \foreach \t in {-3.8,-3.67,...,3.8} {
+      \draw[line width=0.35pt] (\t-0.9,-2.5) -- (\t+0.9,2.5);
+    }
+  \end{scope}
+
+  % Region S = U_0 \cap V_0 (gray fill covering the intersection)
+  \begin{scope}
+    \clip (0,0) ellipse [x radius=\aa, y radius=\bb];
+    \fill[black!22] (0,0) ellipse [x radius=\bb, y radius=\aa];
+  \end{scope}
+
+  % Ellipse boundaries
+  \draw[line width=0.55pt] (0,0) ellipse [x radius=\aa, y radius=\bb];
+  \draw[line width=0.55pt] (0,0) ellipse [x radius=\bb, y radius=\aa];
+
+  % Axes
+  \draw[->, line width=0.55pt] (-\aa-0.45,0) -- (\aa+0.5,0);
+  \draw[->, line width=0.55pt] (0,-\aa-0.45) -- (0,\aa+0.5);
+
+  % Labels (with tiny white backing on hatched regions for legibility)
+  \node[below left] at (0,0) {\(\mathrm{O}\)};
+  \node[below] at (\aa+0.5,0) {\(x\)};
+  \node[left] at (0,\aa+0.5) {\(y\)};
+  \node[left, inner sep=0.7pt, fill=white] at (-0.07,{0.5*(\aa+\bb)-0.02}) {\(a\)};
+  \node[below left, inner sep=0.8pt] at (-0.05,\bb-0.04) {\(b\)};
+  \node[below left, inner sep=0.8pt] at (\bb-0.04,-0.05) {\(b\)};
+  \node[below, inner sep=0.7pt, fill=white] at ({0.5*(\aa+\bb)},-0.07) {\(a\)};
+\end{tikzpicture}
+\\[6pt]
+図 1 & 図 2
+\end{tabular}
+\end{center}

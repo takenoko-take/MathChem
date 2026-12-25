@@ -1,0 +1,101 @@
+次の文章(I)，(II)を読み，以下の問いに答えよ。必要があれば，次の原子量を用いよ。
+
+$\mathrm{H} = 1.00$，\quad $\mathrm{C} = 12.0$，\quad $\mathrm{O} = 16.0$，\quad $\mathrm{F} = 19.0$
+
+(I) 代表的な単糖であるグルコースは水溶液中で\fbox{\strut a}をもつ環状の異性体と，\fbox{\strut b}をもつ鎖状の異性体が平衡状態で存在する。そのためグルコースの水溶液は\fbox{\strut c}により赤（褐）色沈殿を生じる。二糖である\fbox{\strut d}を希硫酸で加水分解するとグルコースとフルクトースの等量混合物が得られる。この等量混合物を\fbox{\strut e}糖という。\fbox{\strut d}の水溶液は還元性を示さないが，\fbox{\strut e}糖の水溶液は還元性を示す。
+
+デンプンはアミロースとアミロペクチンから構成されている。アミロースは\fbox{\strut f}がグリコシド結合でつながっており，らせん構造をとる。デンプン水溶液に\fbox{\strut g}を加えると青〜紫色を呈する。一方，セルロースは\fbox{\strut h}がグリコシド結合で直鎖状に重合した高分子で，植物の細胞壁や繊維の主成分である。
+
+\begin{description}
+\item[問 1] \fbox{\strut a}〜\fbox{\strut h}にあてはまる最も適切な語句を次の(ア)〜(ソ)から一つずつ選び，その記号を記せ。
+
+\begin{center}
+{\small\begin{tabular}{@{}l@{\hspace{1.2em}}l@{\hspace{1.2em}}l@{}}
+(ア)\ カルボキシ基 & (イ)\ ホルミル基 & (ウ)\ ヘミアセタール構造 \\
+(エ)\ 希硝酸 & (オ)\ フェーリング液 & (カ)\ ヨウ素ヨウ化カリウム水溶液 \\
+(キ)\ ニンヒドリン溶液 & (ク)\ スクロース & (ケ)\ マルトース \\
+(コ)\ ガラクトース & (サ)\ 乳化 & (シ)\ 転化 \\
+(ス)\ けん化 & (セ)\ $\alpha$-グルコース & (ソ)\ $\beta$-グルコース \\
+\end{tabular}}
+\end{center}
+\item[問 2] 次の図はセルロースをくり返し単位を用いて示したものである。(1)，(2)に答えよ。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+% Coordinates of ring atoms
+\coordinate (C4) at (-1.2,0);
+\coordinate (C5) at (-0.6,0.85);
+\coordinate (OR) at (0.5,0.85);
+\coordinate (C1) at (1.1,0);
+\coordinate (C2) at (0.5,-0.85);
+\coordinate (C3) at (-0.6,-0.85);
+\coordinate (OG) at (1.48,0.52);
+
+% Ring bonds
+\draw (C4) -- (C5) -- (OR) -- (C1) -- (C2);
+\draw (C3) -- (C4);
+\draw[line width=1.1pt] (C3) -- (C2);
+
+% Substituent bonds
+\draw (C4) -- (-1.2,0.52);
+\draw (C4) -- (-1.72,-0.38);
+\draw (C5) -- (-0.6,1.32);
+\draw (C5) -- (-0.6,0.38);
+\draw (C3) -- (-0.6,-0.38);
+\draw (C3) -- (-0.6,-1.32);
+\draw (C2) -- (0.5,-0.38);
+\draw (C2) -- (0.5,-1.32);
+\draw (C1) -- (1.1,-0.52);
+\draw (C1) -- (OG) -- (1.88,0.92);
+
+% Square brackets
+\draw (-1.38,-1.75) -- (-1.52,-1.75) -- (-1.52,1.75) -- (-1.38,1.75);
+\draw (1.56,-1.75) -- (1.70,-1.75) -- (1.70,1.75) -- (1.56,1.75);
+\node[anchor=west] at (1.78,-1.75) {$n$};
+
+% Ring atom labels (white-filled)
+\node[fill=white,inner sep=1.2pt] at (C4) {C};
+\node[fill=white,inner sep=1.2pt] at (C5) {C};
+\node[fill=white,inner sep=1.2pt] at (OR) {O};
+\node[fill=white,inner sep=1.2pt] at (C1) {C};
+\node[fill=white,inner sep=1.2pt] at (C2) {C};
+\node[fill=white,inner sep=1.2pt] at (C3) {C};
+\node[fill=white,inner sep=1.2pt] at (OG) {O};
+
+% Substituent labels
+\node[fill=white,inner sep=1pt] at (-1.2,0.68) {H};
+\node[fill=white,inner sep=1pt] at (-0.6,1.52) {\ce{CH2OH}};
+\node[fill=white,inner sep=1pt] at (-0.6,0.22) {H};
+\node[fill=white,inner sep=1pt] at (-0.6,-0.20) {OH};
+\node[fill=white,inner sep=1pt] at (-0.6,-1.50) {H};
+\node[fill=white,inner sep=1pt] at (0.5,-0.20) {H};
+\node[fill=white,inner sep=1pt] at (0.5,-1.50) {OH};
+\node[fill=white,inner sep=1pt] at (1.1,-0.68) {H};
+\end{tikzpicture}
+\end{center}
+\begin{description}
+\item[(1)] セルロースのくり返し単位の式量を求め，小数第1位まで記せ。
+\item[(2)] 平均分子量が$2.00 \times 10^{5}$のセルロースの平均重合度を有効数字3桁で求めよ。なお，このセルロースの平均分子量は十分に大きく，末端構造は考慮しなくてよい。
+\end{description}
+\item[問 3] アセテートはセルロースを原料に作られる。セルロースに比べてアセテートは成形しやすい。この理由を，セルロースとアセテートの官能基の違いを述べたうえで100字以内で説明せよ。
+\end{description}
+
+(II) 合成高分子化合物は，その用途や性質の違いから，合成繊維，合成樹脂，合成\fbox{\strut i}に分類される。合成繊維とは，合成高分子化合物を紡糸したものであり，合成樹脂とは，熱や圧力を加えることで目的の形に成形できるものをいう。また，合成\fbox{\strut i}は，室温で大きく伸び縮みし，柔らかくよく弾む性質（弾性）をもつ合成高分子化合物である。
+
+合成繊維または合成樹脂として用いられるポリエチレンテレフタラートやナイロン66は，\fbox{\strut j}重合反応によって合成される。ポリエチレンテレフタラートのように\fbox{\strut k}結合をくり返しもつ高分子をポリ\fbox{\strut k}といい，ナイロン66のようにアミド結合をくり返しもつ高分子をポリアミドという。
+
+合成樹脂として用いられるポリメタクリル酸メチルやポリスチレンは，それぞれの単量体中に重合反応に関わる官能基として\fbox{\strut l}基を1つもち，\fbox{\strut m}重合反応によって合成される。${}_{\text{(i)}}$\underline{2種類以上の}\allowbreak \underline{単量体を混合}\allowbreak \underline{して重合する}\allowbreak \underline{ことで得られ}\allowbreak \underline{る重合体を共}\allowbreak \underline{重合体とよぶ。}共重合体は，それぞれの単量体のみからなる重合体とは異なる性質を示す。
+
+合成\fbox{\strut i}の多くは，分子内の炭素鎖に\fbox{\strut n}結合をくり返しもち，高い弾性を示す。これらの合成\fbox{\strut i}は，硫黄を加えて加熱し，${}_{\text{(ii)}}$\underline{架橋構造}を形成させることで，より高い弾性を示す。
+
+\begin{description}
+\item[問 4] \fbox{\strut i}〜\fbox{\strut n}にあてはまる最も適切な語句を記せ。
+\item[問 5] 下線部(i)に関連して，次の問いに答えよ。
+
+テトラフルオロエチレン（分子量100）とエチレン（分子量28）の共重合体を元素分析したところ，テトラフルオロエチレン由来の構成単位とエチレン由来の構成単位がモル比$1.0:1.0$で含まれていることがわかった。この共重合体におけるフッ素の含有量を$\%$（質量百分率）で有効数字2桁で求めよ。なお，この共重合体の平均分子量は十分に大きく，末端構造は考慮しなくてよい。
+\item[問 6] 下線部(ii)に関連して，次の問いに答えよ。
+
+架橋構造をもつアクリル酸のナトリウム塩からなる重合体は，高い吸水性を示す。その理由を，次の3つの用語をすべて使って，100字以内で説明せよ。
+
+用語：立体網目構造・電離・浸透圧
+\end{description}

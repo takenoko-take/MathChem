@@ -1,0 +1,176 @@
+次の文章を読み，各問に答えよ。ただし，数値は有効数字2桁で解答せよ。
+
+水分子のみを透過する半透膜を中央部に取りつけた，内径が等しく左右対称な円筒のU字管（断面積を \(2.00\,\mathrm{cm^2}\) とする）を用いて，\underline{浸透圧の}\allowbreak\underline{実験Ⅰと}\allowbreak\underline{Ⅱ}を行った。
+
+　また，セロハン袋を半透膜として用いて，\underline{コロイド}\allowbreak\underline{の透析の}\allowbreak\underline{実験Ⅲ}を行った。
+
+\medskip
+\noindent\hangindent=3.6em\hangafter=1\makebox[3.6em][l]{実験Ⅰ}U字管の左側に \(0.200\,\mathrm{mol/L}\) の非電解質Xの水溶液を，右側に同体積の質量パーセント濃度 \(5.00\,\%\) のスクロース \ce{C12H22O11} 水溶液をそれぞれ注ぎ，浸透が止まるまで放置した。次に，別のU字管を用意し，左側に \(0.200\,\mathrm{mol/L}\) のXの水溶液を，右側に同体積の \(0.100\,\mathrm{mol/L}\) の塩化マグネシウム水溶液をそれぞれ注ぎ，浸透が止まるまで放置した。
+
+\medskip
+\noindent\hangindent=3.6em\hangafter=1\makebox[3.6em][l]{実験Ⅱ}U字管の左側に \(100\,\mathrm{mL}\) の純水を，右側に非電解質Y \(0.385\,\mathrm{g}\) を純水に完全に溶かして \(100\,\mathrm{mL}\) とした水溶液をそれぞれ注ぎ，直後に栓をして気体の出入りを遮断した（図1(a)）。このとき，U字管の左右の液面の高さは等しく，栓から液面までの距離は \(30.0\,\mathrm{cm}\) であり，空気相の圧力はともに \(1.01\times 10^{5}\,\mathrm{Pa}\) であった。その後，十分な時間放置すると，左右の液面差が \(20.0\,\mathrm{cm}\) で一定となり，この液面差に相当するYの水溶液の浸透圧は \(7.70\times 10^{4}\,\mathrm{Pa}\) であることが分かった（図1(b)）。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % ===== (a) =====
+  \begin{scope}[shift={(0,0)}]
+    \node[font=\small] at (-0.65, 3.35) {(a)};
+
+    % Liquids (left pure water light gray, right Y solution darker gray)
+    \fill[black!12]
+      (0, 1.65) -- (0, 1.05)
+      arc[start angle=180, end angle=270, radius=1.05]
+      -- (1.05, 0.25)
+      arc[start angle=270, end angle=180, radius=0.80]
+      -- (0.25, 1.65) -- cycle;
+    \fill[black!35]
+      (1.05, 0.25)
+      arc[start angle=270, end angle=360, radius=0.80]
+      -- (1.85, 1.65) -- (2.10, 1.65) -- (2.10, 1.05)
+      arc[start angle=360, end angle=270, radius=1.05]
+      -- cycle;
+
+    % U-tube outer & inner walls
+    \draw[line width=0.6pt]
+      (0, 3.35) -- (0, 1.05)
+      arc[start angle=180, end angle=360, radius=1.05]
+      -- (2.10, 3.35);
+    \draw[line width=0.6pt]
+      (0.25, 3.35) -- (0.25, 1.05)
+      arc[start angle=180, end angle=360, radius=0.80]
+      -- (1.85, 3.35);
+
+    % Semi-permeable membrane (bottom center) with manual hatching
+    \fill[white] (1.01, 0.0) rectangle (1.09, 0.25);
+    \draw[line width=0.5pt] (1.01, 0.0) rectangle (1.09, 0.25);
+    \draw[line width=0.4pt] (1.01, 0.05) -- (1.09, 0.13);
+    \draw[line width=0.4pt] (1.01, 0.13) -- (1.09, 0.21);
+    \draw[line width=0.4pt] (1.01, 0.20) -- (1.06, 0.25);
+
+    % Stoppers
+    \fill[black!55] (-0.04, 3.12) rectangle (0.29, 3.45);
+    \fill[black!55] (1.81, 3.12) rectangle (2.14, 3.45);
+
+    % Guide lines for 30.0 cm
+    \draw[line width=0.45pt] (-0.30, 3.12) -- (2.40, 3.12);
+    \draw[line width=0.45pt] (-0.30, 1.65) -- (2.40, 1.65);
+
+    % Double arrow for 30.0 cm
+    \draw[->, line width=0.55pt] (1.05, 2.58) -- (1.05, 3.10);
+    \draw[->, line width=0.55pt] (1.05, 2.18) -- (1.05, 1.67);
+    \node[font=\small] at (1.05, 2.38) {\(30.0\,\mathrm{cm}\)};
+
+    % Annotations
+    \draw[line width=0.45pt] (0.78, 3.28) -- (0.125, 3.28);
+    \fill (0.125, 3.28) circle (0.045);
+    \draw[line width=0.45pt] (1.32, 3.28) -- (1.975, 3.28);
+    \fill (1.975, 3.28) circle (0.045);
+    \node[font=\small] at (1.05, 3.28) {栓};
+
+    \node[font=\small, anchor=east] at (-0.34, 1.65) {液面};
+
+    \draw[line width=0.45pt] (-0.52, 0.90) -- (0.12, 1.15);
+    \fill (0.12, 1.15) circle (0.045);
+    \node[font=\small, anchor=east] at (-0.54, 0.90) {純水};
+
+    \draw[line width=0.45pt] (2.52, 0.45) -- (1.92, 0.72);
+    \fill (1.92, 0.72) circle (0.045);
+    \node[font=\small, anchor=west] at (2.54, 0.45) {Yの水溶液};
+
+    \node[font=\small, anchor=north] at (1.05, -0.08) {半透膜};
+    \node[font=\small, anchor=north west] at (2.05, -0.04) {U字管の断面積：\(2.00\,\mathrm{cm^2}\)};
+  \end{scope}
+
+  % ===== Transition arrow =====
+  \draw[->, line width=1.6pt] (3.15, 1.65) -- (4.35, 1.65);
+  \node[font=\small, anchor=south] at (3.75, 1.72) {放置};
+
+  % ===== (b) =====
+  \begin{scope}[shift={(5.3,0)}]
+    \node[font=\small] at (-0.55, 3.35) {(b)};
+
+    % Liquids: left lower (1.28), right higher (2.02)
+    \fill[black!12]
+      (0, 1.28) -- (0, 1.05)
+      arc[start angle=180, end angle=270, radius=1.05]
+      -- (1.05, 0.25)
+      arc[start angle=270, end angle=180, radius=0.80]
+      -- (0.25, 1.28) -- cycle;
+    \fill[black!35]
+      (1.05, 0.25)
+      arc[start angle=270, end angle=360, radius=0.80]
+      -- (1.85, 2.02) -- (2.10, 2.02) -- (2.10, 1.05)
+      arc[start angle=360, end angle=270, radius=1.05]
+      -- cycle;
+
+    % U-tube walls
+    \draw[line width=0.6pt]
+      (0, 3.35) -- (0, 1.05)
+      arc[start angle=180, end angle=360, radius=1.05]
+      -- (2.10, 3.35);
+    \draw[line width=0.6pt]
+      (0.25, 3.35) -- (0.25, 1.05)
+      arc[start angle=180, end angle=360, radius=0.80]
+      -- (1.85, 3.35);
+
+    % Semi-permeable membrane
+    \fill[white] (1.01, 0.0) rectangle (1.09, 0.25);
+    \draw[line width=0.5pt] (1.01, 0.0) rectangle (1.09, 0.25);
+    \draw[line width=0.4pt] (1.01, 0.05) -- (1.09, 0.13);
+    \draw[line width=0.4pt] (1.01, 0.13) -- (1.09, 0.21);
+    \draw[line width=0.4pt] (1.01, 0.20) -- (1.06, 0.25);
+
+    % Stoppers
+    \fill[black!55] (-0.04, 3.12) rectangle (0.29, 3.45);
+    \fill[black!55] (1.81, 3.12) rectangle (2.14, 3.45);
+
+    % Guide lines for 20.0 cm difference
+    \draw[line width=0.45pt] (-0.30, 1.28) -- (2.40, 1.28);
+    \draw[line width=0.45pt] (-0.30, 2.02) -- (2.40, 2.02);
+
+    % Double arrow for 20.0 cm
+    \draw[->, line width=0.55pt] (1.05, 1.82) -- (1.05, 2.00);
+    \draw[->, line width=0.55pt] (1.05, 1.48) -- (1.05, 1.30);
+    \node[font=\small] at (1.05, 1.65) {\(20.0\,\mathrm{cm}\)};
+
+    % Air phase labels
+    \draw[line width=0.45pt] (-0.42, 2.40) -- (0.125, 2.60);
+    \fill (0.125, 2.60) circle (0.045);
+    \node[font=\small, anchor=east] at (-0.44, 2.40) {空気A};
+
+    \draw[line width=0.45pt] (2.52, 2.40) -- (1.975, 2.60);
+    \fill (1.975, 2.60) circle (0.045);
+    \node[font=\small, anchor=west] at (2.54, 2.40) {空気B};
+  \end{scope}
+\end{tikzpicture}
+
+\vspace{2pt}
+{\small 図1　実験Ⅱで行った浸透圧の実験}
+\end{center}
+
+\noindent\hangindent=3.6em\hangafter=1\makebox[3.6em][l]{実験Ⅲ}\(0.900\,\mathrm{mol/L}\) の塩化鉄(Ⅲ) \ce{FeCl3} 水溶液 \(10.0\,\mathrm{mL}\) を沸騰水に加えたところ，赤褐色の透明な\raisebox{-0.55ex}{\scriptsize (i)}\underline{コロイド}\allowbreak\underline{溶液Z}が得られ，これを \(27\,{}^\circ\mathrm{C}\) まで放冷すると体積が \(100\,\mathrm{mL}\) となった。次に，Zをすべてセロハン袋に入れて封をし，これを \(900\,\mathrm{mL}\) の純水の入ったビーカーに完全に浸して透析を行った。すると，ビーカー内の純水に塩化物イオンが溶け込み，\raisebox{-0.55ex}{\scriptsize (ii)}\underline{袋内外の}\allowbreak\underline{塩化物イ}\allowbreak\underline{オンの濃}\allowbreak\underline{度が一定}\allowbreak\underline{となった}。そこで，ビーカー内の溶液を新しい純水 \(900\,\mathrm{mL}\) に入れ替え，この操作を繰り返してZの精製を行った。
+
+\medskip
+実験Ⅰ～Ⅲは，ことわりのない限り，実験は \(27\,{}^\circ\mathrm{C}\) で行い，水溶液や純水の密度は \(1.00\,\mathrm{g/cm^3}\) とする。電解質の電離度は \(1.00\) とし，水溶液の浸透圧はファントホッフの法則に従う。また，水溶液へ空気は溶解せず，水の蒸発や凝縮は無視する。
+
+\medskip
+\noindent\hangindent=2.6em\hangafter=1\makebox[2.6em][l]{問1}実験Ⅰにおいて，非電解質Xの水溶液の液面に比べ，スクロース水溶液および塩化マグネシウム水溶液の水面の位置は，それぞれどのように変化したか。a）\underline{高くなった}，b）\underline{低くなった}，c）\underline{変わらなかった}　のいずれかを選べ。ただし，スクロースは非電解質とし，塩化マグネシウムは完全に電離している。また，Xはスクロースおよび塩化マグネシウムと反応しない。
+
+\medskip
+\noindent\hangindent=2.6em\hangafter=1\makebox[2.6em][l]{問2}実験Ⅱの図1(b)の状態において，左側の空気Aおよび右側の空気Bの圧力はそれぞれ何 \(\mathrm{Pa}\) か。
+
+\medskip
+\noindent\hangindent=2.6em\hangafter=1\makebox[2.6em][l]{問3}実験ⅡのYの分子量を求めよ。
+
+\medskip
+\noindent\hangindent=2.6em\hangafter=1\makebox[2.6em][l]{問4}実験Ⅲの下線部(i)に含まれるコロイド粒子1個には，平均して何個の鉄原子が含まれているか。ただし，コロイド溶液Zの浸透圧は \(2.493\times 10^{2}\,\mathrm{Pa}\) とし，浸透圧に寄与する物質はコロイド粒子のみとする。また，鉄原子はコロイド粒子の生成にすべて使われ，その生成によって溶液の体積は変わらず，実験途中でのコロイド粒子の損失はない。
+
+\medskip
+\noindent\hangindent=2.6em\hangafter=1\makebox[2.6em][l]{問5}実験Ⅲの下線部(ii)の塩化物イオンの濃度を \(1.00\times 10^{-4}\,\mathrm{mol/L}\) 以下にするには，純水に浸す操作を最低何回行えば良いか。1回目に浸した操作も含めて，その回数を次のa）～k）から1つ選べ。ただし，コロイド溶液Zにはコロイド粒子として水酸化鉄のみが生成し，Z内の塩化物イオンはすべて電離している。また，浸透圧によるセロハン袋の体積膨張はなく，袋中の溶液の体積は常に \(100\,\mathrm{mL}\) とする。
+
+\smallskip
+\hspace*{2.6em}\begin{tabular}{@{}*{5}{p{2.2cm}}@{}}
+a）1 & b）2 & c）3 & d）4 & e）5 \\[2pt]
+f）6 & g）7 & h）8 & i）9 & j）10 \\[2pt]
+k）11以上 & & & &
+\end{tabular}

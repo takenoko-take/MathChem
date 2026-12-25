@@ -1,0 +1,71 @@
+次の文章を読み，下の問いに答えよ。構造式は次の例および下の構造E～Gを参考にして記せ。（配点25\%）
+
+\begin{center}
+（例）\quad
+\setchemfig{atom sep=15pt}
+\chemfig{H_3C-C~C-*6(=-=(-C(-[2]Cl)(-[6]H)-CH_2-C(-[6]CH_2-CH_2Cl)=CH_2)-=-)}
+\end{center}
+
+有機化合物は主として炭素と水素から構成された化合物である。炭素原子は何個でもつながって鎖状や環状の分子になれること，酸素や窒素，塩素や臭素など他の多くの元素の原子とも結合できること，単結合だけでなく二重結合や三重結合を容易に形成することなどの特徴を合わせもっている。このため分子を形づくる上での多様性が高く，構造異性体の数は分子に含まれる原子の数が増えると膨大な数になる。
+
+化合物Aと化合物Bはいずれも分子式 \ce{C3H6} の炭化水素であり，互いに構造異性体の関係にある。化合物Aと化合物Bはいずれも室温で臭素と反応し，化合物Aからは化合物Cが，また化合物Bからは化合物Dが生成する。化合物Cと化合物Dの分子式はいずれも \ce{C3H6Br2} である。化合物Cは不斉炭素原子をもつが化合物Dは不斉炭素原子をもたない。
+
+ベンゼンは分子式 \ce{C6H6} の炭化水素であり，1825年にファラデーによって発見された。芳香族性とよばれる特異な性質を示すことで注目されたが，その分子構造は長いあいだ解明されなかった。ベンゼンは比較的小さな分子ではあるが，(a)\underline{共有結合を}\allowbreak \underline{表す線（価}\allowbreak \underline{標）が水素}\allowbreak \underline{からは1本}\allowbreak \underline{，炭素から}\allowbreak \underline{は4本出て}\allowbreak \underline{いるような}\allowbreak \underline{構造に限定}\allowbreak \underline{しても，分}\allowbreak \underline{子式}\allowbreak \underline{\ce{C6H6}}\allowbreak \underline{で表される}\allowbreak \underline{構造異性体}\allowbreak \underline{が200種}\allowbreak \underline{類以上も考}\allowbreak \underline{えられるか}\allowbreak \underline{らである}。可能な \ce{C6H6} の分子構造の例を下の図に示す。構造Eはデュワーが1867年に提案したもので，二つの二重結合と二つの環をもつ構造である。また三角柱型の構造Fはラーデンブルクによって1869年に提案された。構造Eや構造Fは正しいベンゼンの構造ではなかったが，ベンゼンの構造異性体として有機化学者たちの興味を集め，それぞれ1963年と1973年に実際の化合物として合成され，性質が調べられた。これら二つの化合物の炭素原子間の結合角は一般的な安定分子における結合角よりかなり小さく，この歪みのため不安定である。この二つの化合物は加熱により異性体であるベンゼンに変化するが，これは歪んだ炭素原子間の単結合が切れるためである。
+
+\begin{center}
+\begin{tabular}{ccc}
+\begin{tikzpicture}[x=.85cm,y=.85cm,every node/.style={inner sep=1pt}]
+\foreach \x in {-1,0,1} {
+  \node (t\x) at (\x,.5) {\ce{C}};
+  \node (b\x) at (\x,-.5) {\ce{C}};
+  \draw (t\x) -- ++({.42*\x},.52) node[above] {\ce{H}};
+  \draw (b\x) -- ++({.42*\x},-.52) node[below] {\ce{H}};
+}
+\draw (t-1) -- (t0) -- (t1) (b-1) -- (b0) -- (b1) (t0) -- (b0);
+\draw[double] (t-1) -- (b-1) (t1) -- (b1);
+\end{tikzpicture}
+&
+\begin{tikzpicture}[x=.85cm,y=.85cm,every node/.style={inner sep=1pt}]
+\node (tl) at (-.9,.65) {\ce{HC}};
+\node (tr) at (.9,.65) {\ce{CH}};
+\node (tc) at (0,.02) {\ce{CH}};
+\node (bl) at (-.9,-.58) {\ce{HC}};
+\node (br) at (.9,-.58) {\ce{CH}};
+\node (bc) at (0,-1.25) {\ce{CH}};
+\draw (tl) -- (tr) -- (tc) -- cycle (bl) -- (br) -- (bc) -- cycle;
+\draw (tl) -- (bl) (tr) -- (br) (tc) -- (bc);
+\end{tikzpicture}
+&
+\begin{tikzpicture}[x=.85cm,y=.85cm,every node/.style={inner sep=1pt}]
+\foreach \a in {30,90,150,210,270,330} {
+  \node (c\a) at (\a:.89) {\ce{C}};
+  \node (h\a) at (\a:1.58) {\ce{H}};
+  \draw (c\a) -- (h\a);
+}
+\draw (c30) -- (c330) (c90) -- (c150) (c210) -- (c270);
+\draw[double] (c30) -- (c90) (c150) -- (c210) (c270) -- (c330);
+\end{tikzpicture}
+\\
+構造E & 構造F & 構造G
+\end{tabular}
+\end{center}
+
+これら二つの他にもいくつかの構造が提案されていたが，ケクレによって1865年に提案された構造Gが現在認められているものに近い。この構造Gは，6個の炭素原子が一つの環をつくり，それぞれの炭素原子に1個の水素原子が結合し，炭素原子間には単結合と二重結合が交互に配列したものである。しかし，構造Gには3個の二重結合があるにもかかわらず，(b)\underline{実際のベン}\allowbreak \underline{ゼンは，二}\allowbreak \underline{重結合をも}\allowbreak \underline{つ化合物に}\allowbreak \underline{特有のハロ}\allowbreak \underline{ゲンとの付}\allowbreak \underline{加反応を起}\allowbreak \underline{こしにくい}。(c)\underline{また，ベン}\allowbreak \underline{ゼンは触媒}\allowbreak \underline{存在下では}\allowbreak \underline{ハロゲンと}\allowbreak \underline{付加反応と}\allowbreak \underline{は違った様}\allowbreak \underline{式での反応}\allowbreak \underline{を起こす}。これらの問題は完全には解明されずに残されたままだった。
+
+後になって実際のベンゼンの炭素原子間結合には単結合と二重結合の区別がなく，6個の結合はすべて同じ長さであることがわかった。このため，(d)\underline{ベンゼ}\allowbreak \underline{ンの}\allowbreak \underline{臭素に}\allowbreak \underline{よる}\allowbreak \underline{二置換}\allowbreak \underline{体，}\allowbreak \underline{すなわ}\allowbreak \underline{ちベ}\allowbreak \underline{ンゼン}\allowbreak \underline{の2}\allowbreak \underline{個の水}\allowbreak \underline{素原}\allowbreak \underline{子をそ}\allowbreak \underline{れぞ}\allowbreak \underline{れ臭素}\allowbreak \underline{原子}\allowbreak \underline{で置き}\allowbreak \underline{換え}\allowbreak \underline{た化合}\allowbreak \underline{物（}\allowbreak \underline{分子式}\allowbreak \underline{\ce{C6H4Br2}}\allowbreak \underline{）はオ}\allowbreak \underline{ルト}\allowbreak \underline{，メタ}\allowbreak \underline{，パ}\allowbreak \underline{ラの3}\allowbreak \underline{種類}\allowbreak \underline{しかな}\allowbreak \underline{い}。(e)\underline{また，}\allowbreak \underline{ナフ}\allowbreak \underline{タレン}\allowbreak \underline{の臭}\allowbreak \underline{素によ}\allowbreak \underline{る一}\allowbreak \underline{置換体}\allowbreak \underline{（分}\allowbreak \underline{子式}\allowbreak \underline{\ce{C10H7Br}}\allowbreak \underline{）は2}\allowbreak \underline{種類}\allowbreak \underline{である}。
+
+\noindent 問1　化合物A～Dの構造式を記せ。
+
+\noindent 問2　下線部(a)に示した条件に合う分子式 \ce{C6H6} の構造異性体のうち，構造E～G以外のものを4種類考えて，その構造式を記せ。ただし，その構造式の化合物が実際に存在するかどうかは考えなくてよい。
+
+\noindent 問3　下線部(b)に関して，ベンゼンは紫外線照射下では塩素と反応して，化合物Hを生じる。化合物Hは以前は農薬として使用されていた。その構造式を記せ。ただし，立体異性体については考えなくてよい。
+
+\noindent 問4　下線部(c)で述べられているように，触媒があるとベンゼンと塩素は付加反応とは違った様式で反応する。その反応様式の名称と必要な触媒の物質名を記せ。また，その反応を構造式を用いた化学反応式で記せ。
+
+\noindent 問5　下線部(d)をふまえて，ベンゼンの臭素による三置換体（分子式 \ce{C6H3Br3}）すべての構造式を記せ。
+
+\noindent 問6　下線部(e)について，次の(1)および(2)に答えよ。
+
+(1)　ナフタレンの臭素による一置換体2種類の構造式を記せ。
+
+(2)　ナフタレンの臭素による二置換体（分子式 \ce{C10H6Br2}）は全部で何種類あるか。その数を記せ。

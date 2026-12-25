@@ -1,0 +1,60 @@
+次の文章を読み，設問(1)～(5)に答えよ。
+
+窒素は生物に必須の元素の一つである。空気中の窒素は窒素原子同士が強く化学結合しているため，直接アミンなどの含窒素化合物に転換することは困難である。そのため，人工肥料や医薬品等の合成に利用するときには，\raisebox{-0.55ex}{\scriptsize ①}\underline{窒素}を一度\raisebox{-0.55ex}{\scriptsize ②}\underline{アンモ}\allowbreak\underline{ニア}に転換している。工業的には，鉄系触媒を用いて\raisebox{-0.55ex}{\scriptsize ③}\underline{アン}\allowbreak\underline{モニアは}\allowbreak\underline{窒素と水}\allowbreak\underline{素から合}\allowbreak\underline{成される。}この化学反応のエネルギー変化は下図のように表される。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Axes
+  \draw[->, line width=0.6pt] (0,0) -- (0,4.5);
+  \draw[->, line width=0.6pt] (0,0) -- (11.8,0);
+  \node[anchor=east, inner sep=4pt] at (-0.12, 2.25) {\shortstack[c]{エ\\ネ\\ル\\ギ\\\rule{0.6pt}{0.75em}}};
+  \node[anchor=north, inner sep=4pt] at (5.9, -0.10) {反応の進行度};
+
+  % Energy curve: reactant plateau -> peak -> product plateau
+  \draw[line width=0.7pt]
+    (0.3, 2.05) -- (3.8, 2.05)
+    .. controls (5.1, 2.05) and (5.6, 4.15) .. (6.9, 4.15)
+    .. controls (8.2, 4.15) and (8.7, 0.95) .. (10.0, 0.95)
+    -- (11.6, 0.95);
+
+  % Reactant baseline extending right
+  \draw[line width=0.5pt] (3.8, 2.05) -- (9.4, 2.05);
+
+  % Activation energy arrow: split around label
+  \draw[->, line width=0.55pt] (6.9, 3.28) -- (6.9, 4.12);
+  \draw[->, line width=0.55pt] (6.9, 2.74) -- (6.9, 2.08);
+  \node[font=\small, anchor=center, fill=white, inner sep=1.5pt] at (6.85, 3.01) {（　A　）エネルギー};
+
+  % Reaction heat arrow: split around label
+  \draw[->, line width=0.55pt] (6.9, 1.74) -- (6.9, 2.02);
+  \draw[->, line width=0.55pt] (6.9, 1.24) -- (6.9, 0.98);
+  \node[font=\small, anchor=center] at (6.70, 1.49) {（　B　）熱，$Q$};
+
+  % Labels below plateaus (reactant anchored left to avoid overlapping arrow/axis)
+  \node[font=\small, anchor=north west, inner sep=3pt] at (0.32, 1.98) {\ce{N2}（気）＋（　C　）\ce{H2}（気）};
+  \node[font=\small, anchor=north, inner sep=3pt] at (10.55, 0.89) {（　D　）\ce{NH3}（気）};
+\end{tikzpicture}
+
+\vspace{2pt}
+{\small 図．アンモニア合成反応におけるエネルギー変化}
+\end{center}
+
+この反応は，分子の総数が減少する反応であり，かつ（　ア　）熱反応である。したがって，アンモニアの収率を高くするためには，（　イ　）の原理に基づくと，圧力を（　ウ　）くし，温度を（　エ　）くすればよい。
+
+アンモニアは水に溶解すると，（　オ　）性を示す。少量のアンモニア水を硫酸銅(Ⅱ)水溶液に加えると，\raisebox{-0.55ex}{\scriptsize ④}\underline{青白色}\allowbreak\underline{の沈殿}が生じる。さらに，アンモニア水を多量に加えると\raisebox{-0.55ex}{\scriptsize ⑤}\underline{沈殿は再}\allowbreak\underline{び溶解す}\allowbreak\underline{る}。
+
+\medskip
+\begin{enumerate}[label=(\arabic*), leftmargin=2.2em, itemsep=4pt]
+  \item 下線部①と②の分子の電子式を示せ。
+  \item 文章中の（　ア　）～（　オ　）にあてはまる適切な語句を答えよ。
+  \item 下線部③について以下の問(a)～(e)に答えよ。
+  \begin{enumerate}[label=(\alph*), leftmargin=2.0em, itemsep=3pt]
+    \item 図中の（　A　），（　B　）にあてはまる適切な語句，（　C　），（　D　）にあてはまる適切な数字を答えよ。
+    \item \ce{H}\text{―}\ce{H}，\ce{N}\text{―}\ce{H}の結合エネルギーをそれぞれ \(436\,\mathrm{kJ/mol}\)，\(391\,\mathrm{kJ/mol}\) とする。また，窒素 \(1\,\mathrm{mol}\) あたりの \(Q\) を \(92\,\mathrm{kJ}\) とする。このとき，ヘスの法則を用いて窒素分子の結合エネルギーを計算せよ。計算過程も記すこと。
+    \item 図中のアンモニア合成反応について考える。窒素，水素，アンモニアの分圧をそれぞれ \(p_{\mathrm{N_2}}〔\mathrm{Pa}〕\)，\(p_{\mathrm{H_2}}〔\mathrm{Pa}〕\)，\(p_{\mathrm{NH_3}}〔\mathrm{Pa}〕\) とするとき，アンモニア生成の圧平衡定数 \(K_{\mathrm{p}}\) を表す式を示せ。単位も記すこと。
+    \item 反応容器の容積と温度を一定に保ちながら，窒素 \(11.5\,\mathrm{mol}\) と水素 \(8.5\,\mathrm{mol}\) を反応させた。平衡状態に達した時の圧力は反応開始時の圧力の \(0.75\) 倍になった。このときの窒素の分圧は水素の分圧の何倍になるか計算せよ。有効数字2桁で答えよ。ただし，窒素，水素，アンモニアはすべて理想気体としてふるまうものとする。計算過程も記すこと。
+    \item 上記(d)の条件で温度を \(330\,{}^\circ\mathrm{C}\) として平衡に達するまで放置したところ，反応容器中の水素の分圧は \(1.0\times 10^{6}\,\mathrm{Pa}\) となった。このときのアンモニア生成の圧平衡定数 \(K_{\mathrm{p}}\) の値を計算せよ。有効数字2桁で答えよ。計算過程，単位も記すこと。
+  \end{enumerate}
+  \item 下線部④の沈殿が生じる変化を，イオン反応式で示せ。
+  \item 下線部⑤の変化を，イオン反応式で示せ。
+\end{enumerate}

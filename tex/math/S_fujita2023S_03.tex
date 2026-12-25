@@ -1,0 +1,40 @@
+\noindent\begin{minipage}[t]{0.72\linewidth}
+点 \(\mathrm{A}\)，\(\mathrm{B}\)，\(\mathrm{C}\)，\(\mathrm{T}\) が線で結ばれた図 \(1\) のような経路がある。この経路上を点 \(\mathrm{P}\) が \(1\) 秒ごとに以下のような確率で動く。
+
+{\lineskiplimit=3pt\lineskip=4.5pt
+\begin{itemize}[label={},leftmargin=1.5em,itemsep=4pt,topsep=5pt,parsep=0pt]
+\item 点 \(\mathrm{A}\) から点 \(\mathrm{B}\)，\(\mathrm{C}\)，\(\mathrm{T}\) に動く確率はそれぞれ \(\dfrac{1}{3}\) である。
+\item 点 \(\mathrm{T}\) から点 \(\mathrm{A}\) に動く確率は \(\dfrac{1}{3}\)，点 \(\mathrm{T}\) から右向きに出て反時計回りに動いて点 \(\mathrm{T}\) に戻る確率は \(\dfrac{1}{3}\)，左向きに出て時計回りに動いて点 \(\mathrm{T}\) に戻る確率は \(\dfrac{1}{3}\) である。
+\item 点 \(\mathrm{B}\) から点 \(\mathrm{A}\) に動く確率，点 \(\mathrm{C}\) から点 \(\mathrm{A}\) に動く確率はどちらも \(1\) である。
+\end{itemize}
+}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.25\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[line width=0.9pt]
+  \draw (-1.35,0) -- (1.35,0);
+  \draw (0,0) -- (0,1.0);
+  \draw (0,1.52) circle[radius=0.52];
+  \fill (-1.35,0) circle[radius=1.4pt];
+  \fill (0,0) circle[radius=1.4pt];
+  \fill (1.35,0) circle[radius=1.4pt];
+  \fill (0,1.0) circle[radius=1.4pt];
+  \node[anchor=north, inner sep=3pt] at (-1.35,0) {\(\mathrm{B}\)};
+  \node[anchor=north, inner sep=3pt] at (0,0) {\(\mathrm{A}\)};
+  \node[anchor=north, inner sep=3pt] at (1.35,0) {\(\mathrm{C}\)};
+  \node[anchor=north west, inner sep=2.5pt] at (0.02,0.98) {\(\mathrm{T}\)};
+  \node[anchor=north, inner sep=2pt] at (0,-0.45) {図 \(1\)};
+\end{tikzpicture}
+\end{minipage}
+
+\medskip
+最初，点 \(\mathrm{P}\) が点 \(\mathrm{A}\) にあるとする。\(n\) 秒後に点 \(\mathrm{P}\) が点 \(\mathrm{A}\)，\(\mathrm{B}\)，\(\mathrm{C}\)，\(\mathrm{T}\) にある確率をそれぞれ \(a_n\)，\(b_n\)，\(c_n\)，\(t_n\) とするとき，次の問いに答えよ。ただし \(n\) は正の整数とする。
+
+\medskip
+\begin{enumerate}[label={(\arabic*)},leftmargin=2.2em,itemsep=6pt,topsep=4pt,parsep=2pt]
+\item \(a_1\)，\(a_2\)，\(a_3\)，\(a_4\) を求めよ。
+\item \(a_{n+1}\) を \(b_n\)，\(c_n\)，\(t_n\) を用いて表せ。
+\item \(a_n\)，\(a_{n+1}\)，\(a_{n+2}\) の間の関係式を求めよ。
+\item \(n \to \infty\) における \(a_n\) の極限値を求めよ。
+\end{enumerate}

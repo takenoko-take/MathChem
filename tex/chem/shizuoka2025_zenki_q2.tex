@@ -1,0 +1,168 @@
+次の二人の会話文を読み，下の問いに答えよ。なお，会話文中で出てくる A〜H，P〜U はすべて気体分子を想定しているものとする。また，化学反応により発生する熱（または吸収される熱）は，反応に関わる物質の温度に影響を与えないものとする。（配点 $25\,\%$）
+
+化学部部員の知也さんは，部長の未沙さんと化学反応とエネルギーの関係について話をしています。
+
+\medskip
+
+\noindent 知也：加熱した濃硫酸にエタノールを加えて脱水反応を起こした場合のように，温度によって生成物が変わることがあるらしいんですが，どうしてこんなことが起こるんですか？
+
+\noindent 未沙：その反応自体については詳しいことは知らないけれど，化学反応とエネルギーの関係を使うと，温度によって生成物が変わることがある，ということは大まかには理解できるわよ。少し長くなるけどやってみる？
+
+\noindent 知也：お願いします。
+
+\noindent 未沙：いきなり二つの反応を同時に考えるのは大変だから，まずは一つの反応だけを考えることにするね。仮に $\mathrm{A} + \mathrm{B} \longrightarrow \mathrm{C} + \mathrm{D}$ という反応があって，図1のようなエネルギーの関係があったとしましょう。この図の真ん中の部分は何を表しているのかな？
+
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.85, font=\footnotesize]
+  % Outer axes
+  \draw[->, thick] (0,0) -- (0,5.2);
+  \node[rotate=90, above] at (0,4.2) {エネルギー};
+  \draw[->, thick] (3.0,0.15) -- (7.6,0.15);
+  \node[below] at (5.3,0.1) {反応の進行度（反応経路）};
+
+  % Left Maxwell-Boltzmann box (baseline at y=2.7)
+  \draw (0.8,2.7) rectangle (3.0,5.0);
+  \node[rotate=90, above, font=\scriptsize] at (0.8,3.85) {分子の運動エネルギー};
+  \node[below left, font=\tiny] at (0.8,2.7) {0};
+  \node[below, font=\scriptsize] at (1.9,2.7) {分子の数の割合};
+  % Left MB curve
+  \draw[thick] plot[smooth] coordinates {(0.8,2.7) (1.6,2.85) (2.0,3.0) (1.7,3.3) (1.2,3.7) (0.95,4.1) (0.85,4.5) (0.81,5.0)};
+  % Hatching above y=3.85 inside curve
+  \begin{scope}
+    \clip plot[smooth] coordinates {(0.8,2.7) (1.6,2.85) (2.0,3.0) (1.7,3.3) (1.2,3.7) (0.95,4.1) (0.85,4.5) (0.81,5.0)} -- (0.8,5.0) -- cycle;
+    \clip (0.8,3.85) rectangle (3.0,5.0);
+    \foreach \y in {3.8,3.95,...,5.0} {
+      \draw[thin] (0.75,\y) -- (1.3,\y+0.4);
+    }
+  \end{scope}
+
+  % Right Maxwell-Boltzmann box (baseline at y=0.5)
+  \draw (8.0,0.5) rectangle (10.2,4.9);
+  \node[rotate=90, above, font=\scriptsize] at (8.0,2.7) {分子の運動エネルギー};
+  \node[below left, font=\tiny] at (8.0,0.5) {0};
+  \node[below, font=\scriptsize] at (9.1,0.5) {分子の数の割合};
+  % Right MB curve
+  \draw[thick] plot[smooth] coordinates {(8.0,0.5) (8.8,0.65) (9.2,0.8) (8.9,1.1) (8.4,1.5) (8.15,2.0) (8.05,2.6) (8.01,3.5)};
+
+  % Reaction coordinate curve
+  \draw[thick] plot[smooth] coordinates {(3.4,2.7) (4.2,2.7) (4.7,3.2) (5.2,3.85) (5.6,3.1) (6.0,1.2) (6.5,0.5) (7.4,0.5)};
+  \draw[dashed] (3.0,2.7) -- (3.4,2.7);
+  \draw[dashed] (7.4,0.5) -- (8.0,0.5);
+  \draw[dashed] (0.8,3.85) -- (8.5,3.85);
+  \draw[dashed] (4.2,2.7) -- (6.3,2.7);
+  \draw[dashed] (4.7,0.5) -- (6.5,0.5);
+
+  % Labels
+  \node[above, font=\scriptsize] at (3.7,2.7) {$\mathrm{A+B}$};
+  \node[above, font=\scriptsize] at (6.9,0.5) {$\mathrm{C+D}$};
+  \node[above] at (5.5,3.9) {\fbox{\strut (ア)}\ 状態};
+
+  % Arrows for (イ) and (ウ)
+  \draw[<->] (6.0,2.7) -- (6.0,3.85);
+  \node[right, fill=white, inner sep=1pt] at (6.05,3.28) {\fbox{\strut (イ)}};
+  \draw[<->] (5.0,0.5) -- (5.0,2.7);
+  \node[fill=white, inner sep=1pt] at (5.0,1.6) {\fbox{\strut (ウ)}};
+\end{tikzpicture}
+
+図1\quad $\mathrm{A} + \mathrm{B} \longrightarrow \mathrm{C} + \mathrm{D}$ の反応の進行とエネルギー変化
+\end{center}
+
+\noindent 知也：これは，「分子を構成する原子間の結合の組み換えが起こる際のエネルギー変化」を表した模式図ですね。この場合，反応が進むとエネルギーが下がるので \fbox{\strut (エ)} 反応になります。ところで，図1の両側にあるグラフは何を表しているんですか？
+
+\noindent 未沙：実際の分子は熱運動をしているので，その分の運動エネルギーを，真ん中の図と同じ縦軸のスケールで表したものよ。ただ，一つ一つの分子がもっている運動エネルギーの大きさはそれぞれ異なっているので，「特定のエネルギーをもっている分子の数が全分子数に占める割合」を曲線で示しているのよ。ところで，この反応を起こすことができる分子は，大まかにいうと図1の左上の斜線の部分にないといけないんだけど，その理由はわかる？
+
+\noindent 知也：反応が起きるためには分子同士が \fbox{\strut (オ)} する必要がありますが，\fbox{\strut (イ)} より大きな運動エネルギーをもっていないと \fbox{\strut (オ)} しても \fbox{\strut (ア)} 状態に達することができないからですね。
+
+\noindent 未沙：この反応は温度を大きく下げると起こらないことは，どのように説明できる？
+
+\noindent 知也：\textsubscript{(a)}\underline{（図1に書き}\allowbreak \underline{込みながら）}\allowbreak \underline{温度が大きく}\allowbreak \underline{下がると，}\allowbreak \underline{分子の運動}\allowbreak \underline{エネルギーと}\allowbreak \underline{分子の数の割合}\allowbreak \underline{の関係を示す}\allowbreak \underline{曲線はこのように}\allowbreak \underline{なる}ので，反応できる分子がほとんど無くなるからです。
+
+\noindent 未沙：その通り。では，次に $\mathrm{E} + \mathrm{F} \longrightarrow \mathrm{G} + \mathrm{H}$ という別の反応を考えてみましょうか。これが図2のようなエネルギーの関係があったとすると，図1の場合とはどこが違うかな？
+
+\begin{center}
+\begin{tikzpicture}[>=stealth, scale=0.85, font=\footnotesize]
+  % Outer axes
+  \draw[->, thick] (0,0) -- (0,3.8);
+  \node[rotate=90, above] at (0,2.9) {エネルギー};
+  \draw[->, thick] (3.0,0.15) -- (7.6,0.15);
+  \node[below] at (5.3,0.1) {反応の進行度（反応経路）};
+
+  % Left MB box (baseline at y=0.85)
+  \draw (0.8,0.85) rectangle (3.0,3.6);
+  \node[rotate=90, above, font=\scriptsize] at (0.8,2.2) {分子の運動エネルギー};
+  \node[below left, font=\tiny] at (0.8,0.85) {0};
+  \node[below, font=\scriptsize] at (1.9,0.85) {分子の数の割合};
+  \draw[thick] plot[smooth] coordinates {(0.8,0.85) (1.6,1.0) (2.0,1.15) (1.7,1.45) (1.2,1.85) (0.95,2.3) (0.85,2.8) (0.81,3.6)};
+
+  % Right MB box (baseline at y=0.55)
+  \draw (8.0,0.55) rectangle (10.2,3.3);
+  \node[rotate=90, above, font=\scriptsize] at (8.0,1.9) {分子の運動エネルギー};
+  \node[below left, font=\tiny] at (8.0,0.55) {0};
+  \node[below, font=\scriptsize] at (9.1,0.55) {分子の数の割合};
+  \draw[thick] plot[smooth] coordinates {(8.0,0.55) (8.8,0.7) (9.2,0.85) (8.9,1.15) (8.4,1.55) (8.15,2.0) (8.05,2.5) (8.01,3.3)};
+
+  % Reaction coordinate curve
+  \draw[thick] plot[smooth] coordinates {(3.4,0.85) (4.2,0.85) (4.7,1.25) (5.3,2.0) (5.8,1.25) (6.3,0.55) (7.4,0.55)};
+  \draw[dashed] (3.0,0.85) -- (3.4,0.85);
+  \draw[dashed] (7.4,0.55) -- (8.0,0.55);
+
+  % Labels
+  \node[above, font=\scriptsize] at (3.7,0.85) {$\mathrm{E+F}$};
+  \node[above, font=\scriptsize] at (6.9,0.55) {$\mathrm{G+H}$};
+\end{tikzpicture}
+
+図2\quad $\mathrm{E} + \mathrm{F} \longrightarrow \mathrm{G} + \mathrm{H}$ の反応の進行とエネルギー変化
+\end{center}
+
+\noindent 知也：えっと，今度は \fbox{\strut (ウ)} の絶対値が小さいから，あまり \fbox{\strut (エ)} しませんね。\textsubscript{(b)}\underline{図1の場合と}\allowbreak \underline{同じように，}\allowbreak \underline{「反応を起こす}\allowbreak \underline{ことができる}\allowbreak \underline{分子」と}\allowbreak \underline{\fbox{\strut (イ)}}\allowbreak \underline{の関係に注目して}\allowbreak \underline{考えてみると…，}\allowbreak \underline{これって逆方向にも}\allowbreak \underline{反応が進む}\allowbreak \underline{\fbox{\strut (カ)}}\allowbreak \underline{反応になり}\allowbreak \underline{ませんか？}
+
+\noindent 未沙：よく気付いたわね。本当は「乱雑さ」というものの影響などを考えないといけないけど，それが無視できる場合には \fbox{\strut (ウ)} の絶対値が小さい反応は \fbox{\strut (カ)} 反応になる可能性が高いのよ。さて，ここまでのところは頭のなかで整理できたかな？
+
+\noindent 知也：大丈夫です！
+
+\noindent 未沙：それでは，いよいよ二つの反応 $\mathrm{P} + \mathrm{Q} \longrightarrow \mathrm{R} + \mathrm{S}$（反応1）と $\mathrm{P} + \mathrm{Q} \longrightarrow \mathrm{T} + \mathrm{U}$（反応2）が競合している場合を考えてみましょうか。高温側で反応1が優勢，低温側で反応2が優勢だとすると，どんなエネルギーの模式図が描けるかな？
+
+\noindent 知也：\textsubscript{(c)}\underline{高温にならないと}\allowbreak \underline{反応1が}\allowbreak \underline{起こらないことを}\allowbreak \underline{考えると，}\allowbreak \underline{\fbox{\strut (イ)}}\allowbreak \underline{については}\allowbreak \underline{反応1のほうが}\allowbreak \underline{反応2より値が}\allowbreak \underline{\fbox{\strut (キ)}}\allowbreak \underline{なりそうですね。}その場合，十分に低い温度から昇温していくと，まず低温側で優勢な反応2だけが起こりますが，さらに昇温すると反応1も起こるようになります。あれ，でも反応2も起こったままなので，生成物は反応1と2の混合物となってしまいますよ？
+
+\noindent 未沙：そこで，\fbox{\strut (ウ)} についても考えてみると…。
+
+\noindent 知也：そうか，\textsubscript{(d)}\underline{反応2のほうが}\allowbreak \underline{\fbox{\strut (カ)}}\allowbreak \underline{反応になるように}\allowbreak \underline{曲線を書けば}\allowbreak \underline{いいんですね。}そうすれば，\textsubscript{(e)}\underline{高温側では}\allowbreak \underline{反応2は相変わらず}\allowbreak \underline{起こっていますが，}\allowbreak \underline{ルシャトリエの}\allowbreak \underline{原理の影響で}\allowbreak \underline{見かけ上反応1に}\allowbreak \underline{切り替わった}\allowbreak \underline{ように見える}というわけですね。なるほど…。ちなみに，最初に言ったエタノールの脱水反応もこんなふうになっているのですか？
+
+\noindent 未沙：さっきも話した通り，実際の化学反応について考える場合は「乱雑さ」などの影響をきちんと調べないといけないので，ここで話したような単純な話にはなってないでしょうね。それでも，温度によって実際に反応が切り替わっているので，低温側で優勢な反応は \fbox{\strut (カ)} 反応となっているだろう，とは思うけどね。低温側では何が生成するのか，教科書でちょっと確認してみてくれる？
+
+\noindent 知也：えっと，低温側で生成するのはジエチルエーテルですね…。確かに，\textsubscript{(f)}\underline{この反応の}\allowbreak \underline{\fbox{\strut (ウ)}}\allowbreak \underline{を結合エネルギーの}\allowbreak \underline{総和を使って}\allowbreak \underline{考えてみると，}\allowbreak \underline{具体的な}\allowbreak \underline{数値計算を}\allowbreak \underline{しなくても}\allowbreak \underline{\fbox{\strut (ウ)}}\allowbreak \underline{の絶対値は}\allowbreak \underline{小さくなりそう}ですものね。
+
+\medskip
+
+\noindent 問1\quad 文章および図中の空欄 \fbox{\strut (ア)} 〜 \fbox{\strut (キ)} に最も適切な語句を記せ。なお，\fbox{\strut (ア)} 〜 \fbox{\strut (ウ)} は一般的な概念を表し，図1の反応にのみ対応するものではない。また，\fbox{\strut (キ)} には「大きく」または「小さく」のいずれかを記せ。
+
+\medskip
+
+\noindent 問2\quad 一般的に，ある化学反応に対して適切な触媒を「使う場合」と「使わない場合」で異なるものを，次の(あ)〜(か)からすべて選び，記号で答えよ。なお，触媒の有無以外の条件はすべて同一とする。また，\fbox{\strut (ア)} 〜 \fbox{\strut (ウ)} に入る語句は問1と同じものである。
+
+\begin{center}
+\begin{tabular}{lll}
+(あ)\ \fbox{\strut (ア)} 状態の構造 & (い)\ \fbox{\strut (イ)} の値 & (う)\ \fbox{\strut (ウ)} の値 \\
+(え)\ 反応経路 & (お)\ 反応速度 & (か)\ 平衡定数
+\end{tabular}
+\end{center}
+
+\medskip
+
+\noindent 問3\quad 下線部(a)に関して，知也さんは図1の「分子の運動エネルギーと分子の数の割合」の部分に大きく温度を下げた場合の曲線を書き込んだ。その曲線の概形を，解答欄の図に書き加えよ。
+
+\medskip
+
+\noindent 問4\quad 下線部(b)に関して，知也さんは図2のどのような点に注目して，この反応が \fbox{\strut (カ)} 反応になると推定したのか。簡潔に記せ。
+
+\medskip
+
+\noindent 問5\quad 下線部(c)と(d)の内容を組み合わせて，反応1と2が競合した場合のエネルギー変化の模式図を，図1と図2から推定して記せ。この際，中央から右に進むと反応1が，左に進むと反応2がそれぞれ進行するとせよ。なお，反応1および2以外の反応は起こらないものとする。また，分子の運動エネルギーと分子数の割合の関係のグラフは不要である。
+
+\medskip
+
+\noindent 問6\quad 下線部(e)において，高温側で反応1だけが目立つ理由を，「ルシャトリエの原理」という言葉を用いて簡潔に説明せよ。なお，反応1および2以外の反応は起こらないものとする。
+
+\medskip
+
+\noindent 問7\quad 下線部(f)に関して，化学反応式から考えると，具体的な結合エネルギーの値がわからなくても \fbox{\strut (ウ)} の絶対値が小さくなると推定できる理由を簡潔に記せ。なお，\fbox{\strut (ウ)} に入る語句は問1と同じものである。

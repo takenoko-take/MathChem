@@ -1,0 +1,175 @@
+問1〜問8に答えなさい。
+
+\medskip
+\noindent 問1\quad 物質a〜eのうち，常温・常圧で液体であり，水と任意の割合で混じり合うものを1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad 塩化水素 & b\quad ベンゼン & c\quad アセトン \\[4pt]
+d\quad ヨウ素 & e\quad 水銀 & \\
+\end{tabular}
+
+\medskip
+\noindent 問2\quad 気体a〜eのうち，無色で刺激臭があり，下方置換により捕集できるものを1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad 一酸化炭素 & b\quad 二酸化炭素 & c\quad アンモニア \\[4pt]
+d\quad 二酸化窒素 & e\quad 二酸化硫黄 & \\
+\end{tabular}
+
+\medskip
+\noindent 問3\quad 水分子に関する記述a〜eのうち，\textbf{誤っているもの}を1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}l@{\quad}p{0.9\linewidth}@{}}
+a & 共有電子対を2組もつ。 \\[3pt]
+b & 分子の形は折れ線形である。 \\[3pt]
+c & 水分子を構成する酸素原子はわずかに負の電荷，水素原子はわずかに正の電荷を帯びている。 \\[3pt]
+d & 水分子全体としては極性をもたない。 \\[3pt]
+e & 水分子を構成する酸素原子と水素イオンが配位結合すると，オキソニウムイオンが生じる。 \\
+\end{tabular}
+
+\medskip
+\noindent 問4\quad 図は，典型元素の原子ア〜オの電子配置の模式図である。ア〜オに関する記述a〜eのうち，正しいものを1つ選びなさい。ただし，中心の丸（\tikz[baseline=-0.6ex]\draw[fill=gray!35, line width=0.5pt] (0,0) circle (0.14);）は原子核を，その外側の同心円は電子殻を，電子殻上の黒丸（\tikz[baseline=-0.6ex]\fill (0,0) circle (0.11);）は電子をそれぞれ表すものとする。
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Row 1: ア, イ, ウ
+% ア (2, 2)
+\begin{scope}[shift={(0,0)}]
+  \draw[fill=gray!35, line width=0.6pt] (0,0) circle (0.55);
+  \draw[line width=0.5pt] (0,0) circle (1.05);
+  \draw[line width=0.5pt] (0,0) circle (1.55);
+  \foreach \a in {0,180} { \fill (\a:1.05) circle (0.18); }
+  \foreach \a in {0,180} { \fill (\a:1.55) circle (0.18); }
+  \node at (0,-2.6) {ア};
+\end{scope}
+% イ (2, 4)
+\begin{scope}[shift={(5.0,0)}]
+  \draw[fill=gray!35, line width=0.6pt] (0,0) circle (0.55);
+  \draw[line width=0.5pt] (0,0) circle (1.05);
+  \draw[line width=0.5pt] (0,0) circle (1.55);
+  \foreach \a in {0,180} { \fill (\a:1.05) circle (0.18); }
+  \foreach \a in {0,90,180,270} { \fill (\a:1.55) circle (0.18); }
+  \node at (0,-2.6) {イ};
+\end{scope}
+% ウ (2, 8, 1)
+\begin{scope}[shift={(10.0,0)}]
+  \draw[fill=gray!35, line width=0.6pt] (0,0) circle (0.55);
+  \draw[line width=0.5pt] (0,0) circle (1.05);
+  \draw[line width=0.5pt] (0,0) circle (1.55);
+  \draw[line width=0.5pt] (0,0) circle (2.05);
+  \foreach \a in {0,180} { \fill (\a:1.05) circle (0.18); }
+  \foreach \a in {0,45,90,135,180,225,270,315} { \fill (\a:1.55) circle (0.18); }
+  \fill (180:2.05) circle (0.18);
+  \node at (0,-2.6) {ウ};
+\end{scope}
+% Row 2: エ, オ
+% エ (2, 8, 4)
+\begin{scope}[shift={(2.5,-5.5)}]
+  \draw[fill=gray!35, line width=0.6pt] (0,0) circle (0.55);
+  \draw[line width=0.5pt] (0,0) circle (1.05);
+  \draw[line width=0.5pt] (0,0) circle (1.55);
+  \draw[line width=0.5pt] (0,0) circle (2.05);
+  \foreach \a in {0,180} { \fill (\a:1.05) circle (0.18); }
+  \foreach \a in {0,45,90,135,180,225,270,315} { \fill (\a:1.55) circle (0.18); }
+  \foreach \a in {0,90,180,270} { \fill (\a:2.05) circle (0.18); }
+  \node at (0,-2.6) {エ};
+\end{scope}
+% オ (2, 8, 7)
+\begin{scope}[shift={(7.5,-5.5)}]
+  \draw[fill=gray!35, line width=0.6pt] (0,0) circle (0.55);
+  \draw[line width=0.5pt] (0,0) circle (1.05);
+  \draw[line width=0.5pt] (0,0) circle (1.55);
+  \draw[line width=0.5pt] (0,0) circle (2.05);
+  \foreach \a in {0,180} { \fill (\a:1.05) circle (0.18); }
+  \foreach \a in {0,45,90,135,180,225,270,315} { \fill (\a:1.55) circle (0.18); }
+  \foreach \a in {0,45,90,180,225,270,315} { \fill (\a:2.05) circle (0.18); }
+  \node at (0,-2.6) {オ};
+\end{scope}
+\node at (5.0,-9.0) {図};
+\end{tikzpicture}
+\end{center}
+
+\noindent\begin{tabular}{@{}l@{\quad}p{0.9\linewidth}@{}}
+a & アとイは第3周期の元素の原子である。 \\[3pt]
+b & ウは一価の陰イオンになりやすい。 \\[3pt]
+c & イとエは同族元素の原子である。 \\[3pt]
+d & フッ化物イオン \ce{F-} の電子配置は，オの電子配置と同じである。 \\[3pt]
+e & アとオはいずれも貴ガス（希ガス）元素の原子である。 \\
+\end{tabular}
+
+\medskip
+\noindent 問5\quad アルミニウムに関する記述a〜eのうち，正しいものを1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}l@{\quad}p{0.9\linewidth}@{}}
+a & 単体を濃硝酸に加えると，二酸化窒素を発生して溶ける。 \\[3pt]
+b & 単体を空気中に放置すると，表面に酸化アルミニウム \ce{Al2O3} の被膜を生じるため，酸化が内部まで進行しにくい。 \\[3pt]
+c & 単体に水酸化ナトリウム水溶液を加えても不動態を形成するため溶けない。 \\[3pt]
+d & アルミニウムイオンを含む水溶液に少量のアンモニア水を加えると白色沈殿を生じるが，その沈殿は過剰量のアンモニア水を加えると溶ける。 \\[3pt]
+e & 酸化アルミニウム \ce{Al2O3} に過剰量の水酸化ナトリウム水溶液を加えると，ゲル状沈殿を生じる。 \\
+\end{tabular}
+
+\medskip
+\noindent 問6\quad 実験室で使用する化学物質の取り扱いに関する記述a〜eのうち，下線部が\textbf{誤っているもの}を1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}l@{\quad}p{0.9\linewidth}@{}}
+a & ナトリウムは空気中の酸素や水と反応するため，\underline{エタノール}\allowbreak\underline{中に}\allowbreak\underline{保存する}。 \\[3pt]
+b & 水酸化ナトリウム水溶液を誤って皮膚に付着させたときは，ただちに\underline{多量の}\allowbreak\underline{水で}\allowbreak\underline{洗う}。 \\[3pt]
+c & 濃硫酸から希硫酸をつくるときは，\underline{水に}\allowbreak\underline{濃硫酸を}\allowbreak\underline{少しずつ}\allowbreak\underline{加える}。 \\[3pt]
+d & 濃硝酸は光で分解しやすいため，\underline{褐色びんに}\allowbreak\underline{入れて}\allowbreak\underline{保存する}。 \\[3pt]
+e & 硫化水素は有毒な気体なので，\underline{ドラフト内で}\allowbreak\underline{扱う}。 \\
+\end{tabular}
+
+\medskip
+\noindent 問7\quad 反応式a〜eのうち，下線部の原子が還元されるものを1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}l@{\quad}l@{}}
+a & \(\mathrm{2K\underline{Br} + Cl_2 \longrightarrow 2KCl + Br_2}\) \\[4pt]
+b & \(\mathrm{CuO + \underline{H}_2 \longrightarrow Cu + H_2O}\) \\[4pt]
+c & \(\mathrm{\underline{Mg} + 2H_2O \longrightarrow Mg(OH)_2 + H_2}\) \\[4pt]
+d & \(\mathrm{(CH_3COO)_2Pb + \underline{Zn} \longrightarrow (CH_3COO)_2Zn + Pb}\) \\[4pt]
+e & \(\mathrm{\underline{Mn}O_2 + 4HCl \longrightarrow MnCl_2 + 2H_2O + Cl_2}\) \\
+\end{tabular}
+
+\medskip
+\noindent 問8\quad 物質ア〜ウは，炭素C，硫黄S，ケイ素Siの酸化物のいずれかである。次の記述 $\mathrm{I}$〜$\mathrm{III}$ を読み，ア〜ウの組合せとして最も適切なものをa〜hから1つ選びなさい。
+
+\medskip
+\noindent\hangindent=2em\hangafter=1
+$\mathrm{I}$\quad アは常温・常圧で気体であり，水に溶けにくい。強い還元性を示し，高温で金属酸化物を還元するのに用いられる。
+
+\noindent\hangindent=2em\hangafter=1
+$\mathrm{II}$\quad イは常温・常圧で気体であり，水に溶けて酸性を示し，還元剤としても酸化剤としてもはたらく。
+
+\noindent\hangindent=2em\hangafter=1
+$\mathrm{III}$\quad ウは常温・常圧で固体であり，共有結合結晶を形成し，塩酸などには溶けないが，フッ化水素酸とは反応して溶ける。
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{c|c|c|c|}
+\cline{2-4}
+ & ア & イ & ウ \\
+\hline
+\multicolumn{1}{|c|}{a} & \ce{SO2} & \ce{CO} & \ce{SiO2} \\
+\hline
+\multicolumn{1}{|c|}{b} & \ce{SO2} & \ce{CO2} & \ce{SiO2} \\
+\hline
+\multicolumn{1}{|c|}{c} & \ce{SiO2} & \ce{CO} & \ce{SO2} \\
+\hline
+\multicolumn{1}{|c|}{d} & \ce{SiO2} & \ce{CO2} & \ce{SO2} \\
+\hline
+\multicolumn{1}{|c|}{e} & \ce{CO} & \ce{SO2} & \ce{SiO2} \\
+\hline
+\multicolumn{1}{|c|}{f} & \ce{CO} & \ce{SiO2} & \ce{SO2} \\
+\hline
+\multicolumn{1}{|c|}{g} & \ce{CO2} & \ce{SO2} & \ce{SiO2} \\
+\hline
+\multicolumn{1}{|c|}{h} & \ce{CO2} & \ce{SiO2} & \ce{SO2} \\
+\hline
+\end{tabular}
+\end{center}

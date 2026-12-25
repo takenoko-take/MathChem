@@ -1,0 +1,58 @@
+次の文章を読み，設問(1)～(6)に答えよ。必要に応じて，\(\sqrt{1.84}=1.4\)を用いよ。
+
+　アンモニア \ce{NH3} は化学肥料の原料として重要な化学物質である。20世紀初頭に，ドイツのハーバーとボッシュらは，高温・高圧条件下で酸化鉄を主成分とする固体触媒を用いると，窒素 \ce{N2} と水素 \ce{H2} から \ce{NH3} を効率良く合成できることを発見した。①\underline{\ce{N2} と \ce{H2}}\allowbreak \underline{は固体触媒}\allowbreak \underline{の表面に吸}\allowbreak \underline{着されて反}\allowbreak \underline{応を起こし}\allowbreak \underline{やすい状態}\allowbreak \underline{になり，反}\allowbreak \underline{応してでき}\allowbreak \underline{た}\allowbreak \underline{\ce{NH3}}\allowbreak \underline{は固体触媒}\allowbreak \underline{表面から離}\allowbreak \underline{れる}。②\underline{\(1\,\mathrm{mol}\)}\allowbreak \underline{の気体の窒}\allowbreak \underline{素がすべて}\allowbreak \underline{気体の水素}\allowbreak \underline{と反応する}\allowbreak \underline{と，気体の}\allowbreak \underline{\ce{NH3}}\allowbreak \underline{が生成し}\allowbreak \underline{\(92\,\mathrm{kJ}\)}\allowbreak \underline{の熱が発生}\allowbreak \underline{する}。この反応は分子の総数が（　ア　）する反応である。したがって，（　イ　）の原理に基づくと，反応温度を（　ウ　）くするほど，あるいは圧力を（　エ　）くするほど，\ce{NH3} の生成率を高めるのに有利となる。
+
+　\ce{NH3} は水に溶けると，その一部は水と反応し電離して次のような平衡状態となる。
+\[\ce{NH3 + H2O <=> NH4+ + OH-}\]
+\(25\,^\circ\mathrm{C}\)における \ce{NH3} の電離定数 \(K_{\mathrm b}\) を \(2.3\times10^{-5}\,\mathrm{mol/L}\) とする。ここで，未知濃度のアンモニア水\(80\,\mathrm{mL}\)を，ビュレットを用いて\(0.16\,\mathrm{mol/L}\)塩酸（\ce{HCl}水溶液）で滴定した。得られた混合水溶液のpHを測定したところ，③\underline{図2に示す}\allowbreak \underline{滴定曲線が}\allowbreak \underline{得られた}。
+\begin{center}
+\begin{tikzpicture}[x=.09cm,y=.44cm,font=\small]
+\draw[step=1,dotted,xstep=5] (0,0) grid (80,14);
+\draw (0,0) rectangle (80,14);
+\foreach \x in {0,10,...,80}{\draw (\x,0) node[below]{\x}--++(0,.6) (\x,14)--++(0,-.6);}
+\foreach \y in {0,2,...,14}{\draw (0,\y) node[left]{\y}--++(3,0) (80,\y)--++(-3,0);}
+\node[below] at (40,-1){滴下した塩酸の量〔mL〕};
+\node[rotate=90] at (-9,7){pH};
+\draw (0,11)..controls (0,10) and (8,9.65)..(20,9.25)..controls (39,8.4) and (39,8.2)..(40,5.6)..controls (41,2.8) and (40,2.8)..(45,2.2)..controls (50,1.7) and (70,1.5)..(80,1.4);
+\foreach \x/\y/\a in {0/11/A,20/9.25/B,40/5.6/C}{\draw[fill=white] (\x,\y) circle[radius=3pt] node[above right]{\a};}
+\draw[fill=white] (80,1.4) circle[radius=3pt] node[above left]{D};
+\end{tikzpicture}\par
+
+図2　測定した滴定曲線
+\end{center}
+グラフのB点付近では，\ce{NH3} と塩化アンモニウム \ce{NH4Cl} の濃度がほぼ等しい混合水溶液となり（　オ　）作用を示すため，塩酸を滴下しても水溶液のpHは大きく変化しなかった。一方，④\underline{グラフのC}\allowbreak \underline{点は滴定の}\allowbreak \underline{中和点とな}\allowbreak \underline{り}，その前後でpHは大きく変化した。⑤\underline{グラフのD}\allowbreak \underline{点は強い酸}\allowbreak \underline{性を示した}。
+
+(1)　空欄（　ア　）～（　オ　）にあてはまる適切な語句を答えよ。
+
+(2)　下線部①の \ce{NH3} を合成する反応について，以下の問い(a)～(c)に答えよ。
+
+(a)　図3は，触媒がないときの \ce{NH3} 生成の反応経路とエネルギーの変化を示す。図中の（　あ　）にあてはまる適切な語句を答えよ。
+\begin{center}
+\begin{tikzpicture}[font=\small]
+\draw[->] (0,0)--(0,5) node[midway,above,sloped]{エネルギー};
+\draw[->] (0,0)--(11,0) node[midway,below]{反応の進行度};
+\draw (0,1.9)--(1.9,1.9) node[midway,below]{反応物} (7.2,.9)--(11,.9) node[pos=.7,below]{生成物};
+\draw (1.3,1.9)..controls (3,1.9) and (3.6,3.9)..(4.9,3.9)..controls (6.3,3.9) and (6.8,1.2)..(8.6,.9);
+\draw[dashed] (1.9,1.9)--(6.4,1.9);
+\draw[<->] (4.9,1.9)--node[fill=white,inner sep=1pt]{（　あ　）エネルギー}(4.9,3.9);
+\draw (6.5,2.55)--(7,3.4)--(7.9,3.4) node[right,align=left]{触媒が\\ないとき};
+\end{tikzpicture}\par
+
+図3　\ce{NH3} を合成する反応におけるエネルギー変化
+\end{center}
+
+(b)　触媒があるとき，\ce{NH3} を合成する反応の(i)（　あ　）エネルギー，(ii)反応熱，(iii)平衡状態，(iv)平衡に達するまでの時間がそれぞれどのように変化するか，解答欄中の語句から適切な語句を丸で囲め。
+
+(c)　容積 \(V\)〔L〕の反応容器に\(5\,\mathrm{mol}\)の \ce{N2} と\(10\,\mathrm{mol}\)の \ce{H2} を封入し，体積と温度を一定に保ちながら反応させたところ，\(6\,\mathrm{mol}\)の \ce{NH3} が生成し平衡状態に達した。温度を \(T\)〔K〕，気体定数を \(R\)〔\(\mathrm{Pa\cdot L/(K\cdot mol)}\)〕とし，この反応の圧平衡定数 \(K_{\mathrm p}\)〔\(\mathrm{Pa^{-2}}\)〕を \(V,\ R,\ T\) を含む数式で示せ。ただし，\ce{N2}，\ce{H2}，\ce{NH3} はすべて理想気体としてふるまうものとする。計算過程も示せ。
+
+(3)　下線部②について，この変化を熱化学方程式で表せ。
+
+(4)　下線部③について，以下の問い(a)と(b)に答えよ。
+
+(a)　塩酸で滴定したアンモニア水のモル濃度を有効数字2桁の数値で求めよ。計算過程も示せ。
+
+(b)　\ce{NH3} の電離定数を用いて，滴定曲線中のA点の水酸化物イオン濃度を有効数字2桁の数値で求めよ。計算過程も示せ。このとき，\ce{NH3} の電離度は1に比べて非常に小さいとみなす。
+
+(5)　下線部④について，滴定曲線中のC点では，中和で生じた正塩が加水分解するため，酸性を示す。この塩の加水分解反応をイオン反応式で表せ。
+
+(6)　下線部⑤について，滴定曲線中のD点の水素イオン濃度を有効数字2桁の数値で求めよ。計算過程も示せ。

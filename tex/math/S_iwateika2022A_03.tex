@@ -1,0 +1,38 @@
+\begingroup
+\setlength{\fboxrule}{0.9pt}
+\setlength{\fboxsep}{2pt}
+\begin{minipage}[t]{0.66\textwidth}
+\vspace{0pt}
+右の図は正三角形の3つの頂点，重心および辺上に同じ大きさの円を描いたものである。辺上の円は図では各辺の中点に描かれている。次の問い（(1)～(4)）に答えよ。\par\smallskip
+重心のまわりに回転して同じ配列になる並べ方は1通りと数える。\par\smallskip
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,labelsep=0.5em,itemsep=0.4em,topsep=0.2em]
+  \item 1から7の自然数が1つずつ書かれた球を，図の円のところに1つずつ並べる。1が頂点に置かれる並べ方は \fbox{\strut\textbf{\,アイウ\,}} 通りある。また，並べ方は全部で \fbox{\strut\textbf{\,エオカキ\,}} 通りある。
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.31\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,line width=0.6pt]
+  \pgfmathsetmacro{\s}{3.2}
+  \pgfmathsetmacro{\h}{\s*sqrt(3)/2}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (\s,0);
+  \coordinate (C) at ({\s/2},{\h});
+  \coordinate (Mab) at ({\s/2},0);
+  \coordinate (Mac) at ({\s/4},{\h/2});
+  \coordinate (Mbc) at ({3*\s/4},{\h/2});
+  \coordinate (G) at ({\s/2},{\h/3});
+  \draw (A)--(B)--(C)--cycle;
+  \foreach \p in {A,B,C,Mab,Mac,Mbc,G} {
+    \draw[fill=white] (\p) circle (0.22);
+  }
+\end{tikzpicture}\par\smallskip
+図
+\end{minipage}\par\smallskip
+以下，同じ色の球は区別しないものとする。\par
+\begin{enumerate}[label=(\arabic*),start=2,leftmargin=2.2em,labelsep=0.5em,itemsep=0.6em,topsep=0.5em]
+  \item 白球1個，赤球6個を図の円のところに1つずつ並べる並べ方は \fbox{\strut\textbf{\,ク\,}} 通りある。また，白球2個，赤球5個を図の円のところに1つずつ並べる並べ方は \fbox{\strut\textbf{\,ケ\,}} 通りある。
+  \item 白球3個，赤球4個を図の円のところに1つずつ並べる並べ方は \fbox{\strut\textbf{\,コサ\,}} 通りある。
+  \item 7個の白球または赤球を図の円のところに1つずつ並べる並べ方は \fbox{\strut\textbf{\,シス\,}} 通りある。ただし，どちらかの色のみであってもよいものとする。
+\end{enumerate}
+\endgroup

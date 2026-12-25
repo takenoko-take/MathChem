@@ -1,0 +1,113 @@
+次の文章を読み，以下の問いに答えよ。
+
+\medskip
+\quad ヒトが健康を維持するための三大栄養素は，タンパク質，脂質および炭水化物（糖類）である。ヒトが摂取したタンパク質は体内で酵素により（　ア　）分解され，$\alpha$-アミノ酸となって吸収される。この\textsubscript{(a)}\underline{アミノ酸}\allowbreak\underline{分子}のほとんどは不斉炭素をもっている。これらアミノ酸の中で，ヒトの体内で合成されないか，または合成されにくいものを\textsubscript{(b)}\underline{（　イ　）}とよぶ。
+
+\quad タンパク質は，$\alpha$-アミノ酸がペプチド結合した高分子化合物であり，アミノ酸だけで構成される（　ウ　）タンパク質と，核酸，糖，リンなどを含む（　エ　）タンパク質に分類される。タンパク質の多くは，骨格部分にらせん状構造の $\alpha$-ヘリックスやジグザグ状に折れ曲がって並んだ $\beta$-シートといった（　オ　）結合により安定化された二次構造をもつ。
+
+\quad 生体内の\textsubscript{(c)}\underline{化学反応}に関わる酵素もタンパク質の一種であり，触媒作用を有している。例えば，\textsubscript{(d)}\underline{すい液に}\allowbreak\underline{含まれる}\allowbreak\underline{トリプシ}\allowbreak\underline{ン}は，タンパク質を基質として，リシンまたはアルギニンのカルボキシ基側のペプチド結合を（　ア　）分解する酵素である。
+
+\quad 脂質の一種である油脂は，（　カ　）と脂肪酸からなるエステルであり，バターや天ぷら油に多く含まれている。油脂は，すい液などに含まれる（　キ　）という酵素により，（　カ　）と脂肪酸に（　ア　）分解され，腸から吸収される。
+
+\quad 炭水化物のデンプンはパンや米などに多く含まれる成分であり，$\alpha$-グルコースが（　ク　）結合で長くつながった構造をもつ。デンプンは（　ケ　）液を還元しないが，\textsubscript{(e)}\underline{デンプン}\allowbreak\underline{を（　ア}\allowbreak\underline{　）分解}\allowbreak\underline{したグル}\allowbreak\underline{コース}は（　ケ　）液を還元し，\textsubscript{(f)}\underline{赤色沈殿}を生じる。
+
+\medskip
+\begin{enumerate}[label=問\arabic*,leftmargin=2.8em,labelwidth=2.2em,align=left,itemsep=0.8em]
+\item 文章中の（　ア　）〜（　ケ　）にあてはまる最も適切な語句を記せ。
+
+\item 下線部 (a) に関して，次の ①〜⑤ のアミノ酸のうち不斉炭素をもつものに「○」を，もたないものに「×」を記せ。
+
+\medskip
+① ロイシン　　② グリシン　　③ チロシン　　④ フェニルアラニン　　⑤ リシン
+
+\item 下線部 (b) について，次の ①〜④ の記述のうち，正しいものに「○」を，誤りを含むものに「×」を記せ。
+\begin{enumerate}[label={},leftmargin=1.8em,itemsep=0.2em]
+\item ①\quad ヒトの（　イ　）は15種類以上が知られている。
+\item ②\quad （　イ　）は分子中に必ずアミノ基を有する。
+\item ③\quad ヒトの（　イ　）には全て不斉炭素が含まれる。
+\item ④\quad （　イ　）は哺乳類全体で同一である。
+\end{enumerate}
+
+\item 下線部 (c) について，次の問いに答えよ。
+
+一般の化学反応は反応温度を上げると反応速度は大きくなる。酵素による化学反応（酵素反応）の場合，反応温度を変化させたとき，酵素反応の速度はどのように変化するか。60字以内で述べよ。
+
+\item 下線部 (d) のトリプシンを用いることで，タンパク質のジスルフィド結合の位置を特定できる場合がある。
+
+ジスルフィド結合を有するタンパク質 X は，20個のアミノ酸からなり，一次構造は次のとおりである。
+
+\medskip
+【タンパク質 X の一次構造】
+
+\begin{center}
+\begin{tikzpicture}[x=0.58cm,y=0.5cm]
+  \node[font=\small] (n) at (-0.15,0) {\ce{H2N}};
+  \foreach \i/\aa in {1/E,2/F,3/C,4/K,5/E,6/C,7/K,8/F,9/C,10/K,11/G,12/C,13/K,14/F,15/C,16/G,17/K,18/M,19/A,20/F} {
+    \node[font=\normalsize,inner sep=1.2pt] (a\i) at (\i,0) {\aa};
+    \node[font=\tiny] at (\i,0.68) {\i};
+  }
+  \node[font=\small] (c) at (21.5,0) {\ce{COOH}};
+  \draw (n.east) -- (a1.west);
+  \foreach \i in {1,...,19} {
+    \pgfmathtruncatemacro{\j}{\i+1}
+    \draw (a\i.east) -- (a\j.west);
+  }
+  \draw (a20.east) -- (c.west);
+\end{tikzpicture}
+\end{center}
+
+タンパク質の一次構造は次のアミノ酸の略号で示した。また，略号の上部の数字は，アミノ基側から数えたアミノ酸の位置を表す番号である。
+
+\medskip
+\begin{center}
+\begin{tikzpicture}
+  \node[draw,rounded corners=6pt,inner xsep=10pt,inner ysep=9pt,font=\small] (box) {%
+    \begin{tabular}{@{}llll@{}}
+    A：アラニン， & C：システイン， & E：グルタミン酸， & F：フェニルアラニン \\
+    G：グリシン， & K：リシン， & M：メチオニン， & V：バリン
+    \end{tabular}
+  };
+  \node[fill=white,inner xsep=4pt,anchor=west,font=\small] at ([xshift=10pt]box.north west) {アミノ酸の略号};
+\end{tikzpicture}
+\end{center}
+
+\medskip
+例えば，\raisebox{-0.2ex}{\begin{tikzpicture}[x=0.55cm,y=0.45cm,baseline=(a1.base)]
+  \node[font=\scriptsize] (n) at (-0.1,0) {\ce{H2N}};
+  \node[font=\small,inner sep=1pt] (a1) at (1,0) {V}; \node[font=\tiny] at (1,0.65) {1};
+  \node[font=\small,inner sep=1pt] (a2) at (2,0) {A}; \node[font=\tiny] at (2,0.65) {2};
+  \node[font=\small,inner sep=1pt] (a3) at (3,0) {A}; \node[font=\tiny] at (3,0.65) {3};
+  \node[font=\scriptsize] (c) at (4.35,0) {\ce{COOH}};
+  \draw (n.east) -- (a1.west);
+  \draw (a1.east) -- (a2.west);
+  \draw (a2.east) -- (a3.west);
+  \draw (a3.east) -- (c.west);
+\end{tikzpicture}} と表記されたペプチドは次の化学構造を表す。
+
+\begin{center}
+\setchemfig{atom sep=18pt,bond offset=1.5pt,double bond sep=2pt}
+\chemfig{H_2N-CH(-[6]CH(-[6]CH_3)-[0]CH_3)-C(=[2]O)-NH-CH(-[6]CH_3)-C(=[2]O)-NH-CH(-[6]CH_3)-C(=[2]O)-OH}
+\end{center}
+
+次の (1) および (2) の問いに答えよ。
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2.4em,itemsep=0.6em]
+\item タンパク質 X の\underline{ジスルフィ}\allowbreak\underline{ド結合を}\allowbreak\underline{還元剤で}\allowbreak\underline{切断した}\allowbreak\underline{後}，トリプシンで分解すると，何種類の分解物が得られるか記せ。
+\item \underline{還元剤で}\allowbreak\underline{処理して}\allowbreak\underline{いない}タンパク質 X をトリプシンで分解したところ，4種類の分解物が得られた。このうち，2種類の分解物は，いずれも，E が1個，C が2個，F が1個，G が1個，K が2個，の計7個のアミノ酸で構成されていた。タンパク質 X のジスルフィド結合が，どのアミノ酸の間で形成されているか，次の例にならって記せ。複数のジスルフィド結合がある場合はすべて書け。
+
+\medskip
+\begin{center}
+\begin{tikzpicture}
+  \node[draw,rounded corners=6pt,inner xsep=12pt,inner ysep=9pt,text width=0.80\linewidth,align=left] (exbox) {%
+    ポリペプチド \ce{H2N}-1-2-3-4-5-6-7-8-9-\ce{COOH} のアミノ基側から3番目と6番目のアミノ酸の間でジスルフィド結合が形成されている場合\\[0.4em]
+    \hspace*{9em}解答：$3 - 6$
+  };
+  \node[fill=white,inner xsep=4pt,anchor=west] at ([xshift=10pt]exbox.north west) {例};
+\end{tikzpicture}
+\end{center}
+\end{enumerate}
+
+\item 下線部 (e) のように，デンプンの（　ア　）分解により生じるグルコースが（　ケ　）液を還元するのはなぜか，80字以内で述べよ。
+
+\item 下線部 (f) の赤色沈殿は何か。化学式で答えよ。
+\end{enumerate}

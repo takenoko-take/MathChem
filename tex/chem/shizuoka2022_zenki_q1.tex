@@ -1,0 +1,105 @@
+\noindent【注意】　必要ならば，次の数値を用いること。\\
+原子量：\ce{H} $1.0$，\ce{C} $12$，\ce{O} $16$，\ce{Na} $23$，\ce{Al} $27$，\ce{Si} $28$，\ce{S} $32$，\ce{K} $39$，\ce{Ba} $137$\\
+アボガドロ定数：$6.0 \times 10^{23}\,\mathrm{/mol}$，ファラデー定数：$9.65 \times 10^{4}\,\mathrm{C/mol}$
+
+\medskip
+\noindent 次の文章を読み，下の問いに答えよ。（配点 $25\,\%$）
+
+\medskip
+元素の周期表において $14$ 族に属する炭素は，原子 $1$ 個あたり \fbox{\strut ア} 個の価電子をもつ。同じ元素からなる単体で性質が異なるものどうしを互いに \fbox{\strut イ} というが，炭素には，複数の \fbox{\strut イ} が知られている。その一つであるダイヤモンドは，図で示すように，すべての炭素原子が隣接する \fbox{\strut ア} 個の炭素原子と互いに電子を \fbox{\strut ウ} することで形成された結晶であり，非常に硬く融点が高い。ダイヤモンドとは互いに \fbox{\strut イ} であるグラファイトでは，すべての炭素原子が隣接する \fbox{\strut エ} 個の炭素原子と互いに \fbox{\strut ウ} 結合することで，正六角形を基本単位とする平面構造を形成している。この平面構造どうしが \fbox{\strut オ} で結びつき，層状に積み重なることで，グラファイトを形成している。\fbox{\strut オ} による結びつきは \fbox{\strut ウ} 結合による結びつきよりも弱く，グラファイトは平面構造どうしの層に沿って薄くはがれやすい。また，$\underset{\text{(a)}}{\underline{\text{ダイヤモンドは}}}$\allowbreak \underline{電気をほとんど}\allowbreak \underline{通さないが，}\allowbreak \underline{グラファイトは}\allowbreak \underline{金属のように}\allowbreak \underline{電気をよく通す}。
+
+元素の周期表において炭素の一つ下に位置する同族元素の$\underset{\text{(b)}}{\underline{\text{ケイ素}}}$は，ダイヤモンドと同じ構造をもつ \fbox{\strut ウ} 結合結晶を形成する。ケイ素の結晶は，ダイヤモンドほどではないが，硬く融点が高い。硬さなどの結晶の性質は，構成粒子の結びつき方によって異なる。イオン結晶にも硬い物質が多いが，一般に$\underset{\text{(c)}}{\underline{\text{イオン結晶は}}}$\allowbreak \underline{外部からの力に}\allowbreak \underline{対してもろく}\allowbreak \underline{割れやすい}。一方，$\underset{\text{(d)}}{\underline{\text{金属結晶は}}}$\allowbreak \underline{展性や延性を}\allowbreak \underline{示す}。
+
+\begin{center}
+\begin{minipage}{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=2.5, x={(1cm,0cm)}, y={(0cm,1cm)}, z={(0.42cm,0.28cm)}]
+  % Outer cube edges
+  \draw[thin] (0,0,0) -- (1,0,0) -- (1,1,0) -- (0,1,0) -- cycle;
+  \draw[thin] (0,0,1) -- (1,0,1) -- (1,1,1) -- (0,1,1) -- cycle;
+  \draw[thin] (0,0,0) -- (0,0,1) (1,0,0) -- (1,0,1) (1,1,0) -- (1,1,1) (0,1,0) -- (0,1,1);
+  % Sub-cube dividing dotted lines
+  \draw[densely dotted] (0.5,0,0) -- (0.5,1,0) -- (0.5,1,1) -- (0.5,0,1) -- cycle;
+  \draw[densely dotted] (0,0.5,0) -- (1,0.5,0) -- (1,0.5,1) -- (0,0.5,1) -- cycle;
+  \draw[densely dotted] (0,0,0.5) -- (1,0,0.5) -- (1,1,0.5) -- (0,1,0.5) -- cycle;
+  \draw[densely dotted] (0.5,0.5,0) -- (0.5,0.5,1);
+  \draw[densely dotted] (0.5,0,0.5) -- (0.5,1,0.5);
+  \draw[densely dotted] (0,0.5,0.5) -- (1,0.5,0.5);
+
+  % Tetrahedral bonds
+  \draw[thick] (0.25,0.25,0.25) -- (0,0,0);
+  \draw[thick] (0.25,0.25,0.25) -- (0.5,0.5,0);
+  \draw[thick] (0.25,0.25,0.25) -- (0.5,0,0.5);
+  \draw[thick] (0.25,0.25,0.25) -- (0,0.5,0.5);
+
+  \draw[thick] (0.75,0.75,0.25) -- (1,1,0);
+  \draw[thick] (0.75,0.75,0.25) -- (0.5,0.5,0);
+  \draw[thick] (0.75,0.75,0.25) -- (0.5,1,0.5);
+  \draw[thick] (0.75,0.75,0.25) -- (1,0.5,0.5);
+
+  \draw[thick] (0.75,0.25,0.75) -- (1,0,1);
+  \draw[thick] (0.75,0.25,0.75) -- (0.5,0,0.5);
+  \draw[thick] (0.75,0.25,0.75) -- (1,0.5,0.5);
+  \draw[thick] (0.75,0.25,0.75) -- (0.5,0.5,1);
+
+  \draw[thick] (0.25,0.75,0.75) -- (0,1,1);
+  \draw[thick] (0.25,0.75,0.75) -- (0.5,1,0.5);
+  \draw[thick] (0.25,0.75,0.75) -- (0,0.5,0.5);
+  \draw[thick] (0.25,0.75,0.75) -- (0.5,0.5,1);
+
+  % Black atoms: 8 corners + 6 face centers
+  \foreach \p in {(0,0,0),(1,0,0),(1,1,0),(0,1,0),(0,0,1),(1,0,1),(1,1,1),(0,1,1),
+                  (0.5,0.5,0),(0.5,0.5,1),(0.5,0,0.5),(0.5,1,0.5),(0,0.5,0.5),(1,0.5,0.5)}{
+    \fill[black] \p circle (1.6pt);
+  }
+  % Gray atoms: 4 interior sites
+  \foreach \p in {(0.25,0.25,0.25),(0.75,0.75,0.25),(0.75,0.25,0.75),(0.25,0.75,0.75)}{
+    \filldraw[fill=gray!45, draw=black] \p circle (1.6pt);
+  }
+  % Callout label
+  \draw[thin] (0.5,1,0.5) -- (0.35,1.25,0.5);
+  \node[above, align=center, font=\footnotesize] at (0.35,1.23,0.5) {炭素または\\ケイ素原子};
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}{0.48\linewidth}
+\small
+\begin{itemize}
+  \item[・] 単位格子は立方体である。
+  \item[・] すべての頂点およびすべての面の中心に原子（\tikz[baseline=-0.6ex]\fill[black] (0,0) circle (3.2pt);）が配置されている。
+  \item[・] 頂点および面の中心以外の原子（\tikz[baseline=-0.6ex]\filldraw[fill=gray!45,draw=black] (0,0) circle (3.2pt);）は，単位格子の内部に完全に含まれている。
+  \item[・] \tikz[baseline=-0.6ex]\fill[black] (0,0) circle (3.2pt); と \tikz[baseline=-0.6ex]\filldraw[fill=gray!45,draw=black] (0,0) circle (3.2pt); は同じ種類の原子を表している。
+\end{itemize}
+\end{minipage}
+
+\medskip
+図　ダイヤモンドおよびケイ素の結晶の単位格子
+\end{center}
+
+\medskip
+\noindent 問 1　文章中の空欄 \fbox{\strut ア} 〜 \fbox{\strut オ} に入る最も適切な数字または語を記せ。
+
+\medskip
+\noindent 問 2　下線部(a)について，グラファイトが電気をよく通す理由を簡潔に記せ。
+
+\medskip
+\noindent 問 3　下線部(b)のケイ素について，次の(1)および(2)に答えよ。
+\begin{enumerate}
+  \item[(1)] 結合していない単独のケイ素原子が最も安定な電子配置をとるとき，L殻とM殻に入る電子数をそれぞれ記せ。
+  \item[(2)] ケイ素の同位体の一つである \ce{^{30}Si} 原子 $1$ 個に含まれる中性子数を記せ。
+\end{enumerate}
+
+\medskip
+\noindent 問 4　下線部(c)について，イオン結晶が外部からの力に対してもろく割れやすい理由を，イオンの間に働く力にもとづいて簡潔に記せ。
+
+\medskip
+\noindent 問 5　下線部(d)について，金属結晶が展性や延性を示す理由を簡潔に記せ。
+
+\medskip
+\noindent 問 6　ダイヤモンドとケイ素の結晶について，次の(1)〜(4)に答えよ。なお，原子は完全な球とし，最も近い原子どうしは互いに接しているとする。
+\begin{enumerate}
+  \item[(1)] 図の単位格子の頂点と面に配置されている原子は，それぞれ一部だけが単位格子の内側にあり，これら以外の原子は単位格子の内部に完全に含まれている。単位格子の内側に含まれる原子の数はいくつ分に相当するか求めよ。所定の欄に計算過程を示し，整数で答えよ。
+  \item[(2)] 単位格子の体積に占める原子の体積の割合を充填率という。図の単位格子において，原子の半径は単位格子の一辺の長さの $\dfrac{\sqrt{3}}{8}$ 倍である。図の単位格子における充填率〔$\%$〕を求めよ。所定の欄に計算過程を示し，有効数字 $2$ 桁で答えよ。ただし，円周率は $3.14$，$\sqrt{3}$ は $1.73$ として計算せよ。
+  \item[(3)] ケイ素の結晶における最も近い原子の中心どうしの距離は，ダイヤモンドにおける場合の $1.5$ 倍である。ダイヤモンドの単位格子の一辺の長さが $3.6 \times 10^{-8}\,\mathrm{cm}$ であるとき，ケイ素の結晶の単位格子の一辺の長さ〔$\mathrm{cm}$〕を求めよ。所定の欄に計算過程を示し，有効数字 $2$ 桁で答えよ。
+  \item[(4)] ダイヤモンドの密度が $3.5\,\mathrm{g/cm^3}$ であるとき，ケイ素の結晶の密度〔$\mathrm{g/cm^3}$〕を求めよ。所定の欄に計算過程を示し，有効数字 $2$ 桁で答えよ。
+\end{enumerate}

@@ -1,0 +1,48 @@
+\hspace*{1em}下図のように，一辺の長さが \(1\) の正方形 \(\mathrm{OABC}\) がある。辺 \(\mathrm{OA}\) 上に点 \(\mathrm{P}_{1}\) をとり，\(\mathrm{AP}_{1} = a_{1}\) とする。ただし，\(0 < a_{1} < 1\) とする。\par
+\(\angle\mathrm{AP}_{1}\mathrm{Q}_{1} = \angle\mathrm{BQ}_{1}\mathrm{R}_{1} = \angle\mathrm{CR}_{1}\mathrm{S}_{1} = \theta \left(0 < \theta < \dfrac{\pi}{4}\right)\) となるように点 \(\mathrm{Q}_{1}\)，\(\mathrm{R}_{1}\)，\(\mathrm{S}_{1}\) を，それぞれ辺 \(\mathrm{AB}\)，\(\mathrm{BC}\)，\(\mathrm{CO}\) 上にとる。\par
+さらに，\(\angle\mathrm{OS}_{1}\mathrm{P}_{2} = \angle\mathrm{AP}_{2}\mathrm{Q}_{2} = \angle\mathrm{BQ}_{2}\mathrm{R}_{2} = \angle\mathrm{CR}_{2}\mathrm{S}_{2} = \theta\) となるように点 \(\mathrm{P}_{2}\)，\(\mathrm{Q}_{2}\)，\(\mathrm{R}_{2}\)，\(\mathrm{S}_{2}\) を，それぞれ辺 \(\mathrm{OA}\)，\(\mathrm{AB}\)，\(\mathrm{BC}\)，\(\mathrm{CO}\) 上にとる。\par
+このような操作を繰り返し，点 \(\mathrm{P}_{n}\)，\(\mathrm{Q}_{n}\)，\(\mathrm{R}_{n}\)，\(\mathrm{S}_{n}\) を，それぞれ辺 \(\mathrm{OA}\)，\(\mathrm{AB}\)，\(\mathrm{BC}\)，\(\mathrm{CO}\) 上にとる。\(\mathrm{AP}_{n} = a_{n}\) とするとき，以下の問いに答えよ。
+
+\vspace{0.5\baselineskip}
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.8em, itemsep=0.35\baselineskip]
+\item 線分 \(\mathrm{AQ}_{n}\)，\(\mathrm{BR}_{n}\)，\(\mathrm{CS}_{n}\) の長さを，\(a_{n}\)，\(\theta\) を用いてそれぞれ表せ。
+\item \(a_{n+1}\) を \(a_{n}\)，\(\theta\) を用いて表せ。
+\item \(a_{n}\) を \(a_{1}\)，\(n\)，\(\theta\) を用いて表せ。
+\item \(\mathrm{P}_{1}\) と \(\mathrm{P}_{2}\) が同じ点のとき，\(a_{1}\) を \(\theta\) を用いて表せ。また，\(\mathrm{P}_{1}\) と \(\mathrm{P}_{2}\) が異なる点のとき，この操作を繰り返すと，\(\mathrm{P}_{n}\) は線分 \(\mathrm{OA}\) をどのような比に内分する点に限りなく近づくか説明せよ。
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[scale=4.3]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (1,0);
+  \coordinate (B) at (1,1);
+  \coordinate (C) at (0,1);
+  % Exact coordinates with a_1 = 0.63, tan(theta) = 0.27
+  \coordinate (P1) at (0.37,0);
+  \coordinate (Q1) at (1,0.1701);
+  \coordinate (R1) at (0.7759,1);
+  \coordinate (S1) at (0,0.7905);
+  \coordinate (P2) at (0.2134,0);
+  % Outer square and polyline
+  \draw[line width=0.6pt] (O) -- (A) -- (B) -- (C) -- cycle;
+  \draw[line width=0.6pt] (P1) -- (Q1) -- (R1) -- (S1) -- (P2);
+  % Dimension arcs for 1 and a_1
+  \draw[line width=0.45pt] (A) .. controls (1.27,0.18) and (1.27,0.82) .. (B);
+  \node[right] at (1.21,0.5) {\(1\)};
+  \draw[line width=0.45pt] (P1) to[bend right=15] (A);
+  \node[below] at (0.685,-0.055) {\(a_{1}\)};
+  % Vertex and point labels
+  \node[below left] at (O) {\(\mathrm{O}\)};
+  \node[below right] at (A) {\(\mathrm{A}\)};
+  \node[above right] at (B) {\(\mathrm{B}\)};
+  \node[above left] at (C) {\(\mathrm{C}\)};
+  \node[below] at (P2) {\(\mathrm{P}_{2}\)};
+  \node[below] at (P1) {\(\mathrm{P}_{1}\)};
+  \node[above right, inner sep=1.2pt] at (1.005,0.205) {\(\mathrm{Q}_{1}\)};
+  \node[above] at (R1) {\(\mathrm{R}_{1}\)};
+  \node[left] at (S1) {\(\mathrm{S}_{1}\)};
+\end{tikzpicture}
+
+\vspace{0.2\baselineskip}
+図
+\end{center}

@@ -1,0 +1,46 @@
+次の文章を読み，下の問いに答えよ。（配点 \(25\,\%\)）
+
+金属イオンを含む溶液に対して，いくつかの手法を用いることで，金属の単体や化合物を得たり，イオンの種類や量，濃度を求めたりすることができる。例えば，電気分解では条件により金属の単体を得ることができる。また，特定の試薬を添加することによる沈殿生成や呈色反応を利用して，金属イオンの確認および分離が可能となる。ここに，不純物として硝酸鉛(II)および硝酸亜鉛を含む硝酸銀水溶液 A がある。この水溶液 A に含まれる亜鉛，鉛，銀の物質量を求めるため，次の実験 1 および実験 2 を行った。
+
+【実験 1】\par
+図に示すように，水溶液 A \(100\,\mathrm{mL}\) を入れた電解槽に白金電極 I，II を浸し，鉛蓄電池の電極 III を白金電極 II に，電極 IV を電極 I に接続した。回路のスイッチを入れ，\(\vphantom{A}_{\text{(a)}}\)\underline{電解槽に}\allowbreak \underline{\(0.100\,\mathrm{A}\)}\allowbreak \underline{の電流を}\allowbreak \underline{1930 秒}\allowbreak \underline{間流して電気}\allowbreak \underline{分解を行った}\allowbreak \underline{ところ，電極}\allowbreak \underline{ I 上に金}\allowbreak \underline{属が析出し質}\allowbreak \underline{量が増加した}が，\(\vphantom{A}_{\text{(b)}}\)\underline{電極 II }\allowbreak \underline{の質量は変化}\allowbreak \underline{せず，気体の}\allowbreak \underline{発生が見られ}\allowbreak \underline{た}。さらに電流を流し続けると，ある時間の後に電極 I の質量が増加しなくなり，電極 I 上に\(\vphantom{A}_{\text{(c)}}\)\underline{気体が発生}し始めた。これを確認し，回路のスイッチを切った。
+
+その後，電解槽の水溶液を加熱し，十分に乾燥することで\(\vphantom{A}_{\text{(d)}}\)\underline{硝酸塩のみの}\allowbreak \underline{粉末}\allowbreak \underline{\(0.260\,\mathrm{g}\)}\allowbreak \underline{が得られた}。
+\begin{center}
+\begin{tikzpicture}[thick,x=.9cm,y=.9cm]
+\foreach \shift/\name in {0/電解槽,5.3/鉛蓄電池}{
+\begin{scope}[xshift=\shift cm]
+\draw (0,2.4)--(0,.6) to[out=-90,in=180] (.6,0)--(2.9,0) to[out=0,in=-90] (3.5,.6)--(3.5,2.4);
+\draw (0,1.75)--(3.5,1.75);
+\node[below] at (1.75,-.16){\name};
+\end{scope}}
+\foreach \x/\electrode in {.8/I,2.7/II,6.67/III,8.56/IV}{
+\draw[fill=gray!35] (\x-.24,.67) rectangle (\x+.24,2.78);
+\node[below] at (\x,.61){電極 \electrode};}
+\foreach \x in {.8,2.7} \node[align=center] at (\x,1.27){白\\金};
+\draw (.8,2.78)--(.8,4.14)--(2.64,4.14)--(3.4,4.54);
+\draw (3.47,4.14)--(8.56,4.14)--(8.56,2.78);
+\draw (2.7,2.78)--(2.7,3.46)--(6.67,3.46)--(6.67,2.78);
+\foreach \x in {2.64,3.47} \draw[fill=white] (\x,4.14) circle[radius=.08];
+\draw (.34,1.32)--(-.93,2.08) node[above]{水溶液 A};
+\end{tikzpicture}\par
+図　電気分解を行うための装置
+\end{center}
+
+【実験 2】\par
+水溶液 A \(100\,\mathrm{mL}\) に，\(\vphantom{A}_{\text{(e)}}\)\underline{\(0.100\,\mathrm{mol/L}\)}\allowbreak \underline{の塩化ナトリ}\allowbreak \underline{ウム水溶液を}\allowbreak \underline{少しずつ加え}\allowbreak \underline{たところ，加}\allowbreak \underline{えた塩化ナト}\allowbreak \underline{リウム水溶液}\allowbreak \underline{の総量が}\allowbreak \underline{\(90.0\,\mathrm{mL}\)}\allowbreak \underline{となるまで塩}\allowbreak \underline{化銀の沈殿生}\allowbreak \underline{成が確認され}，\(\vphantom{A}_{\text{(f)}}\)\underline{その後さらに}\allowbreak \underline{\(10.0\,\mathrm{mL}\)}\allowbreak \underline{加えても新た}\allowbreak \underline{な沈殿の生成}\allowbreak \underline{は確認できな}\allowbreak \underline{かった}。ここから塩化銀の沈殿を取り除き，水溶液に少量の硝酸を加えて硫化水素ガスを通じると，\(\vphantom{A}_{\text{(g)}}\)\underline{新たに黒色の}\allowbreak \underline{化合物 B }\allowbreak \underline{が沈殿した}。化合物 B の沈殿生成が見られなくなるまで硫化水素ガスを通じたとき，得られた\(\vphantom{A}_{\text{(h)}}\)\underline{化合物 B }\allowbreak \underline{の物質量は}\allowbreak \underline{\(5.0\times10^{-4}\,\mathrm{mol}\)}\allowbreak \underline{であった}。
+
+問 1　実験 1 について，次の(1)～(5)に答えよ。\par
+(1)　鉛蓄電池の放電前の電極 III および IV は，\ce{Pb} あるいは \ce{PbO2} のどちらであるかを答えよ。\par
+(2)　鉛蓄電池の放電時の電池全体としての化学反応式を記せ。\par
+(3)　下線部(a)について，電極 I の質量の増加量 \([\mathrm{g}]\) を求めよ。所定の欄に計算過程を示し，有効数字 3 桁で答えよ。ただし，流れた電気量はすべて金属の析出に使われたものとする。\par
+(4)　下線部(b)について，電極 II で起きた反応を，イオンと電子を含む反応式で記せ。\par
+(5)　下線部(c)の気体の化学式を記せ。
+
+問 2　実験 2 の下線部(e)について，沈殿した塩化銀の物質量 \([\mathrm{mol}]\) を求めよ。所定の欄に計算過程を示し，有効数字 2 桁で答えよ。ただし，水溶液 A に含まれていた銀イオンはすべて沈殿し，水溶液中に溶解している塩化銀の物質量は無視できるものとする。
+
+問 3　実験 2 の下線部(f)について，このときの水溶液中の塩化物イオン濃度を \(5.0\times10^{-3}\,\mathrm{mol/L}\) とし，塩化鉛(II)の水に対する溶解度積を \(1.7\times10^{-5}\,(\mathrm{mol/L})^3\) とする。これらの情報のみから，この水溶液中の鉛(II)イオンの濃度 \([\mathrm{mol/L}]\) の上限を求めよ。所定の欄に計算過程を示し，有効数字 2 桁で答えよ。
+
+問 4　実験 2 の下線部(g)について，化合物 B の化学式を記せ。
+
+問 5　下線部(d)の硝酸塩に含まれる亜鉛イオンと鉛(II)イオンについて，亜鉛イオンの物質量は鉛(II)イオンの物質量の何倍であるか。下線部(d)および(h)に示された値を用いて求めよ。所定の欄に計算過程を示し，有効数字 2 桁で答えよ。ただし，得られた硝酸塩は硝酸鉛(II)と硝酸亜鉛であり，それぞれのモル質量を \(331\,\mathrm{g/mol}\) および \(189\,\mathrm{g/mol}\) とする。

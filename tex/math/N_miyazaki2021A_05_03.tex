@@ -1,0 +1,52 @@
+次の空欄 \text{\fbox{\makebox[2.8em][c]{\strut カ}}} ～ \text{\fbox{\makebox[2.8em][c]{\strut シ}}} を適切な数または数式で埋めよ。ただし，\text{\fbox{\makebox[2.8em][c]{\strut カ}}} は \(x\) だけを用いて表された数式，\text{\fbox{\makebox[2.8em][c]{\strut キ}}} は \(y\) だけを用いて表された数式，\text{\fbox{\makebox[2.8em][c]{\strut サ}}} と \text{\fbox{\makebox[2.8em][c]{\strut シ}}} は整数で埋めよ。また，\(\log x\) は \(x\) の自然対数を表す。
+
+\vspace{0.7\baselineskip}
+\noindent
+\begin{minipage}[t]{0.61\textwidth}
+\vspace{1.2\baselineskip}
+\setlength{\lineskip}{3pt}\setlength{\lineskiplimit}{2pt}%
+\hspace*{1em}曲線 \(y = \log\dfrac{x+\sqrt{x^{2}-4}}{2}\) (\(x \geqq 2\)) の概形は右図のようになる。\par
+\vspace{0.25\baselineskip}
+\hspace*{1em}\(y = \log\dfrac{x+\sqrt{x^{2}-4}}{2}\) のとき，\par
+\vspace{0.25\baselineskip}
+\hspace*{2.2em}\((2e^{y}-x)^{2} = \text{\fbox{\makebox[2.8em][c]{\strut カ}}}\)\par
+\vspace{0.3\baselineskip}
+であり，\par
+\vspace{0.3\baselineskip}
+\hspace*{2.2em}\(x = \text{\fbox{\makebox[2.8em][c]{\strut キ}}}\)\par
+\vspace{0.3\baselineskip}
+である。
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.36\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=0.52cm,y=1.28cm]
+  \draw[->,>=stealth,line width=0.5pt] (-0.7,0) -- (7.4,0) node[right] {\(x\)};
+  \draw[->,>=stealth,line width=0.5pt] (0,-0.32) -- (0,2.85) node[above] {\(y\)};
+  \node[below left] at (0,0) {\(\mathrm{O}\)};
+  \node[below] at (2,0) {\(2\)};
+  \draw[line width=0.75pt,smooth,samples=100,domain=0:1.85] plot ({exp(\x)+exp(-\x)}, {\x});
+  \node[above] at (4.2,1.92) {\footnotesize \(y = \log\dfrac{x+\sqrt{x^{2}-4}}{2}\)};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{0.25\baselineskip}
+{\setlength{\lineskip}{3pt}\setlength{\lineskiplimit}{2pt}%
+\hspace*{1em}曲線 \(y = \log\dfrac{x+\sqrt{x^{2}-4}}{2}\) と \(x\) 軸および直線 \(x = 4\) とで囲まれた図形を \(x\) 軸のまわりに \(1\) 回転させてできる立体の体積を \(V\) とする。体積 \(V\) は，\par
+\vspace{0.32\baselineskip}
+\hspace*{2.2em}\(\displaystyle V = \int_{2}^{4} \text{\fbox{\makebox[2.8em][c]{\strut ク}}}\,dx\)\par
+\vspace{0.32\baselineskip}
+により求めることができる。\(\log\dfrac{x+\sqrt{x^{2}-4}}{2} = t\) とおくと，\(V\) は，\(t\) だけで表される数式 \(f(t) = \text{\fbox{\makebox[2.8em][c]{\strut ケ}}}\) と \(a = \log(2+\sqrt{3})\) を用いて，\par
+\vspace{0.32\baselineskip}
+\hspace*{2.2em}\(\displaystyle V = \int_{0}^{a} f(t)\,dt\)\par
+\vspace{0.32\baselineskip}
+と表される。ここで，\(0\) でない定数 \(k\) に対し，関数 \(t^{2}e^{kt}\) の不定積分は\par
+\vspace{0.32\baselineskip}
+\hspace*{2.2em}\(\displaystyle \int t^{2}e^{kt}\,dt = \dfrac{e^{kt}}{k^{3}}\!\left(\text{\fbox{\makebox[2.8em][c]{\strut コ}}}\right) + C \quad \text{（}C\text{ は積分定数）}\)\par
+\vspace{0.32\baselineskip}
+である。よって，\par
+\vspace{0.32\baselineskip}
+\hspace*{2.2em}\(V = 4\pi\!\left(a^{2} - \sqrt{\text{\fbox{\makebox[2.8em][c]{\strut サ}}}}\,a + \text{\fbox{\makebox[2.8em][c]{\strut シ}}}\right)\)\par
+\vspace{0.25\baselineskip}
+である。\par}

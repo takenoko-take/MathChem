@@ -1,0 +1,43 @@
+\noindent
+\begin{minipage}[t]{0.60\textwidth}
+\vspace{0pt}
+\setlength{\lineskip}{3pt}\setlength{\lineskiplimit}{2pt}%
+\(s\)，\(t\) を正の実数とする。\(i\) は虚数単位とする。複素数平面上で，複素数 \(1\) の表す点を \(\mathrm{P}\) とし，\(\alpha = s + ti\) の表す点を \(\mathrm{A}\) とする。原点 \(\mathrm{O}\) を中心として点 \(\mathrm{A}\) を \(\dfrac{\pi}{2}\) だけ回転した点を \(\mathrm{B}\) とし，点 \(\mathrm{P}\) を中心として点 \(\mathrm{B}\) を \(-\dfrac{\pi}{2}\) だけ回転した点を \(\mathrm{C}\) とする。\(2\) 点 \(\mathrm{B}\)，\(\mathrm{C}\) の表す複素数をそれぞれ \(\beta\)，\(\gamma\) とするとき，次の各問に答えよ。
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+\vspace{0.4\baselineskip}
+\centering
+\begin{tikzpicture}[x=0.78cm,y=0.78cm]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (30:1.95);
+  \coordinate (B) at (120:1.95);
+  % Axes
+  \draw[->,>=stealth,line width=0.5pt] (-2.0,0) -- (3.75,0);
+  \draw[->,>=stealth,line width=0.5pt] (0,-0.55) -- (0,3.45);
+  \node[below] at (3.70,-0.02) {\(x\)};
+  \node[left] at (-0.02,3.40) {\(y\)};
+  \node[above left, inner sep=2pt] at (3.68,0.03) {\small 実軸};
+  \node[right,align=center, inner sep=2pt] at (0.05,2.95) {\small 虚\\[-2pt]\small 軸};
+  \node[below left] at (0,0) {\(\mathrm{O}\)};
+  % Segments OA, OB and right angle mark
+  \draw[line width=0.55pt] (O) -- (A);
+  \draw[line width=0.55pt] (O) -- (B);
+  \draw[line width=0.45pt] (30:0.24) -- ({0.24*(cos(30)+cos(120))},{0.24*(sin(30)+sin(120))}) -- (120:0.24);
+  % Points A, B
+  \fill (A) circle (1.5pt);
+  \fill (B) circle (1.5pt);
+  \node[right, inner sep=2.5pt] at (A) {\(\mathrm{A}\)};
+  \node[left, inner sep=2.5pt] at (B) {\(\mathrm{B}\)};
+  % Rotation arc
+  \draw[->,>=stealth,line width=0.5pt] (33:1.95) arc[start angle=33,end angle=116.5,radius=1.95];
+  \node[above right, inner sep=2pt] at (60:1.95) {\(\dfrac{\pi}{2}\)};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{0.8\baselineskip}
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.8em, itemsep=0.5\baselineskip]
+\item \(\beta\)，\(\gamma\) のそれぞれを，\(\alpha\) を用いて表せ。
+\item 点 \(\mathrm{C}\) が直線 \(\mathrm{PA}\) 上にあるとき，\(\alpha\) を，\(s\) を用いて表せ。
+\item \(\triangle\mathrm{ACB}\) の外接円の中心を表す複素数を \(w\) とする。点 \(\mathrm{C}\) が直線 \(\mathrm{PA}\) 上にあるとき，\(w\) を，\(s\) を用いて表せ。
+\end{enumerate}

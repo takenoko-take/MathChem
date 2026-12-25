@@ -1,0 +1,79 @@
+\noindent\begin{minipage}[t]{0.64\textwidth}
+\vspace{0pt}
+右の図のように，すべての辺の長さが\(1\)であるような正六角柱\(\mathrm{ABCDEF}\text{-}\mathrm{GHIJKL}\)があり，\(3\)点\(\mathrm{A}\)，\(\mathrm{I}\)，\(\mathrm{K}\)を含む平面を\(a\)とする。\(\overrightarrow{\mathrm{AB}}=\vec{p}\)，\(\overrightarrow{\mathrm{AF}}=\vec{q}\)，\(\overrightarrow{\mathrm{AG}}=\vec{r}\)とするとき，
+\par\medskip\noindent (1)\quad \(\vec{p}\cdot\vec{q}=\fbox{\strut \,⑫\,}\)，\(\vec{p}\cdot\vec{r}=\vec{q}\cdot\vec{r}=\fbox{\strut \,⑬\,}\)である。
+\par\medskip\noindent (2)\quad ベクトル\(\overrightarrow{\mathrm{AK}}\)，\(\overrightarrow{\mathrm{AI}}\)は\(\vec{p}\)，\(\vec{q}\)，\(\vec{r}\)を用いて
+\par\smallskip\noindent\hspace*{2.5em}\(\overrightarrow{\mathrm{AK}}=\fbox{\strut \,⑭\,}\)，\(\overrightarrow{\mathrm{AI}}=\fbox{\strut \,⑮\,}\)
+\end{minipage}\hfill
+\begin{minipage}[t]{0.34\textwidth}
+\vspace{-4pt}
+\centering
+\begin{tikzpicture}[scale=1.05,line join=round,line cap=round]
+  \coordinate (A) at (-1.53, 0.09);
+  \coordinate (B) at (-0.95,-0.51);
+  \coordinate (C) at ( 0.58,-0.60);
+  \coordinate (D) at ( 1.53,-0.09);
+  \coordinate (E) at ( 0.95, 0.51);
+  \coordinate (F) at (-0.58, 0.60);
+  \coordinate (G) at (-1.53, 1.64);
+  \coordinate (H) at (-0.95, 1.04);
+  \coordinate (I) at ( 0.58, 0.95);
+  \coordinate (J) at ( 1.53, 1.46);
+  \coordinate (K) at ( 0.95, 2.06);
+  \coordinate (L) at (-0.58, 2.15);
+
+  % Hidden edges
+  \draw[dashed,thin] (A) -- (F) -- (E) -- (D);
+  \draw[dashed,thin] (F) -- (L);
+  \draw[dashed,thin] (E) -- (K);
+
+  % Visible edges
+  \draw[semithick] (G) -- (H) -- (I) -- (J) -- (K) -- (L) -- cycle;
+  \draw[semithick] (A) -- (B) -- (C) -- (D);
+  \draw[semithick] (A) -- (G);
+  \draw[semithick] (B) -- (H);
+  \draw[semithick] (C) -- (I);
+  \draw[semithick] (D) -- (J);
+
+  % Labels
+  \node[below left,inner sep=1.5pt] at (A) {\(\mathrm{A}\)};
+  \node[below left,inner sep=1.5pt] at (B) {\(\mathrm{B}\)};
+  \node[below,inner sep=2pt] at (C) {\(\mathrm{C}\)};
+  \node[below right,inner sep=1.5pt] at (D) {\(\mathrm{D}\)};
+  \node[below right,inner sep=1.2pt,fill=white] at (E) {\(\mathrm{E}\)};
+  \node[below right,inner sep=1.2pt,fill=white] at (F) {\(\mathrm{F}\)};
+  \node[left,inner sep=2pt] at (G) {\(\mathrm{G}\)};
+  \node[below left,inner sep=1.2pt] at (H) {\(\mathrm{H}\)};
+  \node[below right,inner sep=2.2pt] at (I) {\(\mathrm{I}\)};
+  \node[right,inner sep=2pt] at (J) {\(\mathrm{J}\)};
+  \node[above right,inner sep=1.5pt] at (K) {\(\mathrm{K}\)};
+  \node[above left,inner sep=1.5pt] at (L) {\(\mathrm{L}\)};
+\end{tikzpicture}
+\end{minipage}
+\par\smallskip\noindent\hspace*{2em}と表せる。ただし，\fbox{\strut \,⑭\,}，\fbox{\strut \,⑮\,}に当てはまるものを下の⓪～⑧の中から\(1\)つずつ選べ。
+\par\smallskip\noindent\hspace*{2em}{\renewcommand{\arraystretch}{1.45}%
+\begin{tabular}{@{}p{0.29\textwidth}p{0.29\textwidth}p{0.29\textwidth}@{}}
+  ⓪\ \(\vec{p}+\vec{q}+\vec{r}\) & ①\ \(\vec{p}+\vec{q}-\vec{r}\) & ②\ \(\vec{p}-\vec{q}-\vec{r}\) \\
+  ③\ \(2\vec{p}+\vec{q}+\vec{r}\) & ④\ \(\vec{p}+2\vec{q}+\vec{r}\) & ⑤\ \(\vec{p}+\vec{q}+2\vec{r}\) \\
+  ⑥\ \(2\vec{p}+2\vec{q}-\vec{r}\) & ⑦\ \(2\vec{p}-2\vec{q}+\vec{r}\) & ⑧\ \(2\vec{p}-2\vec{q}-\vec{r}\) \\
+\end{tabular}}
+\par\medskip\noindent\hspace*{2em}また，直線\(\mathrm{LC}\)と平面\(a\)の交点を\(\mathrm{P}\)とすると，点\(\mathrm{P}\)は平面\(a\)上にあるから，実数\(s\)，\(t\)を用いて\(\overrightarrow{\mathrm{AP}}=s\overrightarrow{\mathrm{AK}}+t\overrightarrow{\mathrm{AI}}\)とおけるので，
+\par\smallskip\noindent\hspace*{3em}\(\overrightarrow{\mathrm{AP}}=\fbox{\strut \,⑯\,}\,\vec{p}+\fbox{\strut \,⑰\,}\,\vec{q}+\fbox{\strut \,⑱\,}\,\vec{r}\)
+\par\smallskip\noindent\hspace*{2em}と表せる。ただし，\fbox{\strut \,⑯\,}，\fbox{\strut \,⑰\,}，\fbox{\strut \,⑱\,}に当てはまるものを下の⓪～⑦の中から\(1\)つずつ選べ。同じものを繰り返し選んでもよいものとする。
+\par\smallskip\noindent\hspace*{2em}{\renewcommand{\arraystretch}{1.35}%
+\begin{tabular}{@{}p{0.21\textwidth}p{0.21\textwidth}p{0.21\textwidth}p{0.21\textwidth}@{}}
+  ⓪\ \(s+t\) & ①\ \(s-t\) & ②\ \(2s+t\) & ③\ \(2s-t\) \\
+  ④\ \(s+2t\) & ⑤\ \(s-2t\) & ⑥\ \(2s+2t\) & ⑦\ \(2s-2t\) \\
+\end{tabular}}
+\par\medskip\noindent\hspace*{2em}一方，ベクトル\(\overrightarrow{\mathrm{AL}}\)，\(\overrightarrow{\mathrm{LC}}\)は，\(\vec{p}\)，\(\vec{q}\)，\(\vec{r}\)を用いて
+\par\smallskip\noindent\hspace*{3em}\(\overrightarrow{\mathrm{AL}}=\fbox{\strut \,⑲\,}\)，\(\overrightarrow{\mathrm{LC}}=\fbox{\strut \,⑳\,}\)
+\par\smallskip\noindent\hspace*{2em}と表せる。
+\par\medskip\noindent\hspace*{2em}したがって，\(\overrightarrow{\mathrm{AP}}\)を\(\overrightarrow{\mathrm{AK}}\)と\(\overrightarrow{\mathrm{AI}}\)を用いて表すと，
+\par\smallskip\noindent\hspace*{3em}\(\overrightarrow{\mathrm{AP}}=\fbox{\strut \,㉑\,}\,\overrightarrow{\mathrm{AK}}+\fbox{\strut \,㉒\,}\,\overrightarrow{\mathrm{AI}}\)
+\par\smallskip\noindent\hspace*{2em}である。ただし，\fbox{\strut \,㉑\,}と\fbox{\strut \,㉒\,}には\(s\)，\(t\)を用いず，既約分数を用いて答えよ。
+\par\medskip\noindent\hspace*{2em}また，直線\(\mathrm{AP}\)と直線\(\mathrm{KI}\)の交点を\(\mathrm{Q}\)とすると，点\(\mathrm{Q}\)は\fbox{\strut \,㉓\,}である。ただし，\fbox{\strut \,㉓\,}に当てはまるものを下の⓪～③の中から\(1\)つ選べ。
+\par\smallskip\noindent\hspace*{2em}{\renewcommand{\arraystretch}{1.35}%
+\begin{tabular}{@{}p{0.44\textwidth}p{0.44\textwidth}@{}}
+  ⓪\ 線分\(\mathrm{KI}\)を\(2:3\)に内分する点 & ①\ 線分\(\mathrm{KI}\)を\(3:2\)に内分する点 \\
+  ②\ 線分\(\mathrm{KI}\)を\(1:2\)に内分する点 & ③\ 線分\(\mathrm{KI}\)を\(2:1\)に内分する点 \\
+\end{tabular}}

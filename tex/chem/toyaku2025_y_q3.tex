@@ -1,0 +1,115 @@
+問１　真空にした \(2.0\,\mathrm{L}\) の密閉容器に同じ物質量の水素 \ce{H2} とヨウ素 \ce{I2} を封入し \(427\,^\circ\mathrm{C}\) に保つと，次第にヨウ化水素 HI を生じ，①式で示される可逆反応が平衡状態に達した。図はこのときの容器内の \ce{H2}，\ce{I2}，HI の濃度変化を示したものである。(1)～(5) に答えなさい。
+
+\[
+\ce{H2(\text{気}) + I2(\text{気}) <=> 2HI(\text{気})} \quad \cdots\ \text{①}
+\]
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+% shaded equilibrium region
+\fill[gray!25] (3.4,0) rectangle (4.8,3.2);
+\draw[dashed] (3.4,0) -- (3.4,3.2);
+% axes
+\draw[->, thick] (0,0) -- (5.1,0);
+\draw[->, thick] (0,0) -- (0,3.5);
+% curves: [HI] and [H2],[I2]
+\draw[very thick, domain=0:4.8, samples=80, smooth] plot (\x, {1.6*(1-exp(-1.35*\x))});
+\draw[very thick, domain=0:4.8, samples=80, smooth] plot (\x, {0.20+0.80*exp(-1.35*\x)});
+% dashed guide lines
+\draw[dashed] (0,3.2) -- (3.4,3.2);
+\draw[dashed] (0,0.4) -- (3.4,0.4);
+% ticks and labels
+\node[left] at (0,3.2) {1.6};
+\node[left] at (0,2.0) {1.0};
+\node[left] at (0,0.4) {0.20};
+\node[left] at (0,0) {0};
+\node[below] at (0,0) {0};
+\node[below] at (1.8,-0.05) {時間};
+\node[rotate=90, anchor=south] at (-0.75,1.7) {濃度〔\(\times 10^{2}\,\mathrm{mol/L}\)〕};
+% curve labels
+\node at (2.25,2.5) {[HI]};
+\node[align=center] at (2.2,1.15) {[\ce{H2}],[\ce{I2}]\\ {[\ce{H2}]$=$[\ce{I2}]}};
+\draw (1.75,1.65) -- (1.35,1.95);
+\draw (1.75,0.95) -- (1.3,0.95);
+% equilibrium labels
+\node at (4.1,2.9) {一定};
+\node at (4.1,1.7) {平衡状態};
+\node at (4.1,0.45) {一定};
+\end{tikzpicture}\\[2pt]
+図
+\end{center}
+
+(1)\ \ 最初に密閉容器に封入した \ce{H2} の物質量は何 mol か。最も近い数値を a～f から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.3cm}p{4.3cm}p{4.3cm}@{}}
+a\ \ \(1.0\times 10^{-3}\) & b\ \ \(2.0\times 10^{-3}\) & c\ \ \(5.0\times 10^{-3}\) \\
+d\ \ \(1.0\times 10^{-2}\) & e\ \ \(2.0\times 10^{-2}\) & f\ \ \(5.0\times 10^{-2}\) \\
+\end{tabular}
+\end{center}
+
+(2)\ \ 図の平衡状態のとき，密閉容器内の気体の全圧は何 Pa か。最も近い数値を a～f から選びなさい。ただし，気体定数 \(R\) は \(8.31\times 10^{3}\,\mathrm{Pa\cdot L/(K\cdot mol)}\) とする。
+
+\begin{center}
+\begin{tabular}{@{}p{4.3cm}p{4.3cm}p{4.3cm}@{}}
+a\ \ \(2.9\times 10^{4}\) & b\ \ \(5.8\times 10^{4}\) & c\ \ \(1.2\times 10^{5}\) \\
+d\ \ \(2.9\times 10^{6}\) & e\ \ \(5.8\times 10^{6}\) & f\ \ \(1.2\times 10^{7}\) \\
+\end{tabular}
+\end{center}
+
+(3)\ \ ①式で示される可逆反応の平衡定数 \(K\) の数値として，最も近いものを a～f から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.3cm}p{4.3cm}p{4.3cm}@{}}
+a\ \ \(1.3\times 10^{-2}\) & b\ \ \(1.5\times 10^{-2}\) & c\ \ 64 \\
+d\ \ 72 & e\ \ \(5.9\times 10^{3}\) & f\ \ \(8.0\times 10^{3}\) \\
+\end{tabular}
+\end{center}
+
+(4)\ \ ①式が平衡状態に達したのち，密閉容器内に少量の \ce{I2} を加え，温度を \(427\,^\circ\mathrm{C}\) に保ってしばらく放置した。このとき①式の平衡の変化として正しいものはどれか。a～c から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.5cm}p{4.5cm}p{4.5cm}@{}}
+a\ \ 左向きに移動する & b\ \ 変化しない & c\ \ 右向きに移動する \\
+\end{tabular}
+\end{center}
+
+(5)\ \ ①式が平衡状態に達したのち，密閉容器内に少量の HI を加え，温度を \(427\,^\circ\mathrm{C}\) に保ってしばらく放置した。HI を加えた後の平衡定数 \(K\) の値は，HI を加える前と比較してどう変化するか。a～c から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.5cm}p{4.5cm}p{4.5cm}@{}}
+a\ \ 小さくなる & b\ \ 変化しない & c\ \ 大きくなる \\
+\end{tabular}
+\end{center}
+
+問２　表は，圧力が \(1.0\times 10^{5}\,\mathrm{Pa}\) の窒素 \ce{N2} および酸素 \ce{O2} が水 \(1.0\,\mathrm{L}\) に溶けるそれぞれの物質量〔mol〕を，温度ごとに表したものである。(1) と (2) に答えなさい。
+
+\begin{center}
+表\\[3pt]
+\begin{tabular}{|c|c|c|}
+\hline
+温度〔\(^\circ\mathrm{C}\)〕 & \ce{N2}〔mol〕 & \ce{O2}〔mol〕 \\ \hline
+0 & \(1.1\times 10^{-3}\) & \(2.2\times 10^{-3}\) \\ \hline
+20 & \(0.71\times 10^{-3}\) & \(1.4\times 10^{-3}\) \\ \hline
+40 & \(0.55\times 10^{-3}\) & \(1.0\times 10^{-3}\) \\ \hline
+60 & \(0.48\times 10^{-3}\) & \(0.87\times 10^{-3}\) \\ \hline
+\end{tabular}
+\end{center}
+
+(1)\ \ \(0\,^\circ\mathrm{C}\)，\(P\)〔Pa〕で \(V\)〔L〕の水に溶ける \ce{N2} の物質量〔mol〕を表す式として正しいものはどれか。a～f から選びなさい。
+
+\begin{center}
+\begin{tabular}{@{}p{4.3cm}p{4.3cm}p{4.3cm}@{}}
+a\ \ \(\dfrac{1.1\times 10^{-5}}{PV}\) & b\ \ \(\dfrac{(1.1\times 10^{-5})V}{P}\) & c\ \ \((1.1\times 10^{-5})PV\) \\[14pt]
+d\ \ \(\dfrac{1.1\times 10^{-8}}{PV}\) & e\ \ \(\dfrac{(1.1\times 10^{-8})V}{P}\) & f\ \ \((1.1\times 10^{-8})PV\) \\
+\end{tabular}
+\end{center}
+
+(2)\ \ \ce{N2} と \ce{O2} の体積比が 1：4 である混合気体が，\(40\,^\circ\mathrm{C}\)，\(1.0\times 10^{5}\,\mathrm{Pa}\) で \(1.0\,\mathrm{L}\) の水と接している。この水に溶けている \ce{N2} と \ce{O2} の質量比の値（\ce{N2} の質量／\ce{O2} の質量）はいくらか。最も近い数値を a～f から選びなさい。ただし，原子量は \(\mathrm{N}=14\)，\(\mathrm{O}=16\) とする。
+
+\begin{center}
+\begin{tabular}{@{}p{4.3cm}p{4.3cm}p{4.3cm}@{}}
+a\ \ 0.12 & b\ \ 0.14 & c\ \ 0.55 \\
+d\ \ 1.5 & e\ \ 1.9 & f\ \ 2.2 \\
+\end{tabular}
+\end{center}

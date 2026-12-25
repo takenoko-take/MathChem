@@ -1,0 +1,106 @@
+以下の枠内の問題
+
+\medskip
+\noindent
+\sbox{2}{%
+  \begin{minipage}{416pt}
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt}
+    次の条件を満たす係数が整数の多項式 \(f(x)\) を考える。
+
+    \hspace{1em}\((\mathrm{I})\)\hspace{1em}\(f(0)\) は \(4\) で割り切れない。
+
+    \hspace{1em}\((\mathrm{II})\)\hspace{1em}方程式 \(f(x)=0\) は \(x=1\) で重解をもつ。
+
+    \hspace{1em}\((\mathrm{III})\)\hspace{1em}方程式 \(f(x)=x(x-1)(x-2)\) は異なる整数解をもつ。
+
+    このとき，\(f(4)\) を \(36\) で割ったときの余りを求めよ。
+  \end{minipage}%
+}%
+\begin{tikzpicture}
+  \node[draw, rounded corners=8pt, line width=0.6pt, inner xsep=12pt, inner ysep=13pt] (qbox) {\usebox{2}};
+  \node[fill=white, inner xsep=5pt, inner ysep=1pt, anchor=west]
+    at ([xshift=16pt]qbox.north west) {\textbf{問題}};
+\end{tikzpicture}
+
+\medskip
+に対する右の答案 A に対して，\(2\) つの下線部 (a) および (b) の詳しい証明を与えよ。ただし，\(2\) つの波線部の事実は証明なしに用いてよい。
+
+\medskip
+\noindent
+\sbox{2}{%
+  \begin{minipage}{416pt}
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{4pt}
+    \fontsize{12bp}{19bp}\selectfont
+    　条件 \((\mathrm{II})\) より，因数定理を用いれば \(f(x)=(x-1)^2 g(x)\) を満たす%
+    \sbox{0}{係数が整数の多項式 \(g(x)\) が存在する。}%
+    \begin{tikzpicture}[baseline=(t.base)]
+      \node[anchor=base west, inner sep=0pt, outer sep=0pt] (t) at (0,0) {\usebox{0}};
+      \draw[line width=0.45pt] plot[smooth, domain=0:{\wd0/1pt-4}, samples=121]
+        ({\x pt}, {-3.0pt + 0.65pt*sin(\x*60)});
+    \end{tikzpicture}%
+    このとき，条件 \((\mathrm{III})\) を満たす整数解の中で \(1\) 以外の解 \(x_0\) をとれば，
+
+    \vspace{2pt}
+    \hspace{2.5em}\((x_0-1)g(x_0)=x_0(x_0-2)\cdots\cdots(\#)\)
+    \vspace{2pt}
+
+    が成立する。ここで，\(g(x_0)\) は整数であるから，%
+    \sbox{0}{式 \((\#)\) を満たす \(x_0\) は \(0\) または}%
+    \begin{tikzpicture}[baseline=(t.base)]
+      \node[anchor=base west, inner sep=0pt, outer sep=0pt] (t) at (0,0) {\usebox{0}};
+      \draw[line width=0.45pt] (0,-2.9pt) -- (\wd0,-2.9pt);
+      \node[anchor=north east, inner sep=0pt, font=\scriptsize] at (1pt,-3.7pt) {(a)};
+    \end{tikzpicture}\allowbreak%
+    \sbox{0}{\(2\) である。}%
+    \begin{tikzpicture}[baseline=(t.base)]
+      \node[anchor=base west, inner sep=0pt, outer sep=0pt] (t) at (0,0) {\usebox{0}};
+      \draw[line width=0.45pt] (0,-2.9pt) -- (\wd0-4pt,-2.9pt);
+    \end{tikzpicture}%
+    もし \(x_0=0\) とすれば，\(f(0)=0\) となり，この値は \(4\) で割り切れるから，条件 \((\mathrm{I})\) に反する。ゆえに \(x_0\neq 0\) であるから \(x_0=2\) であり，このとき，式 \((\#)\) より
+
+    \vspace{2pt}
+    \hspace{2.5em}\(g(2)=0\)
+    \vspace{2pt}
+
+    であるから，再び因数定理を用いれば，
+
+    \vspace{2pt}
+    \hspace{2.5em}\(g(x)=(x-2)h(x)\)
+    \vspace{2pt}
+
+    を満たす%
+    \sbox{0}{係数が整数の多項式 \(h(x)\) が存在する。}%
+    \begin{tikzpicture}[baseline=(t.base)]
+      \node[anchor=base west, inner sep=0pt, outer sep=0pt] (t) at (0,0) {\usebox{0}};
+      \draw[line width=0.45pt] plot[smooth, domain=0:{\wd0/1pt-4}, samples=121]
+        ({\x pt}, {-3.0pt + 0.65pt*sin(\x*60)});
+    \end{tikzpicture}%
+    よって，
+
+    \vspace{2pt}
+    \hspace{2.5em}\(f(x)=(x-1)^2(x-2)h(x)\)
+    \vspace{2pt}
+
+    と表すことができるから，%
+    \sbox{0}{\(h(4)\) は奇数である。}%
+    \begin{tikzpicture}[baseline=(t.base)]
+      \node[anchor=base west, inner sep=0pt, outer sep=0pt] (t) at (0,0) {\usebox{0}};
+      \draw[line width=0.45pt] (0,-2.9pt) -- (\wd0-4pt,-2.9pt);
+      \node[anchor=north east, inner sep=0pt, font=\scriptsize] at (1pt,-3.7pt) {(b)};
+    \end{tikzpicture}%
+    以上より，整数 \(m\) を用いて \(h(4)=2m+1\) とおけば
+
+    \vspace{2pt}
+    \hspace{2.5em}\(f(4)=18h(4)=36m+18\)
+    \vspace{2pt}
+
+    であるから，\(f(4)\) を \(36\) で割ったときの余りは \(18\) である。
+  \end{minipage}%
+}%
+\begin{tikzpicture}
+  \node[draw, rounded corners=8pt, line width=0.6pt, inner xsep=12pt, inner ysep=14pt] (abox) {\usebox{2}};
+  \node[fill=white, inner xsep=5pt, inner ysep=1pt, anchor=west]
+    at ([xshift=16pt]abox.north west) {\textbf{答案 A}};
+\end{tikzpicture}

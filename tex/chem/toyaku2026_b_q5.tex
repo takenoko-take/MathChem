@@ -1,0 +1,170 @@
+問1〜問3に答えなさい。
+
+\medskip
+\noindent 問1\quad 次の文を読み，(1) と (2) に答えなさい。
+
+\medskip
+適切な触媒を用いて \fbox{\makebox[1.8em]{\strut ア}} に酢酸を付加させて得た酢酸ビニルの付加重合によって，ポリ酢酸ビニルが得られる。得られたポリ酢酸ビニルを水酸化ナトリウム水溶液で \fbox{\makebox[1.8em]{\strut イ}} すると，ポリビニルアルコールが生成する。繊維状に固めたポリビニルアルコールにホルムアルデヒド水溶液を反応させて \fbox{\makebox[1.8em]{\strut ウ}} すると，ビニロンが得られる。ポリビニルアルコール \(88.0\,\mathrm{g}\) からビニロン \(92.8\,\mathrm{g}\) が生成したとすると，ポリビニルアルコール中のヒドロキシ基のうち \fbox{\makebox[1.8em]{\strut エ}} \(\%\) が反応したことになる。
+
+\begin{center}
+\begin{tikzpicture}[scale=0.84, line width=0.65pt, >=stealth]
+  % --- Row 1: ア -> 酢酸ビニル -> ポリ酢酸ビニル ---
+  \node[draw, minimum width=1.65cm, minimum height=0.68cm] (boxA) at (0,0) {ア};
+
+  \draw[->] (1.25,0) -- (2.95,0);
+  \node[above] at (2.10,0.08) {\small 酢酸};
+  \node[below] at (2.10,-0.08) {\small\textbf{付加}};
+
+  % Vinyl acetate
+  \node[inner sep=1.2pt] (vaL) at (3.68,0.12) {\small \(\mathrm{CH_2}\)};
+  \node[inner sep=1.2pt] (vaC) at (4.58,0.12) {\small \(\mathrm{CH}\)};
+  \draw ([yshift=0.045cm]vaL.east) -- ([yshift=0.045cm]vaC.west);
+  \draw ([yshift=-0.045cm]vaL.east) -- ([yshift=-0.045cm]vaC.west);
+  \node[inner sep=1.2pt, anchor=west] (vaO) at (4.35,-0.55) {\small \(\mathrm{OCOCH_3}\)};
+  \draw (4.58,-0.08) -- (4.58,-0.34);
+  \node at (4.45,-1.15) {\small 酢酸ビニル};
+
+  % Bent arrow to poly(vinyl acetate)
+  \draw[->] (5.28,0.12) -- (8.85,0.12) -- (8.85,-1.55);
+  \node[below] at (6.95,0.04) {\small\textbf{付加重合}};
+
+  % --- Row 2: ポリビニルアルコール <- ポリ酢酸ビニル ---
+  % Poly(vinyl alcohol) left
+  \draw (-0.82,-2.45) -- (3.12,-2.45);
+  \node[fill=white, inner sep=1.2pt] at (-0.15,-2.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (pva2n) at (0.72,-2.45) {\small \(\mathrm{CH}\)};
+  \node[fill=white, inner sep=1.2pt] at (1.60,-2.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (pva4n) at (2.48,-2.45) {\small \(\mathrm{CH}\)};
+  \draw (pva2n.south) -- (0.72,-2.95);
+  \draw (pva4n.south) -- (2.48,-2.95);
+  \node[inner sep=1.2pt] at (0.72,-3.18) {\small \(\mathrm{OH}\)};
+  \node[inner sep=1.2pt] at (2.48,-3.18) {\small \(\mathrm{OH}\)};
+  % Brackets
+  \draw (-0.52,-2.12) -- (-0.68,-2.12) -- (-0.68,-3.42) -- (-0.52,-3.42);
+  \draw (2.78,-2.12) -- (2.94,-2.12) -- (2.94,-3.42) -- (2.78,-3.42);
+  \node[anchor=west, inner sep=1pt] at (2.96,-3.38) {\footnotesize \(n\)};
+  \node at (1.13,-3.85) {\small ポリビニルアルコール};
+
+  % Arrow from PVAc to PVA (pointing left)
+  \draw[->] (5.48,-2.65) -- (3.32,-2.65);
+  \node[above] at (4.40,-2.56) {\small \(\ce{NaOH\ aq}\)};
+  \node[draw, minimum width=0.82cm, minimum height=0.62cm] at (4.40,-3.18) {\small イ};
+
+  % Poly(vinyl acetate) right
+  \draw (5.68,-2.45) -- (11.18,-2.45);
+  \node[fill=white, inner sep=1.2pt] at (6.35,-2.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (pvac2) at (7.30,-2.45) {\small \(\mathrm{CH}\)};
+  \node[fill=white, inner sep=1.2pt] at (8.35,-2.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (pvac4) at (9.35,-2.45) {\small \(\mathrm{CH}\)};
+  \draw (pvac2.south) -- (7.30,-2.95);
+  \draw (pvac4.south) -- (9.35,-2.95);
+  \node[inner sep=1.2pt, anchor=west] at (7.08,-3.18) {\small \(\mathrm{OCOCH_3}\)};
+  \node[inner sep=1.2pt, anchor=west] at (9.13,-3.18) {\small \(\mathrm{OCOCH_3}\)};
+  % Brackets
+  \draw (5.98,-2.12) -- (5.82,-2.12) -- (5.82,-3.42) -- (5.98,-3.42);
+  \draw (10.82,-2.12) -- (10.98,-2.12) -- (10.98,-3.42) -- (10.82,-3.42);
+  \node[anchor=west, inner sep=1pt] at (11.00,-3.38) {\footnotesize \(n\)};
+  \node at (8.40,-3.85) {\small ポリ酢酸ビニル};
+
+  % --- Down arrow to Vinylon ---
+  \draw[->] (1.13,-4.20) -- (1.13,-5.75);
+  \node[anchor=west] at (1.28,-4.62) {\small \(\ce{HCHO\ aq}\)};
+  \node[draw, minimum width=0.82cm, minimum height=0.62cm, anchor=west] at (1.35,-5.22) {\small ウ};
+
+  % --- Row 3: ビニロン ---
+  % Left block (unreacted OH)
+  \draw (-0.82,-6.45) -- (3.06,-6.45);
+  \node[fill=white, inner sep=1.2pt] at (-0.15,-6.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (v2) at (0.72,-6.45) {\small \(\mathrm{CH}\)};
+  \node[fill=white, inner sep=1.2pt] at (1.60,-6.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (v4) at (2.48,-6.45) {\small \(\mathrm{CH}\)};
+  \draw (v2.south) -- (0.72,-6.95);
+  \draw (v4.south) -- (2.48,-6.95);
+  \node[inner sep=1.2pt] at (0.72,-7.18) {\small \(\mathrm{OH}\)};
+  \node[inner sep=1.2pt] at (2.48,-7.18) {\small \(\mathrm{OH}\)};
+  \draw (-0.52,-6.12) -- (-0.68,-6.12) -- (-0.68,-7.42) -- (-0.52,-7.42);
+  \draw (2.78,-6.12) -- (2.94,-6.12) -- (2.94,-7.42) -- (2.78,-7.42);
+  \node[anchor=west, inner sep=1pt] at (2.96,-7.38) {\footnotesize \(x\)};
+
+  % Dashed connector
+  \draw[dashed] (3.06,-6.45) -- (3.85,-6.45);
+
+  % Right block (acetalized)
+  \draw (3.85,-6.45) -- (7.80,-6.45);
+  \node[fill=white, inner sep=1.2pt] at (4.52,-6.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (va2) at (5.40,-6.45) {\small \(\mathrm{CH}\)};
+  \node[fill=white, inner sep=1.2pt] at (6.28,-6.45) {\small \(\mathrm{CH_2}\)};
+  \node[fill=white, inner sep=1.2pt] (va4) at (7.16,-6.45) {\small \(\mathrm{CH}\)};
+  \draw (va2.south) -- (5.40,-6.95);
+  \draw (va4.south) -- (7.16,-6.95);
+  \node[inner sep=1.2pt] (voL) at (5.40,-7.18) {\small \(\mathrm{O}\)};
+  \node[inner sep=1.2pt] (vCH2) at (6.28,-7.18) {\small \(\mathrm{CH_2}\)};
+  \node[inner sep=1.2pt] (voR) at (7.16,-7.18) {\small \(\mathrm{O}\)};
+  \draw (voL.east) -- (vCH2.west);
+  \draw (vCH2.east) -- (voR.west);
+  \draw (4.15,-6.12) -- (3.99,-6.12) -- (3.99,-7.42) -- (4.15,-7.42);
+  \draw (7.46,-6.12) -- (7.62,-6.12) -- (7.62,-7.42) -- (7.46,-7.42);
+  \node[anchor=west, inner sep=1pt] at (7.64,-7.38) {\footnotesize \(y\)};
+
+  \node[anchor=west] at (8.35,-7.25) {\small \(x + y = n\)};
+  \node at (3.60,-8.05) {\small ビニロン};
+\end{tikzpicture}
+\end{center}
+
+\medskip
+\begin{enumerate}
+\item[(1)] \fbox{\makebox[1.8em]{\strut ア}}〜\fbox{\makebox[1.8em]{\strut ウ}} にあてはまる語の組合せ a〜h のうち，正しいものを選びなさい。
+
+\medskip
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|}
+\cline{2-4}
+\multicolumn{1}{c|}{} & \makebox[8em]{\fbox{\makebox[1.6em]{\strut ア}}} & \makebox[9em]{\fbox{\makebox[1.6em]{\strut イ}}} & \makebox[7em]{\fbox{\makebox[1.6em]{\strut ウ}}} \\
+\hline
+a & アセチレン & 加水分解（けん化） & エステル化 \\
+\hline
+b & アセチレン & 加水分解（けん化） & アセタール化 \\
+\hline
+c & アセチレン & 脱水縮合 & エステル化 \\
+\hline
+d & アセチレン & 脱水縮合 & アセタール化 \\
+\hline
+e & エテン（エチレン） & 加水分解（けん化） & エステル化 \\
+\hline
+f & エテン（エチレン） & 加水分解（けん化） & アセタール化 \\
+\hline
+g & エテン（エチレン） & 脱水縮合 & エステル化 \\
+\hline
+h & エテン（エチレン） & 脱水縮合 & アセタール化 \\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\item[(2)] \fbox{\makebox[1.8em]{\strut エ}} にあてはまる最も近い数値を a〜f から選びなさい。ただし，原子量は \(\mathrm{H}=1.0\)，\(\mathrm{C}=12\)，\(\mathrm{O}=16\) とする。
+
+\medskip
+\begin{tabular}{@{}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
+a\quad \(15\) & b\quad \(30\) & c\quad \(40\) \\[4pt]
+d\quad \(50\) & e\quad \(60\) & f\quad \(95\)
+\end{tabular}
+\end{enumerate}
+
+\medskip
+\noindent 問2\quad 糖 a〜e のうち，その水溶液が還元性を示すものを 1 つ選びなさい。
+
+\medskip
+\begin{tabular}{@{}p{0.28\linewidth}p{0.28\linewidth}p{0.28\linewidth}@{}}
+a\quad アミロース & b\quad グリコーゲン & c\quad スクロース \\[4pt]
+d\quad トレハロース & e\quad ラクトース &
+\end{tabular}
+
+\medskip
+\noindent 問3\quad 鎖状のトリペプチド X を完全に加水分解したところ，グリシンとアラニンの 2 種類のアミノ酸が得られた。X として考えられるトリペプチドは何種類あるか。a〜f から選びなさい。ただし，立体異性体については考えないものとする。
+
+\medskip
+\begin{tabular}{@{}p{0.25\linewidth}p{0.25\linewidth}p{0.25\linewidth}@{}}
+a\quad \(2\) & b\quad \(3\) & c\quad \(4\) \\[4pt]
+d\quad \(5\) & e\quad \(6\) & f\quad \(7\)
+\end{tabular}

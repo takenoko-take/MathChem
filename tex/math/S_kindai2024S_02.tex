@@ -1,0 +1,31 @@
+{%
+\setlength{\fboxrule}{1.0pt}%
+\setlength{\fboxsep}{2pt}%
+1円，5円，10円，50円，100円，500円の6種類のコインから4枚を選び，下の図のような4つの領域（左上，右上，左下，右下）に1枚ずつ置く。このとき，左上と右上の領域に置かれたコインの合計金額を \(a\) 円，左下と右下の領域に置かれたコインの合計金額を \(b\) 円，左上と左下の領域に置かれたコインの合計金額を \(c\) 円，右上と右下の領域に置かれたコインの合計金額を \(d\) 円とする。
+
+\vspace{10pt}
+{\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[line width=0.6pt] (0,0) rectangle (2.0,2.0);
+  \draw[line width=0.6pt] (1.0,0) -- (1.0,2.0);
+  \draw[line width=0.6pt] (0,1.0) -- (2.0,1.0);
+\end{tikzpicture}
+\par}
+\vspace{12pt}
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.2em, labelsep=0.7em, itemsep=10pt, topsep=4pt]
+\item 6種類のコインがそれぞれ1枚ずつある場合を考える。
+\begin{enumerate}[label=(\roman*), leftmargin=2.0em, labelsep=0.6em, itemsep=7pt, topsep=6pt]
+\item 置き方の総数は \fbox{\strut\enspace アイウ\enspace} 通りである。
+\item \(a\) と \(b\) がどちらも10の倍数となるとき，4枚のコインの合計金額は常に \fbox{\strut\enspace エオカ\enspace} 円であり，そのような置き方の総数は \fbox{\strut\enspace キク\enspace} 通りである。
+\item \(a\) と \(b\) がどちらも偶数となり，\(c\) と \(d\) がどちらも奇数となる置き方の総数は \fbox{\strut\enspace ケコ\enspace} 通りである。
+\item \(a\) と \(b\) のどちらかが500より大きく，\(c\) と \(d\) のどちらかが100未満となる置き方の総数は \fbox{\strut\enspace サシス\enspace} 通りである。
+\end{enumerate}
+
+\item 6種類のコインがそれぞれ4枚ずつある場合を考える。
+\begin{enumerate}[label=(\roman*), leftmargin=2.0em, labelsep=0.6em, itemsep=7pt, topsep=6pt]
+\item 置き方の総数は \fbox{\strut\enspace セソタチ\enspace} 通りである。
+\item \(a\) が偶数，\(b\) が5の倍数，\(c\) が10の倍数，\(d\) が100の倍数となる置き方の総数は \fbox{\strut\enspace ツテ\enspace} 通りである。そのような置き方のうち，4枚のコインの合計金額の最小値は \fbox{\strut\enspace トナニ\enspace} 円である。
+\end{enumerate}
+\end{enumerate}
+}

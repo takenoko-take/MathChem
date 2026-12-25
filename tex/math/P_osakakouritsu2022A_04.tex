@@ -1,0 +1,42 @@
+実数\(t\)に対して，
+\par\smallskip
+\hspace*{2em}\(f(t)=2\cos t+\cos 2t\)，\(g(t)=2\sin t-\sin 2t\)
+\par\smallskip
+とおく。\(t\)を媒介変数として\(x=f(t)\)，\(y=g(t)\)で表される\(xy\)平面上の曲線のうち，
+\par\smallskip
+\hspace*{2em}\(\displaystyle 0<t<\dfrac{2}{3}\pi\)，\(\displaystyle \dfrac{2}{3}\pi<t<\dfrac{4}{3}\pi\)，\(\displaystyle \dfrac{4}{3}\pi<t<2\pi\)
+\par\smallskip
+の部分をそれぞれ\(C_0\)，\(C_1\)，\(C_2\)とする。また，\(0<\alpha<\dfrac{2}{3}\pi\)を満たす定数\(\alpha\)に対して，点\((f(\alpha),\,g(\alpha))\)における\(C_0\)の接線を\(L_\alpha\)とする。次の問いに答えよ。
+\begin{enumerate}[label=(\arabic*),leftmargin=2.4em,labelsep=0.6em,itemsep=0.45\baselineskip,topsep=0.45\baselineskip]
+\item 次の等式を示せ。
+\par\smallskip
+\hspace*{2em}\(\displaystyle f(t)\sin\dfrac{\alpha}{2}+g(t)\cos\dfrac{\alpha}{2}=2\sin\left(t+\dfrac{\alpha}{2}\right)-\sin\left(2t-\dfrac{\alpha}{2}\right)\)
+\item 次の等式を示せ。
+\par\smallskip
+\hspace*{2em}\(\displaystyle (f(t)-f(\alpha))\sin\dfrac{\alpha}{2}+(g(t)-g(\alpha))\cos\dfrac{\alpha}{2}=4\left(\sin\dfrac{t-\alpha}{2}\right)^2\sin\left(t+\dfrac{\alpha}{2}\right)\)
+\item 接線\(L_\alpha\)の傾きを\(\tan\theta\)と表す。ただし\(-\dfrac{\pi}{2}<\theta<\dfrac{\pi}{2}\)とする。このとき，\(\theta\)を\(\alpha\)を用いて表せ。
+\item \(L_\alpha\)と\(C_1\)の交点を\(\mathrm{P}_1\)とし，\(L_\alpha\)と\(C_2\)の交点を\(\mathrm{P}_2\)とするとき，線分\(\mathrm{P}_1\mathrm{P}_2\)の長さは\(\alpha\)によらず一定であることを示せ。
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[x=0.95cm,y=0.95cm,>=latex]
+\draw[->] (-3.0,0) -- (3.5,0) node[below] {\(x\)};
+\draw[->] (0,-2.9) -- (0,2.9) node[left] {\(y\)};
+\node[below left] at (0,0) {\(\mathrm{O}\)};
+\draw[domain=0:120,samples=80,variable=\t] plot ({2*cos(\t)+cos(2*\t)},{2*sin(\t)-sin(2*\t)});
+\draw[domain=120:240,samples=80,variable=\t] plot ({2*cos(\t)+cos(2*\t)},{2*sin(\t)-sin(2*\t)});
+\draw[domain=240:360,samples=80,variable=\t] plot ({2*cos(\t)+cos(2*\t)},{2*sin(\t)-sin(2*\t)});
+\draw (-3.0,2.887) -- (3.5,-0.866);
+\fill (-1.232,1.866) circle (1.6pt);
+\fill (0.5,0.866) circle (1.6pt);
+\fill (2.232,-0.134) circle (1.6pt);
+\node[below left=1pt] at (-1.232,1.866) {\(\mathrm{P}_1\)};
+\node[above right=1pt] at (0.5,0.866) {\((f(\alpha),\,g(\alpha))\)};
+\node[below=2pt] at (2.232,-0.134) {\(\mathrm{P}_2\)};
+\node at (2.25,0.45) {\(C_0\)};
+\node at (-1.4,-0.35) {\(C_1\)};
+\node at (0.8,-1.15) {\(C_2\)};
+\node[below] at (3.0,-0.65) {\(L_\alpha\)};
+\end{tikzpicture}
+\par\smallskip
+\(C_0\)，\(C_1\)，\(C_2\)の概形
+\end{center}

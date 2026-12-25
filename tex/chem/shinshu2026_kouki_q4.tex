@@ -1,0 +1,93 @@
+次の文章を読み，設問(1)～(7)に答えよ。
+
+グルコースやフルクトースは単糖類である。水溶液中でグルコースは，六員環の環状構造の $\alpha$-グルコース，$\beta$-グルコースと鎖状構造のグルコースの3種類の異性体が平衡状態で存在する（図3）。フルクトースはグルコースの（ア）異性体であり，水溶液中では六員環の環状構造，鎖状構造，または五員環の環状構造の，合計（イ）種類の異性体混合物として存在する。スクロースは二糖類であり，$\alpha$-グルコースの $\mathrm{C}^1$ に結合した \ce{-OH} と，五員環構造の $\beta$-フルクトースの $\mathrm{C}^2$ に結合した \ce{-OH} との間で縮合したものである。スクロースは①\underline{酵素}である（ウ）の作用により②\underline{加水分解される}。酵素が触媒として作用する物質を（エ）といい，（エ）は酵素の（オ）に特異的に結合し触媒作用を受ける。多くの場合，酵素の反応速度は温度が上がると大きくなるが，ある温度以上では逆に反応速度は低下し始め，③\underline{さらに温度}\allowbreak \underline{を上げると}\allowbreak \underline{酵素が失活}\allowbreak \underline{し，反応は}\allowbreak \underline{全く進行し}\allowbreak \underline{なくなる}。多糖類の④\underline{デンプン}は，数百～数万個の $\alpha$-グルコースが繰り返し縮合した高分子化合物である。
+
+\begin{center}
+\begin{tikzpicture}[x=.84cm,y=.84cm,every node/.style={inner sep=1.15pt,font=\small}]
+\foreach \x/\form in {0/ring,4.25/chain} {
+  \begin{scope}[xshift=\x cm]
+  \node (c1) at (1.1,0) {\ce{C}};
+  \node (c2) at (.6,-.84) {\ce{C}};
+  \node (c3) at (-.6,-.84) {\ce{C}};
+  \node (c4) at (-1.1,0) {\ce{C}};
+  \node (c5) at (-.6,.84) {\ce{C}};
+  \node (o) at (.6,.84) {\ifdim\x pt=0pt\ce{O}\else\ce{OH}\fi};
+  \draw (c5) -- (o) (c5) -- (c4);
+  \draw[line width=2pt] (c3) -- (c2);
+  \fill (c4.south east) -- (c3.north east) -- (c3.north west) -- cycle;
+  \fill (c1.south west) -- (c2.north east) -- (c2.north west) -- cycle;
+  \draw (c5) -- ++(0,.64) node[above] {\ce{CH2OH}};
+  \draw (c5) -- ++(0,-.58) node[below] {\ce{H}};
+  \draw (c4) -- ++(-.3,.53) node[above] {\ce{H}};
+  \draw (c4) -- ++(-.3,-.53) node[below] {\ce{HO}};
+  \draw (c3) -- ++(0,.51) node[above] {\ce{OH}};
+  \draw (c3) -- ++(0,-.51) node[below] {\ce{H}};
+  \draw (c2) -- ++(0,.51) node[above] {\ce{H}};
+  \draw (c2) -- ++(0,-.51) node[below] {\ce{OH}};
+  \draw (c1) -- ++(.31,.53) node[above] {\ce{H}};
+  \ifdim\x pt=0pt
+    \draw (c1) -- (o);
+    \draw (c1) -- ++(.31,-.53) node[below] {\ce{OH}};
+    \node at (0,-2.13) {$\alpha$-グルコース};
+  \else
+    \draw[double] (c1) -- ++(.31,-.53) node[below] {\ce{O}};
+    \node[align=center] at (0,-2.36) {グルコース\\（鎖状構造）};
+  \fi
+  \end{scope}
+}
+\draw[->] (2.11,.09) -- (3.04,.09);
+\draw[<-] (2.11,-.09) -- (3.04,-.09);
+\draw[->] (7.16,.09) -- (8.09,.09);
+\draw[<-] (7.16,-.09) -- (8.09,-.09);
+\node[right] at (8.27,0) {$\beta$-グルコース};
+\end{tikzpicture}
+
+図3　水溶液中のグルコースの構造変換
+\end{center}
+
+\noindent (1)　空欄（ア）～（オ）にあてはまる適切な語句または数字を答えよ。
+
+\noindent (2)　図3の構造式にならい，$\beta$-グルコースの構造式を書け。
+
+\noindent (3)　次の $\beta$-フルクトースの構造式を参考にし，解答用紙の図に原子または原子団を記入してスクロースの構造式を完成させよ。
+
+\begin{center}
+\begin{tikzpicture}[x=.84cm,y=.84cm,every node/.style={inner sep=1.2pt}]
+\node (o) at (0,.88) {\ce{O}};
+\node (c2) at (1.25,0) {\ce{C}};
+\node (c3) at (.64,-.95) {\ce{C}};
+\node (c4) at (-.64,-.95) {\ce{C}};
+\node (c5) at (-1.25,0) {\ce{C}};
+\draw (c5) -- (o) -- (c2);
+\draw[line width=2pt] (c4) -- (c3);
+\fill (c5.south east) -- (c4.north east) -- (c4.north west) -- cycle;
+\fill (c2.south west) -- (c3.north east) -- (c3.north west) -- cycle;
+\draw (c5) -- ++(-.36,.55) node[above left] {\ce{HOH2C}};
+\draw (c5) -- ++(-.36,-.55) node[below] {\ce{H}};
+\draw (c2) -- ++(.36,.55) node[above] {\ce{OH}};
+\draw (c2) -- ++(.36,-.55) node[right] {\ce{CH2OH}};
+\draw (c4) -- ++(0,.52) node[above] {\ce{H}};
+\draw (c4) -- ++(0,-.52) node[below] {\ce{OH}};
+\draw (c3) -- ++(0,.52) node[above] {\ce{HO}};
+\draw (c3) -- ++(0,-.52) node[below] {\ce{H}};
+\node at (0,-2.28) {$\beta$-フルクトース};
+\end{tikzpicture}
+\end{center}
+
+\noindent (4)　下線部①について記した次の(a)～(e)の文中で，下線部が正しい場合は○を，誤っている場合は$\times$を記せ。また，誤っている場合は下線部の内容を修正せよ。
+
+(a)　だ液に含まれるアミラーゼは\underline{タンパク質}\allowbreak \underline{をアミノ酸}に分解する。
+
+(b)　酵素の高次構造として，$\alpha$-ヘリックスや $\beta$-シートとよばれる\underline{二次構造}がある。
+
+(c)　加水分解酵素であるペプシンの最適pHは\underline{7付近}である。
+
+(d)　酵素水溶液に水酸化ナトリウム水溶液と\underline{硫酸銅（I}\allowbreak \underline{I）水溶液}を加えると，赤紫色を呈する。
+
+(e)　酵素を構成するアミノ酸のうち，リシンをpH 6.0の水溶液中で電気泳動したら，\underline{陰極に移動した}。
+
+\noindent (5)　下線部②のスクロースの加水分解について，反応の前後で糖類の構造と還元性はどのように変化するか。90字以内で答えよ。
+
+\noindent (6)　下線部③の理由を，25字以内で答えよ。
+
+\noindent (7)　下線部④について，デンプンを完全に加水分解するとグルコースとなる。この反応を化学反応式で示せ。デンプンの重合度は $n$ と表記せよ。また，この反応によって $18.0\,\mathrm{g}$ のデンプンから何 $\mathrm{g}$ のグルコースが生成するか有効数字2桁の数値で求めよ。計算過程も示せ。

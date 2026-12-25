@@ -1,0 +1,111 @@
+問1～問7に記号で答えなさい。
+
+問1　分子式が \ce{C7H12} で二重結合を1つもち，六員環構造を有する化合物には何種類の構造異性体があるか。a～e から選びなさい。ただし，立体異性体は考えないものとする。
+\begin{center}
+\begin{tabular}{lllll}
+a\quad 2&b\quad 3&c\quad 4&d\quad 5&e\quad 6
+\end{tabular}
+\end{center}
+
+問2　アルコールに関する記述 a～e のうち，正しいものを1つ選びなさい。
+\begin{itemize}
+\item[a] エタノールは，触媒を用いてアセチレンに水を付加させると得られる。
+\item[b] エタノールと濃硫酸の混合物を \(130\)～\(140\,^\circ\mathrm{C}\) で加熱すると，エチレンが得られる。
+\item[c] エタノールはヨードホルム反応を示す。
+\item[d] 1-ブタノールに対して同体積の水を加えると，それぞれの液体は混じり合い均一となる。
+\item[e] 2-プロパノールは，硫酸酸性の二クロム酸カリウム水溶液によりプロピオン酸に酸化される。
+\end{itemize}
+
+問3　芳香族化合物に関する記述 a～e のうち，\textbf{誤っているもの}を1つ選びなさい。
+\begin{itemize}
+\item[a] クメンは，触媒を用いてベンゼンとプロペンを反応させると得られる。
+\item[b] \(o\)-クレゾールは，塩化鉄（Ⅲ）水溶液と反応して特有の色を呈す。
+\item[c] テレフタル酸は，加熱すると分子内で水1分子がとれて酸無水物になる。
+\item[d] 無水フタル酸は，酸化バナジウム（Ⅴ）を用いてナフタレンを酸化すると得られる。
+\item[e] ナトリウムフェノキシドを高温・高圧のもとで二酸化炭素と反応させると，サリチル酸ナトリウムが得られる。
+\end{itemize}
+
+問4　芳香族化合物 a～e のうち，\(25\,^\circ\mathrm{C}\) で水と反応してフェノールを生成するものを1つ選びなさい。
+\begin{center}
+\setchemfig{atom sep=1.45em}
+\begin{tabular}{@{}l c l c l c@{}}
+a & \chemfig{*6(-=-(-Cl)=-=)} &
+b & \chemfig{*6(-=-(-N^{+}~[:0,1.4]N)=-=)}\raisebox{1.4em}{\,\ce{Cl-}} &
+c & \chemfig{*6(-=-(-SO_3^{-})=-=)}\raisebox{1.4em}{\,\ce{Na+}}\\[8pt]
+d & \chemfig{*6(-=-=(-[:90,,,2]CH_3CHCH_3)-=)} &
+e & \chemfig{*6(-=-(-NH_3^{+})=-=)}\raisebox{1.4em}{\,\ce{Cl-}} &&
+\end{tabular}
+\end{center}
+
+問5　図に示した化学式で表される油脂 \(0.200\,\mathrm{mol}\) に水素を付加して飽和脂肪酸だけからなる油脂をつくった。付加した水素は \(0\,^\circ\mathrm{C}\), \(1.013 \times 10^{5}\,\mathrm{Pa}\) の状態（標準状態）で何 \(\mathrm{L}\) か。最も近い数値を a～f から選びなさい。ただし，標準状態における気体のモル体積は \(22.4\,\mathrm{L/mol}\) とする。
+\begin{center}
+\begin{tikzpicture}[atom/.style={inner sep=1.3pt}]
+\foreach \y/\acyl/\carbon/\row in {0/C17H33CO/CH2/top,-.55/C17H29CO/CH/middle,-1.10/C15H31CO/CH2/bottom}{
+  \node[atom,anchor=east] (acyl-\row) at (0,\y) {\ce{\acyl}};
+  \node[atom] (oxygen-\row) at (.37,\y) {\ce{O}};
+  \node[atom,anchor=west] (carbon-\row) at (.74,\y) {\ce{\carbon}};
+  \draw (acyl-\row)--(oxygen-\row)--(carbon-\row);
+}
+\draw ([xshift=3pt]carbon-top.south west)--([xshift=3pt]carbon-middle.north west)
+      ([xshift=3pt]carbon-middle.south west)--([xshift=3pt]carbon-bottom.north west);
+\end{tikzpicture}
+
+\smallskip
+図
+
+\medskip
+\begin{tabular}{lll}
+a\quad 4.48&b\quad 8.96&c\quad 13.4\\
+d\quad 17.9&e\quad 22.4&f\quad 26.9
+\end{tabular}
+\end{center}
+
+問6　反応式 a～e のうち，生成する有機化合物が\textbf{誤っているもの}を1つ選びなさい。
+\begin{center}
+\small
+\setchemfig{atom sep=1.25em}
+\begin{tabular}{@{}l l c l@{}}
+a & \ce{CH#CH} &
+\(\xrightarrow{\ce{2Br2}}\) &
+\chemfig{CHBr_2-[:0,2.5]CHBr_2}\\[10pt]
+b & \chemfig{CH_3-C(=[:90]O)-O-CH_3} &
+\(\xrightarrow{\ce{NaOH},\ \ce{I2}}\) &
+\ce{CHI3}\ \(+\)\ \chemfig{NaO-C(=[:90]O)-O-CH_3}\\[10pt]
+c & \chemfig{*6(-=-=-=)} &
+\(\xrightarrow{\ce{3Cl2},\ \text{紫外線}}\) &
+\begin{tikzpicture}[baseline=-.4ex,atom/.style={inner sep=1pt},font=\small]
+\foreach \k in {0,...,5}{
+  \node[atom] (c\k) at ({90+60*\k}:.55) {C};
+}
+\draw (c0)--(c1)--(c2)--(c3)--(c4)--(c5)--cycle;
+\foreach \k/\ha/\cla in {0/130/50,1/205/146,2/250/193,3/300/240,4/342/290,5/42/333}{
+  \path (c\k.center) ++(\ha:.5) node[atom] (hydrogen) {H};
+  \path (c\k.center) ++(\cla:.52) node[atom] (chlorine) {Cl};
+  \draw (c\k)--(hydrogen) (c\k)--(chlorine);
+}
+\end{tikzpicture}
+\\[10pt]
+d & \chemfig{*6(-=(-COOH)-(-OH)=-=)} &
+\(\xrightarrow[\text{加熱}]{\ce{CH3OH},\ \text{濃硫酸（触媒）}}\) &
+\chemfig{*6(-=(-COOCH_3)-(-OH)=-=)}\\[10pt]
+e & \chemfig{*6(-=-(-N^{+}~[:0,1.4]N)=-=)}\raisebox{1.4em}{\,\ce{Cl-}}
+    \(+\)\ \chemfig{*6(-=-(-ONa)=-=)} &
+\(\longrightarrow\) &
+\chemfig{*6(-=-(-N=N-*6(=-=(-OH)-=-))=-=)}
+\end{tabular}
+\end{center}
+
+問7　ニトロベンゼンからアニリンを合成する実験に関する以下の文を読み，記述 a～f から\textbf{誤っているもの}を1つ選びなさい。
+
+実験：大型試験管にニトロベンゼン \(1\,\mathrm{mL}\) をとり，
+\textsubscript{\textbf{ア}}\underline{これにスズ \(4\,\mathrm{g}\) と}\allowbreak \underline{濃塩酸 \(5\,\mathrm{mL}\) を}\allowbreak \underline{加えた後，}\allowbreak \underline{よく振り}\allowbreak \underline{混ぜながら}\allowbreak \underline{ニトロベン}\allowbreak \underline{ゼンの油滴}\allowbreak \underline{がなくなる}\allowbreak \underline{まで \(70\,^\circ\mathrm{C}\) で}\allowbreak \underline{加熱した}。
+冷却した後\textsubscript{\textbf{イ}}\underline{試験管に}\allowbreak \underline{ある液体}\allowbreak \underline{だけを \(100\,\mathrm{mL}\)}\allowbreak \underline{ビーカーに}\allowbreak \underline{移し}，これに \(6\,\mathrm{mol/L}\) の水酸化ナトリウム水溶液をピペットで少しずつ加えると白色沈殿が生じたが，この沈殿が再び溶けるまでさらに水酸化ナトリウム水溶液を加えると溶液に\textsubscript{\textbf{ウ}}\underline{油状物質}が浮いた。
+次にジエチルエーテルを加えてよく振り混ぜ，静置した。\textsubscript{\textbf{エ}}\underline{分離した二層}のそれぞれを分け取り，その後の適切な操作を行うことによりアニリンを得た。得られた\textsubscript{\textbf{オ}}\underline{アニリンに}\allowbreak \underline{さらし粉}\allowbreak \underline{水溶液を}\allowbreak \underline{加えて，}\allowbreak \underline{その呈色を}\allowbreak \underline{観察した}。
+\begin{itemize}
+\item[a] 下線部アで，ニトロベンゼンのニトロ基が還元される。
+\item[b] 下線部イで，ビーカーに移した液体には，アニリン塩酸塩が含まれている。
+\item[c] 下線部ウの油状物質はアニリンである。
+\item[d] 下線部エで，二層のうちの上層はジエチルエーテル層である。
+\item[e] 下線部エで，アニリンは主に水層に溶解している。
+\item[f] 下線部オで，アニリンは酸化され，その溶液は赤紫色を呈する。
+\end{itemize}

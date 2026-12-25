@@ -1,0 +1,43 @@
+次の問題
+
+\vspace{0.3em}
+\noindent\begin{tikzpicture}
+  \node[draw, rounded corners=8pt, line width=0.6pt, inner xsep=12pt, inner ysep=7pt, align=left, text width=\dimexpr\linewidth-24.6pt\relax] (prob) {%
+    表面と裏面が出る確率がそれぞれ\(\dfrac{1}{2}\)であるコインを投げる試行を繰り返し，同じ面が3回連続して出た時点で試行を終了する。\(n\)回投げ終えた段階で試行が終了する確率\(p_n\)を求めよ。%
+  };
+  \node[anchor=west, fill=white, inner xsep=4pt, font=\bfseries] at ([xshift=14pt]prob.north west) {問題};
+\end{tikzpicture}
+
+\vspace{0.35em}
+に対する右の答案Aについて以下の問いに答えよ。
+
+\begin{enumerate}[label=(\arabic*), leftmargin=*, align=left, itemsep=0.2em, topsep=0.2em]
+\item もし答案Aに誤りがあれば誤りを指摘し，その理由を述べよ。ただし，すでに指摘してある誤った結論から論理的に導き出された結論を誤りとして指摘する必要はない。誤りがないときは「誤りなし」と答えよ。
+\item 答案Aで導かれた\(p_n\)と正解の\(p_n\)とで値が異なるとき，値が異なる最小の\(n\)を求め，その\(n\)に対する正解の\(p_n\)の値を答えよ。そのような\(n\)がないときは「すべて一致する」と答えよ。
+\end{enumerate}
+
+\vspace{0.5em}
+\noindent\begin{tikzpicture}
+  \node[draw, rounded corners=8pt, line width=0.6pt, inner xsep=12pt, inner ysep=8pt, align=left, text width=\dimexpr\linewidth-24.6pt\relax, font=\fontsize{10.5bp}{13.3bp}\selectfont] (ans) {%
+    自然数\(n\)に対して，コインを\(n\)回投げ終えた段階で，その後最短で試行が終了するために必要な回数が\(k\)回\((k \geqq 0)\)である確率を\(p_n(k)\)とする。このとき，\(k\)は0，1，2のいずれかであるから，確率の総和は\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle p_n(0) + p_n(1) + p_n(2) = 1\)\par\vspace{1pt}%
+    である。また，\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle p_n(0) = p_n,\quad p_{n+1}(0) = \dfrac{1}{2}p_n(1),\quad p_{n+2}(0) = \dfrac{1}{4}p_n(2)\)\par\vspace{1pt}%
+    であるから漸化式\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle p_n + 2p_{n+1} + 4p_{n+2} = 1\quad (n \geqq 1)\)\par\vspace{1pt}%
+    を得る。ここで，\(\dfrac{1}{7} + \dfrac{2}{7} + \dfrac{4}{7} = 1\)なので，\(q_n = 2^n\left(p_n - \dfrac{1}{7}\right)\)とすれば\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle q_n + q_{n+1} + q_{n+2} = 0\)\par\vspace{1pt}%
+    である。よって\(n \geqq 4\)に対して\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle q_n = -q_{n-1} - q_{n-2} = (q_{n-2} + q_{n-3}) - q_{n-2} = q_{n-3}\)\par\vspace{1pt}%
+    が成立する。以上より，\par
+    \vspace{2pt}\hspace*{2em}\(\displaystyle Q(n) = \begin{cases} q_1 & (n\text{を3で割ったときの余りが1のとき}) \\ q_2 & (n\text{を3で割ったときの余りが2のとき}) \\ q_3 & (n\text{が3で割り切れるとき}) \end{cases}\)\par\vspace{2pt}%
+    とすれば求める確率は\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle p_n = \dfrac{q_n}{2^n} + \dfrac{1}{7} = \dfrac{Q(n)}{2^n} + \dfrac{1}{7}\quad (n \geqq 4)\)\par\vspace{1pt}%
+    である。また，最初の2項は定義より\(p_1 = p_2 = 0\)であり，\(p_n\)の漸化式で\(n = 1\)とすれば\(p_1 + 2p_2 + 4p_3 = 1\)であるから\(p_3 = \dfrac{1}{4}\)である。さらに\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle q_1 = -\dfrac{2}{7},\quad q_2 = -\dfrac{4}{7},\quad q_3 = \dfrac{6}{7}\)\par\vspace{1pt}%
+    である。したがって\par
+    \vspace{1pt}\hspace*{2em}\(\displaystyle p_1 = p_2 = 0,\quad p_3 = \dfrac{1}{4},\quad p_n = \dfrac{Q(n)}{2^n} + \dfrac{1}{7}\quad (n \geqq 4)\)\par\vspace{1pt}%
+    となる。%
+  };
+  \node[anchor=west, fill=white, inner xsep=4pt, font=\bfseries] at ([xshift=14pt]ans.north west) {答案A};
+\end{tikzpicture}

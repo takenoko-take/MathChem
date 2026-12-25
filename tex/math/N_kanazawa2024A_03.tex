@@ -1,0 +1,25 @@
+{\fontsize{12bp}{20bp}\selectfont
+次の図は，ある四面体 \(T\) の展開図である。ここで，\(\mathrm{AB}=\sqrt{10}\)，\(\mathrm{AC}=\sqrt{13}\)，\(\mathrm{BF}=\sqrt{5}\)，\(\mathrm{AF}=\sqrt{7}\)，および \(\overrightarrow{\mathrm{AD}}\cdot\overrightarrow{\mathrm{BC}}=0\)，\(\overrightarrow{\mathrm{AB}}\cdot\overrightarrow{\mathrm{AC}}=7\) である。このとき，三角形 \(\mathrm{ABC}\) の面積および四面体 \(T\) の体積を求めよ。\par}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.5pt, line join=round]
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (3, 0);
+  \coordinate (A) at (1, 3);
+  \coordinate (D) at (1, -2);
+  \coordinate (F) at (-1.3493, 1.7831);
+  \coordinate (E) at (3.6345, 2.7563);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (F) -- (B);
+  \draw (B) -- (D) -- (C);
+  \draw (A) -- (E) -- (C);
+
+  \node[above] at (A) {A};
+  \node[below left] at (B) {B};
+  \node[below right] at (C) {C};
+  \node[below] at (D) {D};
+  \node[right] at (E) {E};
+  \node[left] at (F) {F};
+\end{tikzpicture}
+\end{center}

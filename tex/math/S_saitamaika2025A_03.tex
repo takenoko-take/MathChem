@@ -1,0 +1,65 @@
+次の文章を読み，後の問い（(1)～(3)）の各枠に当てはまる符号または数字をマークせよ。
+
+\vspace{0.5em}
+\(xy\) 平面上に点 \(\mathrm{A}(1,\ 0)\)，\(\mathrm{B}(0,\ 1)\)，\(\mathrm{C}(0,\ -1)\) がある。原点 \(\mathrm{O}\) を中心とする半径 \(1\) の円弧 \(\mathrm{AB}\) 上の点 \(\mathrm{P}\) と \(\mathrm{C}\) を通る直線を \(\ell\) とする。\(\ell\) と \(x\) 軸の交点を \(\mathrm{Q}\) とする。\(\ell\) の傾きを \(t\) とする。
+
+\begin{center}
+\begin{tikzpicture}[x=1.65cm, y=1.65cm]
+  % Choose generic t = 2.1 (> sqrt(3)) matching diagram proportions
+  \pgfmathsetmacro{\tslope}{2.1}
+  \pgfmathsetmacro{\px}{2*\tslope/(1+\tslope*\tslope)}
+  \pgfmathsetmacro{\py}{(\tslope*\tslope-1)/(1+\tslope*\tslope)}
+  \pgfmathsetmacro{\qx}{1/\tslope}
+  \pgfmathsetmacro{\ry}{\tslope-1}
+  \pgfmathsetmacro{\ty}{1-1/\tslope}
+
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (1, 0);
+  \coordinate (B) at (0, 1);
+  \coordinate (C) at (0, -1);
+  \coordinate (P) at (\px, \py);
+  \coordinate (Q) at (\qx, 0);
+  \coordinate (R) at (1, \ry);
+  \coordinate (S) at (\tslope, 0);
+  \coordinate (T) at (1, \ty);
+
+  % Axes
+  \draw[->] (0, 0) -- (2.5, 0) node[right] {\(x\)};
+  \draw[->] (0, -1.5) -- (0, 1.5) node[above] {\(y\)};
+
+  % Quarter-circle arc AB
+  \draw (A) arc[start angle=0, end angle=90, radius=1];
+
+  % Vertical line through A
+  \draw (1, -1.45) -- (1, 1.5);
+
+  % Line l through C, Q, P, R
+  \draw (C) -- (1.19, {2.1*1.19 - 1});
+
+  % Segment l' through B, P, T, S
+  \draw (B) -- (S);
+
+  % Labels
+  \node[left, inner sep=2.5pt] at (O) {\(\mathrm{O}\)};
+  \node[left, inner sep=2.5pt] at (B) {\(\mathrm{B}\)};
+  \node[left, inner sep=2.5pt] at (C) {\(\mathrm{C}\)};
+  \node[below right, inner sep=2.5pt] at (Q) {\(\mathrm{Q}\)};
+  \node[below right, inner sep=2.5pt] at (A) {\(\mathrm{A}\)};
+  \node[below, inner sep=3pt] at (S) {\(\mathrm{S}\)};
+  \node[above, inner sep=5pt] at (P) {\(\mathrm{P}\)};
+  \node[right, inner sep=2.5pt] at (R) {\(\mathrm{R}\)};
+  \node[right, inner sep=2.5pt] at (T) {\(\mathrm{T}\)};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.7em, topsep=0.4em]
+\item \(\mathrm{B}\) と \(\mathrm{P}\) を通る直線を \(\ell'\) とする。\(\ell'\) の傾きは \(\dfrac{\rule[-6.5pt]{0pt}{1pt}\mbox{\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{23}}}}\hspace{0.18em}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{24}}}}}}{t\rule{0pt}{11pt}}\) である。
+\item \(\mathrm{A}\) を通り \(y\) 軸に平行な直線と \(\ell\) の交点を \(\mathrm{R}\) とし，\(x\) 軸と \(\ell'\) の交点を \(\mathrm{S}\) とする。\(\triangle\mathrm{PBC}\) と \(\triangle\mathrm{PQS}\) の面積比が \(\dfrac{\triangle\mathrm{PBC}}{\triangle\mathrm{PQS}} = 3\) のとき，\(t = \sqrt{\rule{0pt}{15pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{25}}}}}\) である。またこのとき，線分 \(\mathrm{AR}\) と \(\mathrm{PS}\) の交点を \(\mathrm{T}\) とすると，\(\angle\mathrm{ATP} = \dfrac{\rule[-6.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{26}}}}}{\rule{0pt}{18.0pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{27}}}}}\pi\) である。
+\item \(t\) を (2) で得た値とする。このとき，線分 \(\mathrm{PT}\) の長さは
+
+\vspace{0.45em}
+\hspace*{2.0em}\(\dfrac{\rule[-6.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{28}}}}\hspace{0.12em}\sqrt{\rule{0pt}{15pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{29}}}}} - \text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{30}}}}}{\rule{0pt}{18.0pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.8em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{31}}}}}\)
+
+\vspace{0.45em}
+である。
+\end{enumerate}

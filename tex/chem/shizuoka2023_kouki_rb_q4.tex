@@ -1,0 +1,133 @@
+糖類やアミノ酸について，次の問いに答えよ。（配点 \(25\,\%\)）
+
+問1　代表的な単糖にグルコースやフルクトースがある。結晶中のグルコース分子は環状構造をとり，\(\alpha\)-グルコースと \(\beta\)-グルコースの2種類の立体異性体がある。水溶液中では，この2種類のほかに鎖状構造のグルコース分子も存在し，3種類の異性体が平衡状態にある。フルクトースはグルコースの構造異性体であり，水溶液中では，環状構造や鎖状構造の異性体が平衡状態で存在している。次の(1)～(3)に答えよ。
+
+(1)　グルコースおよびフルクトースの六員環の環状構造では，1分子中に不斉炭素原子はそれぞれ何個あるか記せ。
+
+(2)　フルクトース分子の鎖状構造は，図1のとおりである。空欄 \fbox{\strut ア} ～ \fbox{\strut エ} に入る原子または原子団を，元素記号を用いて記せ。なお，\fbox{\strut ア} ～ \fbox{\strut ウ} の解答順は問わない。
+
+\begin{center}
+\chemfig{\fbox{\strut ア}-[:-90]C(-[0]\fbox{\strut イ})(-[:-80]\fbox{\strut ウ})-[:-135]C(-[2]H)(-[6]HO)-[:-45,1,,,line width=1.4pt]C(-[2]H)(-[6]OH)-[0,1,,,line width=1.4pt]C(-[2]HO)(-[6]H)-[:45,1,,,line width=1.4pt]C(=[:45]O)-[:-45]\fbox{\strut エ}}\par
+図1　フルクトース分子の鎖状構造
+\end{center}
+
+(3)　グルコースの水溶液が還元作用を示す理由を簡潔に説明せよ。
+
+問2　図2の二糖 A～D について，次の(1)および(2)に答えよ。
+
+(1)　二糖 A～D の水溶液のうち，還元性を示すものをすべて記号で記せ。
+
+(2)　二糖 D の加水分解により生成する単糖の名称をすべて記せ。
+
+\begin{center}
+\begin{tikzpicture}[x=.70cm,y=.70cm,every node/.style={inner sep=1pt,font=\small}]
+\def\SugarAtom#1#2#3#4#5{%
+  \node (#1) at (#2,#3) {C};
+  \node (#1u) at (#2,#3+.64) {\ce{#4}};
+  \node (#1d) at (#2,#3-.64) {\ce{#5}};
+  \draw (#1u)--(#1)--(#1d);}
+\def\LeftSugar#1#2#3{%
+  \SugarAtom{a}{0}{0}{#1}{#2}
+  \SugarAtom{b}{.85}{.85}{CH2OH}{H}
+  \node (c) at (2.05,.85) {O};
+  \node (d) at (2.9,0) {C};
+  \SugarAtom{e}{2.05}{-.85}{H}{OH}
+  \SugarAtom{f}{.85}{-.85}{OH}{H}
+  \draw (a)--(b)--(c)--(d);
+  \draw[line width=1.5pt] (a)--(f)--(e)--(d);
+  \node (bridge) at (3.32,#3) {O};
+  \draw (d)--(bridge);}
+\begin{scope}
+\LeftSugar{H}{HO}{-.43}
+\node (du) at (2.9,.64) {H}; \draw (du)--(d);
+\node (g) at (3.76,0) {C};
+\node (gu) at (3.76,.85) {\ce{CH2OH}}; \draw (gu)--(g);
+\node (h) at (5.22,.85) {O};
+\SugarAtom{i}{6.68}{0}{H}{CH2OH}
+\SugarAtom{j}{5.82}{-.85}{HO}{H}
+\SugarAtom{k}{4.62}{-.85}{H}{OH}
+\draw (bridge)--(g)--(h)--(i);
+\draw[line width=1.5pt] (g)--(k)--(j)--(i);
+\node at (3.34,-2.05) {A};
+\end{scope}
+\begin{scope}[shift={(9.2,0)}]
+\LeftSugar{H}{HO}{-.43}
+\node (du) at (2.9,.64) {H}; \draw (du)--(d);
+\node (g) at (3.76,0) {C};
+\node (gu) at (3.76,.64) {H}; \draw (gu)--(g);
+\SugarAtom{h}{4.62}{.85}{H}{OH}
+\SugarAtom{i}{5.82}{.85}{OH}{H}
+\SugarAtom{j}{6.68}{0}{H}{OH}
+\SugarAtom{k}{5.82}{-.85}{HOH2C}{H}
+\node (l) at (4.62,-.85) {O};
+\draw (bridge)--(g)--(h)--(i)--(j);
+\draw[line width=1.5pt] (g)--(l)--(k)--(j);
+\node at (3.34,-2.05) {B};
+\end{scope}
+\begin{scope}[shift={(0,-4.35)}]
+\LeftSugar{H}{HO}{-.43}
+\node (du) at (2.9,.64) {H}; \draw (du)--(d);
+\node (g) at (3.76,0) {C};
+\node (gu) at (3.76,.64) {H}; \draw (gu)--(g);
+\SugarAtom{h}{4.62}{.85}{CH2OH}{H}
+\node (i) at (5.82,.85) {O};
+\SugarAtom{j}{6.68}{0}{H}{OH}
+\SugarAtom{k}{5.82}{-.85}{H}{OH}
+\SugarAtom{l}{4.62}{-.85}{OH}{H}
+\draw (bridge)--(g)--(h)--(i)--(j);
+\draw[line width=1.5pt] (g)--(l)--(k)--(j);
+\node at (3.34,-2.05) {C};
+\end{scope}
+\begin{scope}[shift={(9.2,-4.35)}]
+\LeftSugar{HO}{H}{.43}
+\node (du) at (2.9,-.64) {H}; \draw (du)--(d);
+\node (g) at (3.76,0) {C};
+\node (gu) at (3.76,-.64) {H}; \draw (gu)--(g);
+\SugarAtom{h}{4.62}{.85}{H}{OH}
+\SugarAtom{i}{5.82}{.85}{OH}{H}
+\SugarAtom{j}{6.68}{0}{H}{OH}
+\node (k) at (5.82,-.85) {O};
+\SugarAtom{l}{4.62}{-.85}{H}{CH2OH}
+\draw (bridge)--(g)--(h)--(i)--(j);
+\draw[line width=1.5pt] (g)--(l)--(k)--(j);
+\node at (3.34,-2.05) {D};
+\end{scope}
+\end{tikzpicture}\par
+図2　二糖 A～D の構造式
+\end{center}
+
+問3　\textsubscript{(a)}\allowbreak \underline{セルロース}\allowbreak \underline{に2種類の}\allowbreak \underline{酸の混合物}\allowbreak \underline{（混酸）を}\allowbreak \underline{反応させる}\allowbreak \underline{と}，トリニトロセルロースが得られた。\textsubscript{(b)}\allowbreak \underline{フェノール}\allowbreak \underline{に混酸を加}\allowbreak \underline{えて加熱し}\allowbreak \underline{，十分に反}\allowbreak \underline{応させると}\allowbreak \underline{，最終的に}\allowbreak \underline{黄色の化合}\allowbreak \underline{物 E が}\allowbreak \underline{生じた}。次の(1)～(4)に答えよ。
+
+(1)　下線部(a)の2種類の酸の名称を記せ。
+
+(2)　下線部(a)の反応により，トリニトロセルロースが生成する反応を化学反応式で記せ。なお，化学反応式中のセルロースは示性式 \ce{[C6H7O2(OH)3]_{n}} で表せ。また，トリニトロセルロースも同様な示性式で表せ。
+
+(3)　下線部(a)の反応について，次の(i)および(ii)に答えよ。所定の欄に計算過程を示し，有効数字2桁で答えよ。なお，下線部(a)の反応では，セルロース分子のヒドロキシ基への反応以外は起こらないものとし，高分子化合物の末端部分は無視してよい。
+
+(i)　セルロース分子中のすべてのヒドロキシ基が反応し，\(59.4\,\mathrm g\) のトリニトロセルロースが得られた。反応に用いたセルロースの質量 \([\mathrm g]\) を求めよ。
+
+(ii)　\(48.6\,\mathrm g\) のセルロースを用いて反応を行ったが，反応が不十分で，得られた生成物の質量は \(64.8\,\mathrm g\) であった。このときセルロース分子中で反応したヒドロキシ基の割合を百分率で答えよ。
+
+(4)　下線部(b)の反応により得られた化合物 E の構造式を右の例にならって記せ。\qquad （例）\chemfig{*6(-=-(-CH_3)=-=)}
+
+問4　機能性高分子化合物の一つであるイオン交換樹脂は，水溶液中のイオンを同じ符号の電荷をもった他のイオンに交換する。スルホ基を導入した \fbox{\strut オ} イオン交換樹脂を詰めた筒状容器（カラム）の上部から塩化ナトリウム水溶液を流した。このとき，樹脂のスルホ基の \fbox{\strut カ} イオンが水溶液中の \fbox{\strut キ} イオンに交換され，カラム下部から pH が7より \fbox{\strut ク} 水溶液が流出した。
+
+イオン交換樹脂を用いると，アミノ酸の混合物を各アミノ酸に分離することができる。水溶液中の各アミノ酸は，ある pH において正の電荷と負の電荷がつり合い，電荷の総和が0になる。このときの pH の値を，そのアミノ酸の \fbox{\strut ケ} といい，\fbox{\strut ケ} の違いによって，アミノ酸を分離できる。
+
+上記のカラム中の樹脂を元の状態に再生した後，図3に示す\textsubscript{(c)}\allowbreak \underline{アラニン，}\allowbreak \underline{グルタミン}\allowbreak \underline{酸，リシン}\allowbreak \underline{の3種類の}\allowbreak \underline{アミノ酸の}\allowbreak \underline{強酸性混合}\allowbreak \underline{水溶液（p}\allowbreak \underline{H＝1）}をカラム上部から流した。このとき，アミノ酸由来のイオンはすべて樹脂に吸着された。次に，pH の異なる緩衝液を複数準備し，pH の小さい緩衝液から pH の大きい緩衝液へと順に，カラム上部から緩衝液を流した。pH が大きくなるにつれて，樹脂に吸着していた3種類のアミノ酸は，それぞれの \fbox{\strut ケ} で電荷を失い，樹脂に吸着できなくなり，カラム下部から別々に流出した。次の(1)～(3)に答えよ。
+
+\begin{center}
+\begin{tabular}{ccc}
+\chemfig{H_2N-C(-[2]CH_3)(-[6]H)-COOH} &
+\chemfig{H_2N-C(-[2](CH_2)_2-[2]COOH)(-[6]H)-COOH} &
+\chemfig{H_2N-C(-[2](CH_2)_4-[2]NH_2)(-[6]H)-COOH}\\
+アラニン & グルタミン酸 & リシン
+\end{tabular}\par
+図3　3種類のアミノ酸の構造式
+\end{center}
+
+(1)　空欄 \fbox{\strut オ} ～ \fbox{\strut ケ} に入る最も適切な語を記せ。
+
+(2)　下線部(c)に関して，図3に示すそれぞれのアミノ酸が強酸性水溶液中に存在するときの構造式を記せ。
+
+(3)　pH の小さい緩衝液から pH の大きい緩衝液へと順に緩衝液を流したとき，カラムから流出した順に，3種類のアミノ酸の名称を記せ。

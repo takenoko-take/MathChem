@@ -1,0 +1,89 @@
+次の文章を読み，設問(1)～(4)に答えよ。
+
+ベンゼンの一置換体 \(\ce{C6H5}\text{―X}\) に置換反応をさらに行う場合，置換基 \(\text{―X}\) の種類によって次の置換反応の起こりやすい位置が決まる。たとえば，\(\text{―X}\) がアルキル基やヒドロキシ基である場合はオルト位とパラ位に置換反応が起こりやすく，\(\text{―X}\) がカルボキシ基やニトロ基である場合はメタ位に置換反応が起こりやすい。このような性質を配向性という。
+
+常温でトルエンに\raisebox{-0.55ex}{\scriptsize ①}\underline{混酸(濃}\allowbreak\underline{硝酸と濃}\allowbreak\underline{硫酸の混}\allowbreak\underline{合物)}を加えると，構造異性体である化合物Aおよび化合物Bがおもに得られた。化合物AおよびBのベンゼン環の水素原子1個を塩素原子で置換すると，それぞれ化合物Aからは4種，化合物Bからは2種の異性体が得られる。化合物Aにスズと濃塩酸を加え加熱すると化合物Cが得られた。化合物Cに水酸化ナトリウム水溶液を加えると化合物Dが遊離した。化合物Dを希塩酸に溶かし，氷冷しながら亜硝酸ナトリウム水溶液を加えた。その後，温度を上げると窒素および塩化水素が生じ，化合物Eが得られた。化合物Bに\raisebox{-0.55ex}{\scriptsize ②}\underline{過マンガ}\allowbreak\underline{ン酸カリ}\allowbreak\underline{ウム水溶}\allowbreak\underline{液を加え}\allowbreak\underline{て加熱し}\allowbreak\underline{た後，希}\allowbreak\underline{硫酸を作}\allowbreak\underline{用させる}と化合物Fが得られた。
+
+\medskip
+\begin{enumerate}[label=(\arabic*), leftmargin=2.2em, itemsep=4pt]
+  \item 化合物Aの名称を答えよ。
+  \item 化合物A，B，C，D，E，Fの構造式を示せ。
+  \item トルエンに最初下線部②の操作を行い，次に加熱しながら下線部①の操作を行うと，1種類の生成物Gがおもに得られた。生成物Gの名称および構造式を示せ。
+  \item 化合物B，D，E，Fを溶解したジエチルエーテル溶液がある。分液ろうとを用いて図のように分離操作を行った。化合物（　ア　）～（　エ　）は化合物B，D，E，Fのいずれか。それぞれ記号で答えよ。
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[
+  x=1cm, y=1cm,
+  box/.style={draw, line width=0.6pt, fill=white, inner xsep=6pt, inner ysep=4pt, minimum height=0.68cm, font=\small},
+  lbl/.style={font=\small, anchor=west, align=left},
+  arr/.style={->, line width=0.55pt}
+]
+  % Level 0
+  \node[box] (root) at (5.1, 7.6) {化合物B，D，E，Fを溶解したジエチルエーテル溶液};
+
+  % Stem 0 -> Level 1
+  \draw[line width=0.55pt] (5.1, 7.26) -- (5.1, 6.58);
+  \node[lbl] at (5.25, 6.92) {塩酸を加えてよく振る};
+  \draw[line width=0.55pt] (1.9, 6.58) -- (7.4, 6.58);
+  \draw[arr] (1.9, 6.58) -- (1.9, 6.24);
+  \draw[arr] (7.4, 6.58) -- (7.4, 6.24);
+
+  % Level 1
+  \node[box] (aq1) at (1.9, 5.9) {水層};
+  \node[box] (et1) at (7.4, 5.9) {エーテル層};
+
+  % Stem aq1 -> Level 2a
+  \draw[line width=0.55pt] (1.9, 5.56) -- (1.9, 4.65);
+  \node[lbl] at (2.05, 5.10) {\ce{NaOH} 水溶液を加える};
+  \draw[line width=0.55pt] (0.5, 4.65) -- (3.4, 4.65);
+  \draw[arr] (0.5, 4.65) -- (0.5, 4.24);
+  \draw[arr] (3.4, 4.65) -- (3.4, 4.24);
+  \node[lbl, font=\footnotesize] at (3.55, 4.44) {遊離};
+
+  % Stem et1 -> Level 2b
+  \draw[line width=0.55pt] (7.4, 5.56) -- (7.4, 4.65);
+  \node[lbl] at (7.55, 5.10) {十分量の \ce{NaOH} 水溶液を\\加えてよく振る};
+  \draw[line width=0.55pt] (5.6, 4.65) -- (10.55, 4.65);
+  \draw[arr] (5.6, 4.65) -- (5.6, 4.24);
+  \draw[arr] (10.55, 4.65) -- (10.55, 4.24);
+
+  % Level 2
+  \node[box] (aq2a) at (0.5, 3.9) {水層};
+  \node[box] (cmpA) at (3.4, 3.9) {化合物（　ア　）};
+  \node[box] (aq2b) at (5.6, 3.9) {水層};
+  \node[box] (et2b) at (10.55, 3.9) {エーテル層};
+
+  % Stem aq2b -> Level 3a
+  \draw[line width=0.55pt] (5.6, 3.56) -- (5.6, 2.65);
+  \node[lbl] at (5.75, 3.10) {十分に \ce{CO2} を吹き込む};
+  \draw[line width=0.55pt] (4.2, 2.65) -- (7.0, 2.65);
+  \draw[arr] (4.2, 2.65) -- (4.2, 2.24);
+  \draw[arr] (7.0, 2.65) -- (7.0, 2.24);
+  \node[lbl, font=\footnotesize] at (7.15, 2.44) {遊離};
+
+  % Stem et2b -> cmpD
+  \draw[arr] (10.55, 3.56) -- (10.55, 2.24);
+  \node[lbl] at (10.70, 2.95) {エーテルを\\蒸発させる};
+
+  % Level 3
+  \node[box] (aq3) at (4.2, 1.9) {水層};
+  \node[box] (cmpB) at (7.0, 1.9) {化合物（　イ　）};
+  \node[box] (cmpD) at (10.55, 1.9) {化合物（　エ　）};
+
+  % Stem aq3 -> Level 4
+  \draw[line width=0.55pt] (4.2, 1.56) -- (4.2, 0.72);
+  \node[lbl] at (4.35, 1.14) {塩酸を加える};
+  \draw[line width=0.55pt] (2.7, 0.72) -- (5.6, 0.72);
+  \draw[arr] (2.7, 0.72) -- (2.7, 0.34);
+  \draw[arr] (5.6, 0.72) -- (5.6, 0.34);
+  \node[lbl, font=\footnotesize] at (5.75, 0.52) {遊離};
+
+  % Level 4
+  \node[box] (aq4) at (2.7, 0.0) {水層};
+  \node[box] (cmpC) at (5.6, 0.0) {化合物（　ウ　）};
+\end{tikzpicture}
+
+\vspace{4pt}
+{\small 図．分離操作}
+\end{center}

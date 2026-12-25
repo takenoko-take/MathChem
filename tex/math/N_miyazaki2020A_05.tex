@@ -1,0 +1,42 @@
+\(\mathrm{A}\) と \(\mathrm{B}\) は右図のような格子状の道を以下のように移動するゲームを行う。
+
+\vspace{0.6\baselineskip}
+\noindent
+\hspace*{2em}%
+\begin{minipage}[t]{0.66\textwidth}
+\vspace{0pt}
+\setlength{\lineskip}{3pt}\setlength{\lineskiplimit}{2pt}%
+\(\mathrm{A}\) と \(\mathrm{B}\) は，このゲームにおいて \(a\) から \(i\) までの \(9\) つの点のいずれかにいる。\par
+最初 \(\mathrm{A}\) は点 \(a\) に，また \(\mathrm{B}\) は点 \(i\) にいる。\par
+\(\mathrm{A}\) と \(\mathrm{B}\) は同時に出発し，\(1\) 秒毎に隣の点へ移動する。\par
+\(1\) 回目の移動では，\(\mathrm{A}\) と \(\mathrm{B}\) のそれぞれは隣の点へ確率 \(\dfrac{1}{2}\) で移動する。\par
+\(2\) 回目以降の移動では，\(\mathrm{A}\) と \(\mathrm{B}\) のそれぞれは \(1\) 秒前に自分がいた点以外の点へ等しい確率で移動する。ただし，移動できる点が \(1\) つの場合には，その点へ確率 \(1\) で移動する。
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.26\textwidth}
+\vspace{-0.4\baselineskip}
+\centering
+\begin{tikzpicture}[x=1.4cm,y=1.4cm]
+  \draw[line width=0.6pt] (0,0) grid (2,2);
+  \node[below] at (0,0) {\(a\)};
+  \node[below] at (1,0) {\(b\)};
+  \node[below] at (2,0) {\(c\)};
+  \node[left] at (0,1) {\(d\)};
+  \node[below left] at (1,1) {\(e\)};
+  \node[right] at (2,1) {\(f\)};
+  \node[above] at (0,2) {\(g\)};
+  \node[above] at (1,2) {\(h\)};
+  \node[above] at (2,2) {\(i\)};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{0.25\baselineskip}
+\noindent
+\hspace*{2em}%
+\begin{minipage}{\dimexpr\textwidth-2em\relax}
+\(\mathrm{A}\) と \(\mathrm{B}\) がはち合せする（すなわち，\(\mathrm{A}\) と \(\mathrm{B}\) が同時に同じ点に到達する）と，このゲームは終了する。
+\end{minipage}
+
+\vspace{0.4\baselineskip}
+例えば，\(\mathrm{A}\) が出発から \(1\) 秒後に点 \(b\) に，\(2\) 秒後に点 \(e\) にいて，\(\mathrm{B}\) が出発から \(1\) 秒後に点 \(f\) に，\(2\) 秒後に点 \(e\) にいたら，出発から \(2\) 秒後に \(\mathrm{A}\) と \(\mathrm{B}\) は点 \(e\) ではち合せし，ゲームが終了する。\par
+出発から \(4\) 秒以内でゲームが終了する確率を求めよ。

@@ -1,0 +1,2777 @@
+{
+ "N_akita2020A_01": [],
+ "N_akita2020A_02": [],
+ "N_akita2020A_03": [],
+ "N_akita2020A_04": [],
+ "N_akita2021A_01": [],
+ "N_akita2021A_02": [
+  "drawing"
+ ],
+ "N_akita2021A_03": [],
+ "N_akita2021A_04": [],
+ "N_asahikawaika2020A_01": [],
+ "N_asahikawaika2020A_02": [],
+ "N_asahikawaika2020A_03": [],
+ "N_asahikawaika2020A_04": [],
+ "N_asahikawaika2021A_01": [],
+ "N_asahikawaika2021A_02": [],
+ "N_asahikawaika2021A_03": [],
+ "N_asahikawaika2021A_04": [],
+ "N_asahikawaika2022A_01": [],
+ "N_asahikawaika2022A_02": [],
+ "N_asahikawaika2022A_03": [],
+ "N_asahikawaika2022A_04": [
+  "drawing"
+ ],
+ "N_chiba2020A_01": [],
+ "N_chiba2020A_02": [],
+ "N_chiba2020A_03": [],
+ "N_chiba2020A_04": [],
+ "N_chiba2020A_05": [],
+ "N_fukui2020A_01": [
+  "drawing"
+ ],
+ "N_fukui2020A_02": [],
+ "N_fukui2020A_03": [],
+ "N_fukui2020A_04": [],
+ "N_fukui2021A_01": [],
+ "N_fukui2021A_02": [],
+ "N_fukui2021A_03": [],
+ "N_fukui2021A_04": [],
+ "N_gifu2020C_21": [],
+ "N_gifu2020C_22": [],
+ "N_gifu2020C_23": [],
+ "N_gifu2020C_24": [],
+ "N_gifu2020C_25": [],
+ "N_gifu2024A_02": [],
+ "N_gunma2020A_01": [],
+ "N_gunma2020A_02": [],
+ "N_gunma2020A_03": [],
+ "N_gunma2020A_04": [
+  "drawing"
+ ],
+ "N_gunma2020A_05": [],
+ "N_gunma2021A_01": [],
+ "N_gunma2021A_02": [],
+ "N_gunma2021A_03": [],
+ "N_gunma2021A_04": [
+  "drawing"
+ ],
+ "N_gunma2021A_05": [],
+ "N_gunma2025A_01": [],
+ "N_gunma2025A_02": [],
+ "N_gunma2025A_03": [],
+ "N_gunma2025A_04": [],
+ "N_gunma2025A_05": [],
+ "N_hamamastuika2022A_01": [],
+ "N_hamamastuika2022A_02": [],
+ "N_hamamastuika2022A_03": [],
+ "N_hamamastuika2022A_04": [
+  "drawing"
+ ],
+ "N_hamamastuika2023A_01": [
+  "drawing"
+ ],
+ "N_hamamastuika2023A_02": [],
+ "N_hamamastuika2023A_03": [
+  "drawing"
+ ],
+ "N_hamamastuika2023A_04": [],
+ "N_hirosaki2020A_01_01": [],
+ "N_hirosaki2020A_01_02": [],
+ "N_hirosaki2020A_02": [],
+ "N_hirosaki2020A_03": [],
+ "N_hirosaki2025A_01_01": [],
+ "N_hirosaki2025A_01_02": [],
+ "N_hirosaki2025A_02": [],
+ "N_hirosaki2025A_03": [],
+ "N_hokudai2020A_01": [],
+ "N_hokudai2020A_02": [],
+ "N_hokudai2020A_03": [],
+ "N_hokudai2020A_04": [],
+ "N_hokudai2020A_05": [],
+ "N_hokudai2021A_01": [],
+ "N_hokudai2021A_02": [
+  "drawing"
+ ],
+ "N_hokudai2021A_03": [],
+ "N_hokudai2021A_04": [],
+ "N_hokudai2021A_05": [],
+ "N_hokudai2022A_01": [
+  "drawing"
+ ],
+ "N_hokudai2022A_02": [],
+ "N_hokudai2022A_03": [],
+ "N_hokudai2022A_04": [],
+ "N_hokudai2022A_05": [
+  "drawing"
+ ],
+ "N_hokudai2024A_01": [],
+ "N_hokudai2024A_02": [],
+ "N_hokudai2024A_03": [],
+ "N_hokudai2024A_04": [],
+ "N_hokudai2024A_05": [],
+ "N_hokudai2025A_01": [],
+ "N_hokudai2025A_02": [],
+ "N_hokudai2025A_03": [],
+ "N_hokudai2025A_04": [
+  "drawing"
+ ],
+ "N_hokudai2025A_05": [],
+ "N_ikashika2020A_01": [],
+ "N_ikashika2020A_02": [],
+ "N_ikashika2020A_03": [],
+ "N_ikashika2021A_01": [],
+ "N_ikashika2021A_02": [],
+ "N_ikashika2021A_03": [],
+ "N_ikashika2022A_01": [],
+ "N_ikashika2022A_02": [],
+ "N_ikashika2022A_03": [],
+ "N_ikashika2023A_01": [],
+ "N_ikashika2023A_02": [],
+ "N_ikashika2023A_03": [],
+ "N_ikashika2024A_01": [],
+ "N_ikashika2024A_02": [],
+ "N_ikashika2024A_03": [],
+ "N_kagawa2021A_01": [
+  "drawing"
+ ],
+ "N_kagawa2021A_02": [],
+ "N_kagawa2021A_03": [],
+ "N_kagawa2021A_04": [],
+ "N_kagawa2021A_05": [],
+ "N_kagawa2024A_01": [],
+ "N_kagawa2024A_02": [],
+ "N_kagawa2024A_03": [],
+ "N_kagawa2024A_04": [
+  "drawing"
+ ],
+ "N_kagawa2025A_01": [],
+ "N_kagawa2025A_02": [],
+ "N_kagawa2025A_03": [],
+ "N_kagawa2025A_04": [],
+ "N_kagoshima2024A_01_01": [],
+ "N_kagoshima2024A_01_02": [
+  "drawing"
+ ],
+ "N_kagoshima2024A_01_03": [],
+ "N_kagoshima2024A_02": [],
+ "N_kagoshima2024A_03-1": [],
+ "N_kagoshima2024A_03-2": [],
+ "N_kagoshima2024A_03-3": [],
+ "N_kagoshima2024A_04": [],
+ "N_kagoshima2024A_05": [],
+ "N_kanazawa2023A_01": [],
+ "N_kanazawa2023A_02": [],
+ "N_kanazawa2023A_03": [],
+ "N_kanazawa2023A_04": [
+  "drawing"
+ ],
+ "N_kanazawa2024A_01": [
+  "drawing"
+ ],
+ "N_kanazawa2024A_02": [
+  "drawing"
+ ],
+ "N_kanazawa2024A_03": [
+  "drawing"
+ ],
+ "N_kanazawa2024A_04": [
+  "drawing"
+ ],
+ "N_kobe2022A_01": [],
+ "N_kobe2022A_02": [],
+ "N_kobe2022A_03": [],
+ "N_kobe2022A_04": [],
+ "N_kobe2022A_05": [],
+ "N_kobe2023A_01": [],
+ "N_kobe2023A_02": [],
+ "N_kobe2023A_03": [],
+ "N_kobe2023A_04": [],
+ "N_kobe2023A_05": [],
+ "N_kochi2023A_01": [],
+ "N_kochi2023A_02": [],
+ "N_kochi2023A_03": [],
+ "N_kochi2023A_04": [],
+ "N_kochi2024A_01": [],
+ "N_kochi2024A_02": [],
+ "N_kochi2024A_03": [],
+ "N_kochi2024A_04": [],
+ "N_kochi2025A_01": [],
+ "N_kochi2025A_02": [],
+ "N_kochi2025A_03": [],
+ "N_kochi2025A_04": [],
+ "N_kyoto2022A_01": [],
+ "N_kyoto2022A_02": [],
+ "N_kyoto2022A_03": [],
+ "N_kyoto2022A_04": [],
+ "N_kyoto2022A_05": [],
+ "N_kyoto2022A_06": [],
+ "N_kyoto2023A_01_01": [],
+ "N_kyoto2023A_01_02": [],
+ "N_kyoto2023A_02": [],
+ "N_kyoto2023A_03": [],
+ "N_kyoto2023A_04": [],
+ "N_kyoto2023A_05": [],
+ "N_kyoto2023A_06": [],
+ "N_kyoto2024A_01": [],
+ "N_kyoto2024A_02": [
+  "drawing"
+ ],
+ "N_kyoto2024A_03": [],
+ "N_kyoto2024A_04": [],
+ "N_kyoto2024A_05": [],
+ "N_kyoto2024A_06": [],
+ "N_kyoto2025A_01_01": [
+  "drawing"
+ ],
+ "N_kyoto2025A_01_02": [],
+ "N_kyoto2025A_02": [],
+ "N_kyoto2025A_03": [],
+ "N_kyoto2025A_04": [],
+ "N_kyoto2025A_05": [],
+ "N_kyoto2025A_06": [],
+ "N_kyusyu2021A_01": [],
+ "N_kyusyu2021A_02": [],
+ "N_kyusyu2021A_03": [],
+ "N_kyusyu2021A_04": [],
+ "N_kyusyu2021A_05": [],
+ "N_kyusyu2024A_01": [],
+ "N_kyusyu2024A_02": [
+  "drawing"
+ ],
+ "N_kyusyu2024A_03": [],
+ "N_kyusyu2024A_04": [],
+ "N_kyusyu2024A_05": [],
+ "N_kyusyu2025A_01": [],
+ "N_kyusyu2025A_02": [],
+ "N_kyusyu2025A_03": [],
+ "N_kyusyu2025A_04": [],
+ "N_kyusyu2025A_05": [],
+ "N_mie2022A_01_01": [],
+ "N_mie2022A_01_02": [],
+ "N_mie2022A_01_03": [],
+ "N_mie2022A_01_04": [],
+ "N_mie2022A_01_05": [],
+ "N_mie2022A_02": [],
+ "N_mie2022A_03": [],
+ "N_miyazaki2020A_01": [],
+ "N_miyazaki2020A_02": [
+  "drawing"
+ ],
+ "N_miyazaki2020A_03": [],
+ "N_miyazaki2020A_04": [
+  "drawing"
+ ],
+ "N_miyazaki2020A_05": [
+  "drawing"
+ ],
+ "N_miyazaki2021A_01": [],
+ "N_miyazaki2021A_02": [],
+ "N_miyazaki2021A_03": [],
+ "N_miyazaki2021A_04": [
+  "drawing"
+ ],
+ "N_miyazaki2021A_05_01": [
+  "drawing"
+ ],
+ "N_miyazaki2021A_05_02": [
+  "drawing"
+ ],
+ "N_miyazaki2021A_05_03": [
+  "drawing"
+ ],
+ "N_nagasaki2024A_01_01": [],
+ "N_nagasaki2024A_01_02": [],
+ "N_nagasaki2024A_01_03": [],
+ "N_nagasaki2024A_01_04": [],
+ "N_nagasaki2024A_02": [],
+ "N_nagasaki2024A_03": [
+  "drawing"
+ ],
+ "N_nagasaki2024A_04": [
+  "drawing"
+ ],
+ "N_nagoya2025A_01": [],
+ "N_nagoya2025A_02": [],
+ "N_nagoya2025A_03": [],
+ "N_nagoya2025A_04": [
+  "drawing"
+ ],
+ "N_niigata2020A_01": [],
+ "N_niigata2020A_02": [],
+ "N_niigata2020A_03": [],
+ "N_niigata2020A_04": [],
+ "N_niigata2020A_21": [],
+ "N_oita2022A_01": [],
+ "N_oita2022A_02": [],
+ "N_oita2022A_03": [],
+ "N_oita2023A_01": [],
+ "N_oita2023A_02": [],
+ "N_oita2023A_03": [],
+ "N_okayama2020A_01": [],
+ "N_okayama2020A_02": [
+  "drawing"
+ ],
+ "N_okayama2020A_03": [],
+ "N_okayama2020A_04": [],
+ "N_okayama2021A_01": [],
+ "N_okayama2021A_02": [],
+ "N_okayama2021A_03": [],
+ "N_okayama2021A_04": [],
+ "N_okayama2022A_01": [],
+ "N_okayama2022A_02": [],
+ "N_okayama2022A_03": [],
+ "N_okayama2022A_04": [],
+ "N_okayama2023A_01": [],
+ "N_okayama2023A_02": [],
+ "N_okayama2023A_03": [],
+ "N_okayama2023A_04": [],
+ "N_okayama2024A_01": [],
+ "N_okayama2024A_02": [],
+ "N_okayama2024A_03": [],
+ "N_okayama2024A_04": [],
+ "N_okayama2025A_01": [
+  "drawing"
+ ],
+ "N_okayama2025A_02": [],
+ "N_okayama2025A_03": [],
+ "N_okayama2025A_04": [
+  "drawing"
+ ],
+ "N_osaka2020A_01": [],
+ "N_osaka2020A_02": [],
+ "N_osaka2020A_03": [],
+ "N_osaka2020A_04": [],
+ "N_osaka2020A_05": [],
+ "N_osaka2020A_61": [],
+ "N_osaka2020A_62": [],
+ "N_osaka2020A_63": [],
+ "N_osaka2021A_01": [],
+ "N_osaka2021A_02": [],
+ "N_osaka2021A_03": [],
+ "N_osaka2021A_04": [],
+ "N_osaka2021A_05": [
+  "drawing"
+ ],
+ "N_osaka2022A_01": [],
+ "N_osaka2022A_02": [],
+ "N_osaka2022A_03": [],
+ "N_osaka2022A_04": [],
+ "N_osaka2022A_05": [],
+ "N_osaka2023A_01": [],
+ "N_osaka2023A_02": [
+  "drawing"
+ ],
+ "N_osaka2023A_03": [],
+ "N_osaka2023A_04": [],
+ "N_osaka2023A_05": [],
+ "N_osaka2024A_01": [],
+ "N_osaka2024A_02": [
+  "drawing"
+ ],
+ "N_osaka2024A_03": [],
+ "N_osaka2024A_04": [],
+ "N_osaka2024A_05": [],
+ "N_osaka2025A_01": [],
+ "N_osaka2025A_02": [],
+ "N_osaka2025A_03": [],
+ "N_osaka2025A_04": [],
+ "N_osaka2025A_05": [],
+ "N_ryukyu2020A_01": [],
+ "N_ryukyu2020A_02": [],
+ "N_ryukyu2020A_03": [],
+ "N_ryukyu2020A_04": [],
+ "N_ryukyu2022A_01": [],
+ "N_ryukyu2022A_02": [],
+ "N_ryukyu2022A_03": [],
+ "N_ryukyu2022A_04": [
+  "drawing"
+ ],
+ "N_ryukyu2023A_01": [],
+ "N_ryukyu2023A_02": [
+  "drawing"
+ ],
+ "N_ryukyu2023A_03": [],
+ "N_ryukyu2023A_04": [],
+ "N_saga2023A_01": [],
+ "N_saga2023A_02": [],
+ "N_saga2023A_03": [],
+ "N_saga2023A_04": [],
+ "N_saga2025A_01": [],
+ "N_saga2025A_02": [],
+ "N_saga2025A_03": [],
+ "N_saga2025A_04": [],
+ "N_shigaika2023A_01": [],
+ "N_shigaika2023A_02": [],
+ "N_shigaika2023A_03_01": [],
+ "N_shigaika2023A_03_02": [],
+ "N_shigaika2023A_04": [],
+ "N_shimane2023A_01": [],
+ "N_shimane2023A_02": [],
+ "N_shimane2023A_03": [],
+ "N_shimane2023A_04": [],
+ "N_shinshu2023A_01": [],
+ "N_shinshu2023A_02": [],
+ "N_shinshu2023A_03": [],
+ "N_shinshu2023A_04": [],
+ "N_shinshu2023A_05": [],
+ "N_shinshu2024A_01": [],
+ "N_shinshu2024A_02": [],
+ "N_shinshu2024A_03": [],
+ "N_shinshu2024A_04": [],
+ "N_shinshu2024A_05": [],
+ "N_tohoku2020A_01": [],
+ "N_tohoku2020A_02": [],
+ "N_tohoku2020A_03": [],
+ "N_tohoku2020A_04": [],
+ "N_tohoku2020A_05": [
+  "drawing"
+ ],
+ "N_tohoku2020A_06": [],
+ "N_tohoku2021A_01": [],
+ "N_tohoku2021A_02": [],
+ "N_tohoku2021A_03": [],
+ "N_tohoku2021A_04": [],
+ "N_tohoku2021A_05": [],
+ "N_tohoku2021A_06": [
+  "drawing"
+ ],
+ "N_tokushima2023A_01": [],
+ "N_tokushima2023A_02": [],
+ "N_tokushima2023A_03": [],
+ "N_tokushima2023A_04": [],
+ "N_tokushima2024A_01": [],
+ "N_tokushima2024A_02": [],
+ "N_tokushima2024A_03": [],
+ "N_tokushima2024A_04": [],
+ "N_tokushima2025A_01": [],
+ "N_tokushima2025A_02": [
+  "drawing"
+ ],
+ "N_tokushima2025A_03": [],
+ "N_tokushima2025A_04": [],
+ "N_tokyo2020A_01": [],
+ "N_tokyo2020A_02": [],
+ "N_tokyo2020A_03": [],
+ "N_tokyo2020A_04": [],
+ "N_tokyo2020A_05": [],
+ "N_tokyo2020A_06": [],
+ "N_tokyo2021A_01": [],
+ "N_tokyo2021A_02": [],
+ "N_tokyo2021A_03": [],
+ "N_tokyo2021A_04": [],
+ "N_tokyo2021A_05": [],
+ "N_tokyo2021A_06": [],
+ "N_tokyo2022A_01": [],
+ "N_tokyo2022A_02": [],
+ "N_tokyo2022A_03": [
+  "drawing"
+ ],
+ "N_tokyo2022A_04": [],
+ "N_tokyo2022A_05": [],
+ "N_tokyo2022A_06": [],
+ "N_tokyo2023A_01": [
+  "drawing"
+ ],
+ "N_tokyo2023A_02": [],
+ "N_tokyo2023A_03": [],
+ "N_tokyo2023A_04": [],
+ "N_tokyo2023A_05": [],
+ "N_tokyo2023A_06": [
+  "drawing"
+ ],
+ "N_tokyo2024A_01": [],
+ "N_tokyo2024A_02": [
+  "drawing"
+ ],
+ "N_tokyo2024A_03": [],
+ "N_tokyo2024A_04": [],
+ "N_tokyo2024A_05": [],
+ "N_tokyo2024A_06": [],
+ "N_tokyo2025A_01": [],
+ "N_tokyo2025A_02": [],
+ "N_tokyo2025A_03": [],
+ "N_tokyo2025A_04": [],
+ "N_tokyo2025A_05": [],
+ "N_tokyo2025A_06": [],
+ "N_tottori2023A_01": [],
+ "N_tottori2023A_02": [],
+ "N_tottori2023A_03": [],
+ "N_tottori2023A_04": [],
+ "N_tottori2024A_01": [],
+ "N_tottori2024A_02": [],
+ "N_tottori2024A_03": [],
+ "N_tottori2024A_04": [],
+ "N_tottori2025A_01": [
+  "drawing"
+ ],
+ "N_tottori2025A_02": [
+  "drawing"
+ ],
+ "N_tottori2025A_03": [],
+ "N_tottori2025A_04": [],
+ "N_toyama2020A_01": [],
+ "N_toyama2020A_02": [],
+ "N_toyama2020A_03": [],
+ "N_toyama2021A_01": [],
+ "N_toyama2021A_02": [],
+ "N_toyama2021A_03": [],
+ "N_toyama2022A_01": [],
+ "N_toyama2022A_02": [],
+ "N_toyama2022A_03": [],
+ "N_toyama2023A_01": [],
+ "N_toyama2023A_02": [],
+ "N_toyama2023A_03": [],
+ "N_tsukuba2020A_01": [],
+ "N_tsukuba2020A_02": [],
+ "N_tsukuba2020A_03": [],
+ "N_tsukuba2020A_04": [],
+ "N_tsukuba2020A_05": [],
+ "N_tsukuba2020A_06": [],
+ "N_tsukuba2021A_01": [],
+ "N_tsukuba2021A_02": [],
+ "N_tsukuba2021A_03": [],
+ "N_tsukuba2021A_04": [],
+ "N_tsukuba2021A_05": [],
+ "N_tsukuba2021A_06": [],
+ "N_yamagata2020A_01": [],
+ "N_yamagata2020A_02": [],
+ "N_yamagata2020A_03": [],
+ "N_yamagata2020A_04": [],
+ "N_yamagata2020A_11": [],
+ "N_yamagata2020A_12": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_01_01": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_01_02": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_01_03": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_01_04": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_01_05": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_02_01": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_02_02": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_02_03": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_02_04": [
+  "drawing"
+ ],
+ "N_yamanashi2023C_03": [],
+ "N_yamanashi2023C_04": [],
+ "N_yamanashi2023C_05": [],
+ "N_yamanashi2024C_01_01": [
+  "drawing"
+ ],
+ "N_yamanashi2024C_01_02": [
+  "drawing"
+ ],
+ "N_yamanashi2024C_01_03": [
+  "drawing"
+ ],
+ "N_yamanashi2024C_01_04": [
+  "drawing"
+ ],
+ "N_yamanashi2024C_01_05": [
+  "drawing"
+ ],
+ "N_yamanashi2024C_02": [],
+ "N_yamanashi2024C_03": [],
+ "N_yamanashi2024C_04": [],
+ "P_fukushimaika2023A_01_01": [],
+ "P_fukushimaika2023A_01_02": [],
+ "P_fukushimaika2023A_01_03": [
+  "drawing"
+ ],
+ "P_fukushimaika2023A_01_04": [],
+ "P_fukushimaika2023A_02": [],
+ "P_fukushimaika2023A_03": [],
+ "P_fukushimaika2023A_04": [],
+ "P_kyoufui2021A_01": [
+  "drawing"
+ ],
+ "P_kyoufui2021A_02": [],
+ "P_kyoufui2021A_03": [],
+ "P_kyoufui2021A_04": [
+  "drawing"
+ ],
+ "P_kyoufui2021A_05": [],
+ "P_kyoufui2022A_01": [],
+ "P_kyoufui2022A_02": [],
+ "P_kyoufui2022A_03": [],
+ "P_kyoufui2022A_04": [],
+ "P_kyoufui2023A_01": [],
+ "P_kyoufui2023A_02": [
+  "drawing"
+ ],
+ "P_kyoufui2023A_03": [],
+ "P_kyoufui2023A_04": [],
+ "P_kyoufui2024A_01": [],
+ "P_kyoufui2024A_02": [],
+ "P_kyoufui2024A_03": [],
+ "P_kyoufui2024A_04": [],
+ "P_kyoufui2025A_01": [],
+ "P_kyoufui2025A_02": [],
+ "P_kyoufui2025A_03": [],
+ "P_kyoufui2025A_04": [],
+ "P_nagoyacity2024A_01": [],
+ "P_nagoyacity2024A_02": [],
+ "P_nagoyacity2024A_03": [],
+ "P_nagoyacity2024A_04": [],
+ "P_naraika2020A_01": [
+  "drawing"
+ ],
+ "P_naraika2020A_02": [
+  "drawing"
+ ],
+ "P_naraika2020A_03": [
+  "drawing"
+ ],
+ "P_naraika2020A_04": [
+  "drawing"
+ ],
+ "P_naraika2020A_05": [],
+ "P_naraika2021A_01": [
+  "drawing"
+ ],
+ "P_naraika2021A_02": [
+  "drawing"
+ ],
+ "P_naraika2021A_03": [],
+ "P_naraika2021A_04": [
+  "drawing"
+ ],
+ "P_naraika2021A_05": [],
+ "P_naraika2022A_01": [
+  "drawing"
+ ],
+ "P_naraika2022A_02": [
+  "drawing"
+ ],
+ "P_naraika2022A_03": [
+  "drawing"
+ ],
+ "P_naraika2022A_04": [
+  "drawing"
+ ],
+ "P_naraika2022A_05": [],
+ "P_osakacity2020A_01": [],
+ "P_osakacity2020A_02": [
+  "drawing"
+ ],
+ "P_osakacity2020A_03": [],
+ "P_osakacity2020A_04": [],
+ "P_osakacity2021A_01": [],
+ "P_osakacity2021A_02": [],
+ "P_osakacity2021A_03": [],
+ "P_osakacity2021A_04": [],
+ "P_osakakouritsu2022A_01": [],
+ "P_osakakouritsu2022A_02": [],
+ "P_osakakouritsu2022A_03": [],
+ "P_osakakouritsu2022A_04": [
+  "drawing"
+ ],
+ "P_osakakouritsu2023A_01": [],
+ "P_osakakouritsu2023A_02": [],
+ "P_osakakouritsu2023A_03": [],
+ "P_osakakouritsu2023A_04": [],
+ "P_satui2024A_01_01": [],
+ "P_satui2024A_01_02": [],
+ "P_satui2024A_01_03": [],
+ "P_satui2024A_02": [],
+ "P_satui2024A_03": [],
+ "P_satui2024A_04": [],
+ "P_wakayamaika2022A_01": [],
+ "P_wakayamaika2022A_02": [],
+ "P_wakayamaika2022A_03": [
+  "drawing"
+ ],
+ "P_wakayamaika2022A_04": [],
+ "P_wakayamaika2023A_01": [],
+ "P_wakayamaika2023A_02": [
+  "drawing"
+ ],
+ "P_wakayamaika2023A_03": [
+  "drawing"
+ ],
+ "P_wakayamaika2023A_04": [],
+ "P_wakayamaika2024A_01": [],
+ "P_wakayamaika2024A_02": [
+  "drawing"
+ ],
+ "P_wakayamaika2024A_03": [
+  "drawing"
+ ],
+ "P_wakayamaika2024A_04": [],
+ "P_yokohamacity2023A_01_01": [],
+ "P_yokohamacity2023A_01_02": [],
+ "P_yokohamacity2023A_01_03": [],
+ "P_yokohamacity2023A_01_04": [],
+ "P_yokohamacity2023A_02": [],
+ "P_yokohamacity2023A_03": [],
+ "P_yokohamacity2023A_04": [
+  "drawing"
+ ],
+ "P_yokohamacity2024A_01_01": [],
+ "P_yokohamacity2024A_01_02": [],
+ "P_yokohamacity2024A_01_03": [],
+ "P_yokohamacity2024A_01_04": [],
+ "P_yokohamacity2024A_02": [],
+ "P_yokohamacity2024A_03": [],
+ "P_yokohamacity2024A_04": [],
+ "S_aichiika2020A_01_06": [],
+ "S_aichiika2020S_01": [],
+ "S_aichiika2020S_02": [],
+ "S_aichiika2020S_03": [],
+ "S_aichiika2020S_04": [],
+ "S_aichiika2020S_05": [],
+ "S_aichiika2021S_01": [],
+ "S_aichiika2021S_02": [],
+ "S_aichiika2021S_03": [],
+ "S_aichiika2021S_04": [],
+ "S_aichiika2021S_05": [],
+ "S_aichiika2022A_01_01": [],
+ "S_aichiika2022A_01_02": [],
+ "S_aichiika2022A_01_03": [],
+ "S_aichiika2022A_01_04": [],
+ "S_aichiika2022A_02": [],
+ "S_aichiika2022A_03": [],
+ "S_aichiika2022S_01": [],
+ "S_aichiika2022S_02": [],
+ "S_aichiika2022S_03": [],
+ "S_aichiika2022S_04": [],
+ "S_aichiika2022S_05": [
+  "drawing"
+ ],
+ "S_aichiika2023A_01_01_01": [],
+ "S_aichiika2023A_01_01_02": [],
+ "S_aichiika2023A_01_01_03": [],
+ "S_aichiika2023A_01_02": [],
+ "S_aichiika2023A_01_03": [],
+ "S_aichiika2023A_02": [
+  "drawing"
+ ],
+ "S_aichiika2023A_03": [
+  "drawing"
+ ],
+ "S_aichiika2024A_01_01": [],
+ "S_aichiika2024A_01_02": [],
+ "S_aichiika2024A_01_03": [],
+ "S_aichiika2024A_01_04": [
+  "drawing"
+ ],
+ "S_aichiika2024A_02": [
+  "drawing"
+ ],
+ "S_aichiika2024A_03": [],
+ "S_daii2020A_01": [],
+ "S_daii2020A_02": [],
+ "S_daii2020A_03": [],
+ "S_daii2020A_04": [],
+ "S_daii2020A_05": [],
+ "S_daii2021A_01": [],
+ "S_daii2021A_02": [],
+ "S_daii2021A_03": [
+  "drawing"
+ ],
+ "S_daii2021A_04": [],
+ "S_daii2021A_05": [],
+ "S_daii2022A_01": [],
+ "S_daii2022A_02": [],
+ "S_daii2022A_03": [],
+ "S_daii2022A_04": [],
+ "S_daii2022A_05": [],
+ "S_daii2023A_01": [],
+ "S_daii2023A_02": [
+  "drawing"
+ ],
+ "S_daii2023A_03": [],
+ "S_daii2023A_04": [],
+ "S_daii2023A_05": [],
+ "S_daii2024A_01": [
+  "drawing"
+ ],
+ "S_daii2024A_02": [],
+ "S_daii2024A_03": [],
+ "S_daii2024A_04": [],
+ "S_daii2025A_01": [],
+ "S_daii2025A_02": [],
+ "S_daii2025A_03": [],
+ "S_daii2025A_04": [],
+ "S_daii2025C_01": [],
+ "S_daii2025C_02": [],
+ "S_daii2025C_03": [],
+ "S_daii2025C_04": [],
+ "S_daishi2020A_41_01": [],
+ "S_daishi2020A_41_02": [],
+ "S_daishi2020A_41_03": [],
+ "S_daishi2020A_41_04_01": [],
+ "S_daishi2020A_41_04_02": [],
+ "S_daishi2020A_42": [],
+ "S_daishi2020A_43": [],
+ "S_daishi2021A_41_01": [],
+ "S_daishi2021A_41_02": [],
+ "S_daishi2021A_41_03": [],
+ "S_daishi2021A_41_04_01": [
+  "drawing"
+ ],
+ "S_daishi2021A_41_04_02": [],
+ "S_daishi2021A_42": [],
+ "S_daishi2021A_43": [],
+ "S_daishi2022A_41_01": [],
+ "S_daishi2022A_41_02": [],
+ "S_daishi2022A_41_03": [],
+ "S_daishi2022A_41_04_01": [],
+ "S_daishi2022A_41_04_02": [],
+ "S_daishi2022A_42": [],
+ "S_daishi2022A_43": [],
+ "S_dokkyouika2023A2_04": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A1_01": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A1_02": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A1_03": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A1_04": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A2_01": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A2_02": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A2_03": [
+  "drawing"
+ ],
+ "S_dokkyouika2024A2_04": [
+  "drawing"
+ ],
+ "S_dokkyouika2025A1_01": [
+  "drawing"
+ ],
+ "S_dokkyouika2025A1_02": [
+  "drawing"
+ ],
+ "S_dokkyouika2025A1_03": [
+  "drawing"
+ ],
+ "S_dokkyouika2025A1_04": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_01": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_02": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_03": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_04": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_05": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_06": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_07": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_08": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_09": [
+  "drawing"
+ ],
+ "S_fujita2020S_01_10": [
+  "drawing"
+ ],
+ "S_fujita2020S_02": [],
+ "S_fujita2020S_03": [],
+ "S_fujita2021A_01_01": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_02": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_03": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_04": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_05": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_06": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_07": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_08": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_09": [
+  "drawing"
+ ],
+ "S_fujita2021A_01_10": [
+  "drawing"
+ ],
+ "S_fujita2021A_02": [],
+ "S_fujita2021A_03": [],
+ "S_fujita2021S_01_01": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_02": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_03": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_04": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_05": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_06": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_07": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_08": [
+  "drawing"
+ ],
+ "S_fujita2021S_01_09": [
+  "drawing"
+ ],
+ "S_fujita2021S_02": [],
+ "S_fujita2021S_03": [],
+ "S_fujita2022S_01_01": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_02": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_03": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_04": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_05": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_06": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_07": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_08": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_09": [
+  "drawing"
+ ],
+ "S_fujita2022S_01_10": [
+  "drawing"
+ ],
+ "S_fujita2022S_02": [],
+ "S_fujita2022S_03": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_01": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_02": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_03": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_04": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_05": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_06": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_07": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_08": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_09": [
+  "drawing"
+ ],
+ "S_fujita2023A_01_10": [
+  "drawing"
+ ],
+ "S_fujita2023A_02": [],
+ "S_fujita2023A_03": [],
+ "S_fujita2023S_01_01": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_02": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_03": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_04": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_05": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_06": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_07": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_08": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_09": [
+  "drawing"
+ ],
+ "S_fujita2023S_01_10": [
+  "drawing"
+ ],
+ "S_fujita2023S_02": [],
+ "S_fujita2023S_03": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_01": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_02": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_03": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_04": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_05": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_05_a": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_06": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_07": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_08": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_09": [
+  "drawing"
+ ],
+ "S_fujita2024A_01_10": [
+  "drawing"
+ ],
+ "S_fujita2024A_02": [],
+ "S_fujita2024A_03": [],
+ "S_fujita2024C_01_01": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_02": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_03": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_04": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_05": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_06": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_07": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_08": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_09": [
+  "drawing"
+ ],
+ "S_fujita2024C_01_10": [
+  "drawing"
+ ],
+ "S_fujita2024C_02": [],
+ "S_fujita2024C_03": [],
+ "S_fujita2024S_01_01": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_02": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_03": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_04": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_05": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_06": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_07": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_08": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_09": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_10": [
+  "drawing"
+ ],
+ "S_fujita2024S_01_11": [
+  "drawing"
+ ],
+ "S_fujita2024S_02": [],
+ "S_fujita2024S_03": [],
+ "S_fujita2025A_01_01": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_02": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_03": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_04": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_05": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_06": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_07": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_08": [
+  "drawing"
+ ],
+ "S_fujita2025A_01_09": [
+  "drawing"
+ ],
+ "S_fujita2025A_02": [],
+ "S_fujita2025A_03": [],
+ "S_fujita2025C_01_01": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_02": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_03": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_04": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_05": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_06": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_07": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_08": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_09": [
+  "drawing"
+ ],
+ "S_fujita2025C_01_10": [
+  "drawing"
+ ],
+ "S_fujita2025C_02": [],
+ "S_fujita2025C_03": [],
+ "S_fukuoka2021A_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2021A_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2021A_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2021A_02_01": [
+  "drawing"
+ ],
+ "S_fukuoka2021A_02_02": [
+  "drawing"
+ ],
+ "S_fukuoka2021A_03": [
+  "drawing"
+ ],
+ "S_fukuoka2022S_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2022S_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2022S_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2022S_01_04": [
+  "drawing"
+ ],
+ "S_fukuoka2022S_02": [
+  "drawing"
+ ],
+ "S_fukuoka2023A_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2023A_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2023A_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2023A_02_01": [
+  "drawing"
+ ],
+ "S_fukuoka2023A_02_02": [
+  "drawing"
+ ],
+ "S_fukuoka2023A_03": [],
+ "S_fukuoka2023S_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2023S_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2023S_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2023S_01_04": [
+  "drawing"
+ ],
+ "S_fukuoka2023S_02": [],
+ "S_fukuoka2024A_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2024A_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2024A_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2024A_02_01": [
+  "drawing"
+ ],
+ "S_fukuoka2024A_02_02": [
+  "drawing"
+ ],
+ "S_fukuoka2024A_03": [],
+ "S_fukuoka2024S_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2024S_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2024S_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2024S_01_04": [
+  "drawing"
+ ],
+ "S_fukuoka2024S_02": [],
+ "S_fukuoka2025A_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2025A_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2025A_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2025A_02_01": [
+  "drawing"
+ ],
+ "S_fukuoka2025A_02_02": [
+  "drawing"
+ ],
+ "S_fukuoka2025A_03": [],
+ "S_fukuoka2025S_01_01": [
+  "drawing"
+ ],
+ "S_fukuoka2025S_01_02": [
+  "drawing"
+ ],
+ "S_fukuoka2025S_01_03": [
+  "drawing"
+ ],
+ "S_fukuoka2025S_01_04": [
+  "drawing"
+ ],
+ "S_fukuoka2025S_02": [],
+ "S_hyoui2020A_01_01": [],
+ "S_hyoui2020A_01_02": [],
+ "S_hyoui2020A_01_03": [],
+ "S_hyoui2020A_02": [],
+ "S_hyoui2020A_03": [],
+ "S_hyoui2021A_01_01": [],
+ "S_hyoui2021A_01_02": [],
+ "S_hyoui2021A_01_03": [],
+ "S_hyoui2021A_01_04": [],
+ "S_hyoui2021A_01_05": [],
+ "S_hyoui2021A_02": [],
+ "S_hyoui2021A_03": [],
+ "S_hyoui2022A_01_01": [],
+ "S_hyoui2022A_01_02": [],
+ "S_hyoui2022A_01_03": [],
+ "S_hyoui2022A_01_04": [],
+ "S_hyoui2022A_01_05": [],
+ "S_hyoui2022A_02": [
+  "drawing"
+ ],
+ "S_hyoui2022A_03": [
+  "drawing"
+ ],
+ "S_hyoui2023A_01_01": [],
+ "S_hyoui2023A_01_02": [
+  "drawing"
+ ],
+ "S_hyoui2023A_01_03": [],
+ "S_hyoui2023A_01_04": [],
+ "S_hyoui2023A_01_05": [
+  "drawing"
+ ],
+ "S_hyoui2023A_02": [],
+ "S_hyoui2023A_03": [],
+ "S_hyoui2024A_01_01": [],
+ "S_hyoui2024A_01_02": [],
+ "S_hyoui2024A_01_03": [
+  "drawing"
+ ],
+ "S_hyoui2024A_01_04": [
+  "drawing"
+ ],
+ "S_hyoui2024A_01_05": [],
+ "S_hyoui2024A_02": [],
+ "S_hyoui2024A_03": [],
+ "S_hyoui2025A_01_01": [
+  "drawing"
+ ],
+ "S_hyoui2025A_01_02": [],
+ "S_hyoui2025A_01_03": [],
+ "S_hyoui2025A_01_04": [],
+ "S_hyoui2025A_01_05": [],
+ "S_hyoui2025A_02": [
+  "drawing"
+ ],
+ "S_hyoui2025A_03": [],
+ "S_iwateika2022A_01": [
+  "drawing"
+ ],
+ "S_iwateika2022A_02": [
+  "drawing"
+ ],
+ "S_iwateika2022A_03": [
+  "drawing"
+ ],
+ "S_iwateika2023A_01": [
+  "drawing"
+ ],
+ "S_iwateika2023A_02": [
+  "drawing"
+ ],
+ "S_iwateika2023A_03": [
+  "drawing"
+ ],
+ "S_iwateika2024A_01": [
+  "drawing"
+ ],
+ "S_iwateika2024A_02": [
+  "drawing"
+ ],
+ "S_iwateika2024A_03": [
+  "drawing"
+ ],
+ "S_jichii2024A_01": [],
+ "S_jichii2024A_02": [],
+ "S_jichii2024A_03": [],
+ "S_jichii2024A_04": [],
+ "S_jichii2024A_05": [
+  "drawing"
+ ],
+ "S_jichii2024A_06": [
+  "drawing"
+ ],
+ "S_jichii2024A_07": [],
+ "S_jichii2024A_08": [],
+ "S_jichii2024A_09": [
+  "drawing"
+ ],
+ "S_jichii2024A_10": [],
+ "S_jichii2024A_11": [],
+ "S_jichii2024A_12": [],
+ "S_jichii2024A_13": [],
+ "S_jichii2024A_14": [],
+ "S_jichii2024A_15": [
+  "drawing"
+ ],
+ "S_jichii2024A_16": [
+  "drawing"
+ ],
+ "S_jichii2024A_17": [
+  "drawing"
+ ],
+ "S_jikeiika2020A_01": [
+  "drawing"
+ ],
+ "S_jikeiika2020A_02": [],
+ "S_jikeiika2020A_03": [],
+ "S_jikeiika2020A_04": [],
+ "S_jikeiika2021A_01": [
+  "drawing"
+ ],
+ "S_jikeiika2021A_02": [],
+ "S_jikeiika2021A_03": [],
+ "S_jikeiika2021A_04": [],
+ "S_jikeiika2022A_01": [
+  "drawing"
+ ],
+ "S_jikeiika2022A_02": [
+  "drawing"
+ ],
+ "S_jikeiika2022A_03": [],
+ "S_jikeiika2022A_04": [
+  "drawing"
+ ],
+ "S_jikeiika2023A_01": [
+  "drawing"
+ ],
+ "S_jikeiika2023A_02": [],
+ "S_jikeiika2023A_03": [],
+ "S_jikeiika2023A_04": [],
+ "S_jikeiika2024A_01": [
+  "drawing"
+ ],
+ "S_jikeiika2024A_02": [
+  "drawing"
+ ],
+ "S_jikeiika2024A_03": [],
+ "S_jikeiika2024A_04": [],
+ "S_juntendo2023A_01_01_01": [
+  "drawing"
+ ],
+ "S_juntendo2023A_01_01_02": [
+  "drawing"
+ ],
+ "S_juntendo2023A_01_02": [
+  "drawing"
+ ],
+ "S_juntendo2023A_01_03_01": [
+  "drawing"
+ ],
+ "S_juntendo2023A_01_03_02": [
+  "drawing"
+ ],
+ "S_juntendo2023A_02": [
+  "drawing"
+ ],
+ "S_juntendo2023A_03": [],
+ "S_juntendo2024A_01_01": [
+  "drawing"
+ ],
+ "S_juntendo2024A_01_02": [
+  "drawing"
+ ],
+ "S_juntendo2024A_01_03": [
+  "drawing"
+ ],
+ "S_juntendo2024A_02": [
+  "drawing"
+ ],
+ "S_juntendo2024A_03": [],
+ "S_kanazawaika2020A_01": [
+  "drawing"
+ ],
+ "S_kanazawaika2020A_02": [
+  "drawing"
+ ],
+ "S_kanazawaika2020A_03": [
+  "drawing"
+ ],
+ "S_kanazawaika2020A_04": [
+  "drawing"
+ ],
+ "S_kanazawaika2020C_03": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A1_01": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A1_02": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A1_03": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A1_04": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A2_01": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A2_02": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A2_03": [
+  "drawing"
+ ],
+ "S_kanazawaika2022A2_04": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A1_01": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A1_02": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A1_03": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A1_04": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A2_01": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A2_02": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A2_03": [
+  "drawing"
+ ],
+ "S_kanazawaika2024A2_04": [
+  "drawing"
+ ],
+ "S_kanni2020A_01_03": [
+  "drawing"
+ ],
+ "S_kanni2021A_01_01": [
+  "drawing"
+ ],
+ "S_kanni2021A_01_02": [
+  "drawing"
+ ],
+ "S_kanni2021A_01_03": [
+  "drawing"
+ ],
+ "S_kanni2021A_02": [],
+ "S_kanni2021A_03": [],
+ "S_kanni2021A_04": [
+  "drawing"
+ ],
+ "S_kanni2021B_01_01": [
+  "drawing"
+ ],
+ "S_kanni2021B_01_02": [
+  "drawing"
+ ],
+ "S_kanni2021B_01_03": [
+  "drawing"
+ ],
+ "S_kanni2021B_02": [],
+ "S_kanni2021B_03": [],
+ "S_kanni2021B_04": [],
+ "S_kanni2022A_01": [],
+ "S_kanni2022A_02": [],
+ "S_kanni2022A_03": [],
+ "S_kanni2022A_04": [],
+ "S_kanni2022A_05": [],
+ "S_kanni2022B_01": [],
+ "S_kanni2022B_02": [],
+ "S_kanni2022B_03": [],
+ "S_kanni2022B_04": [],
+ "S_kanni2022B_05": [],
+ "S_kanni2023A_01": [
+  "drawing"
+ ],
+ "S_kanni2023A_02": [],
+ "S_kanni2023A_03": [],
+ "S_kanni2023A_04_01": [],
+ "S_kanni2023A_04_02": [],
+ "S_kanni2024A_01": [],
+ "S_kanni2024A_02": [],
+ "S_kanni2024A_03": [],
+ "S_kanni2024A_04": [],
+ "S_kanni2024C_01": [],
+ "S_kanni2024C_02": [],
+ "S_kanni2024C_03": [],
+ "S_kanni2024C_04": [],
+ "S_kanni2025A_01_01": [],
+ "S_kanni2025A_01_02": [],
+ "S_kanni2025A_02": [],
+ "S_kanni2025A_03": [],
+ "S_kanni2025A_04": [],
+ "S_kanni2025C_01": [
+  "drawing"
+ ],
+ "S_kanni2025C_02": [],
+ "S_kanni2025C_03": [],
+ "S_kanni2025C_04": [],
+ "S_kawasakiika2022A_01": [
+  "drawing"
+ ],
+ "S_kawasakiika2022A_02": [
+  "drawing"
+ ],
+ "S_kawasakiika2022A_03": [
+  "drawing"
+ ],
+ "S_kawasakiika2024A_01": [
+  "drawing"
+ ],
+ "S_kawasakiika2024A_02": [
+  "drawing"
+ ],
+ "S_kawasakiika2024A_03": [
+  "drawing"
+ ],
+ "S_kawasakiika2025A_01": [
+  "drawing"
+ ],
+ "S_kawasakiika2025A_02": [
+  "drawing"
+ ],
+ "S_kawasakiika2025A_03": [
+  "drawing"
+ ],
+ "S_keio2020A_03": [
+  "drawing"
+ ],
+ "S_keio2021A_01_01": [
+  "drawing"
+ ],
+ "S_keio2021A_01_02": [
+  "drawing"
+ ],
+ "S_keio2021A_01_03": [
+  "drawing"
+ ],
+ "S_keio2021A_02": [
+  "drawing"
+ ],
+ "S_keio2021A_03": [
+  "drawing"
+ ],
+ "S_keio2021A_04": [
+  "drawing"
+ ],
+ "S_keio2022A_01_01": [
+  "drawing"
+ ],
+ "S_keio2022A_01_02": [
+  "drawing"
+ ],
+ "S_keio2022A_01_03": [
+  "drawing"
+ ],
+ "S_keio2022A_01_04": [
+  "drawing"
+ ],
+ "S_keio2022A_02": [
+  "drawing"
+ ],
+ "S_keio2022A_03": [
+  "drawing"
+ ],
+ "S_keio2022A_04": [
+  "drawing"
+ ],
+ "S_keio2023A_01_01": [
+  "drawing"
+ ],
+ "S_keio2023A_01_02": [
+  "drawing"
+ ],
+ "S_keio2023A_01_03": [
+  "drawing"
+ ],
+ "S_keio2023A_02": [
+  "drawing"
+ ],
+ "S_keio2023A_03": [
+  "drawing"
+ ],
+ "S_keio2023A_04": [
+  "drawing"
+ ],
+ "S_keio2024A_01_01": [
+  "drawing"
+ ],
+ "S_keio2024A_01_02": [
+  "drawing"
+ ],
+ "S_keio2024A_01_03": [
+  "drawing"
+ ],
+ "S_keio2024A_02": [
+  "drawing"
+ ],
+ "S_keio2024A_03": [
+  "drawing"
+ ],
+ "S_keio2024A_04": [
+  "drawing"
+ ],
+ "S_keio2025A_01_01": [
+  "drawing"
+ ],
+ "S_keio2025A_01_02": [
+  "drawing"
+ ],
+ "S_keio2025A_01_03": [
+  "drawing"
+ ],
+ "S_keio2025A_01_04": [
+  "drawing"
+ ],
+ "S_keio2025A_01_05": [],
+ "S_keio2025A_02": [
+  "drawing"
+ ],
+ "S_keio2025A_03": [
+  "drawing"
+ ],
+ "S_keio2025A_04": [
+  "drawing"
+ ],
+ "S_kindai2021A_01": [
+  "drawing"
+ ],
+ "S_kindai2021A_02": [],
+ "S_kindai2021A_03": [],
+ "S_kindai2021C_01": [
+  "drawing"
+ ],
+ "S_kindai2021C_02": [
+  "drawing"
+ ],
+ "S_kindai2021C_03": [],
+ "S_kindai2022A_01": [
+  "drawing"
+ ],
+ "S_kindai2022A_02": [],
+ "S_kindai2022A_03": [],
+ "S_kindai2022S_01": [
+  "drawing"
+ ],
+ "S_kindai2022S_02": [],
+ "S_kindai2022S_03": [
+  "drawing"
+ ],
+ "S_kindai2023A_01": [
+  "drawing"
+ ],
+ "S_kindai2023A_02": [],
+ "S_kindai2023A_03": [],
+ "S_kindai2023C_01": [],
+ "S_kindai2023C_02": [
+  "drawing"
+ ],
+ "S_kindai2023C_03": [
+  "drawing"
+ ],
+ "S_kindai2023S_01_01": [
+  "drawing"
+ ],
+ "S_kindai2023S_01_02": [
+  "drawing"
+ ],
+ "S_kindai2023S_01_03": [
+  "drawing"
+ ],
+ "S_kindai2023S_02": [
+  "drawing"
+ ],
+ "S_kindai2023S_03": [
+  "drawing"
+ ],
+ "S_kindai2024A_01": [
+  "drawing"
+ ],
+ "S_kindai2024A_02": [
+  "drawing"
+ ],
+ "S_kindai2024A_03": [
+  "drawing"
+ ],
+ "S_kindai2024C_01": [],
+ "S_kindai2024C_02": [
+  "drawing"
+ ],
+ "S_kindai2024C_03": [],
+ "S_kindai2024S_01_01": [
+  "drawing"
+ ],
+ "S_kindai2024S_01_02": [
+  "drawing"
+ ],
+ "S_kindai2024S_01_03": [
+  "drawing"
+ ],
+ "S_kindai2024S_02": [
+  "drawing"
+ ],
+ "S_kindai2024S_03": [
+  "drawing"
+ ],
+ "S_kindai2025A_01": [
+  "drawing"
+ ],
+ "S_kindai2025A_02": [
+  "drawing"
+ ],
+ "S_kindai2025A_03": [
+  "drawing"
+ ],
+ "S_kindai2025C_01": [],
+ "S_kindai2025C_02": [
+  "drawing"
+ ],
+ "S_kindai2025C_03": [],
+ "S_kindai2025S_01_01": [
+  "drawing"
+ ],
+ "S_kindai2025S_01_02": [
+  "drawing"
+ ],
+ "S_kindai2025S_01_03": [
+  "drawing"
+ ],
+ "S_kindai2025S_02": [
+  "drawing"
+ ],
+ "S_kindai2025S_03": [
+  "drawing"
+ ],
+ "S_kitazato2024A_01_01": [
+  "drawing"
+ ],
+ "S_kitazato2024A_01_02": [
+  "drawing"
+ ],
+ "S_kitazato2024A_01_03": [
+  "drawing"
+ ],
+ "S_kitazato2024A_01_04": [
+  "drawing"
+ ],
+ "S_kitazato2024A_02": [],
+ "S_kitazato2024A_03": [],
+ "S_kokusaiiryou2021A_01_01": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2021A_01_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2021A_01_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2021A_01_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2021A_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2021A_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2021A_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_01_01": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_01_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_01_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_01_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2022A_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_01_01": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_01_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_01_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_01_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2023A_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_01_01": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_01_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_01_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_01_04": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_02": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_03": [
+  "drawing"
+ ],
+ "S_kokusaiiryou2024A_04": [
+  "drawing"
+ ],
+ "S_kurume2021A_01": [
+  "drawing"
+ ],
+ "S_kurume2021A_02": [
+  "drawing"
+ ],
+ "S_kurume2021A_03": [
+  "drawing"
+ ],
+ "S_kurume2021A_04": [
+  "drawing"
+ ],
+ "S_kurume2021A_05": [
+  "drawing"
+ ],
+ "S_kurume2021A_06": [
+  "drawing"
+ ],
+ "S_kurume2021C_01": [
+  "drawing"
+ ],
+ "S_kurume2021C_02": [
+  "drawing"
+ ],
+ "S_kurume2021C_03": [
+  "drawing"
+ ],
+ "S_kurume2021C_04": [
+  "drawing"
+ ],
+ "S_kurume2021C_05": [
+  "drawing"
+ ],
+ "S_kurume2021C_06": [
+  "drawing"
+ ],
+ "S_kurume2021S_01": [
+  "drawing"
+ ],
+ "S_kurume2023A_01": [
+  "drawing"
+ ],
+ "S_kurume2023A_02": [
+  "drawing"
+ ],
+ "S_kurume2023A_03": [
+  "drawing"
+ ],
+ "S_kurume2023A_04": [
+  "drawing"
+ ],
+ "S_kurume2023A_05": [
+  "drawing"
+ ],
+ "S_kurume2023C_01_01": [
+  "drawing"
+ ],
+ "S_kurume2023C_01_02": [
+  "drawing"
+ ],
+ "S_kurume2023C_02": [
+  "drawing"
+ ],
+ "S_kurume2023C_03": [
+  "drawing"
+ ],
+ "S_kurume2023C_04": [
+  "drawing"
+ ],
+ "S_kurume2023C_05": [
+  "drawing"
+ ],
+ "S_kurume2023S_01": [
+  "drawing"
+ ],
+ "S_kurume2023S_02": [
+  "drawing"
+ ],
+ "S_kurume2023S_03": [
+  "drawing"
+ ],
+ "S_kurume2023S_04": [
+  "drawing"
+ ],
+ "S_kurume2024A_01": [
+  "drawing"
+ ],
+ "S_kurume2024A_02": [
+  "drawing"
+ ],
+ "S_kurume2024A_03": [
+  "drawing"
+ ],
+ "S_kurume2024A_04": [
+  "drawing"
+ ],
+ "S_kurume2024A_05": [
+  "drawing"
+ ],
+ "S_kurume2024C_01": [
+  "drawing"
+ ],
+ "S_kurume2024C_02": [
+  "drawing"
+ ],
+ "S_kurume2024C_03": [
+  "drawing"
+ ],
+ "S_kurume2024C_04": [
+  "drawing"
+ ],
+ "S_kurume2024C_05": [
+  "drawing"
+ ],
+ "S_kurume2024S_01": [
+  "drawing"
+ ],
+ "S_kurume2024S_02": [
+  "drawing"
+ ],
+ "S_kurume2024S_03": [
+  "drawing"
+ ],
+ "S_kurume2024S_04": [
+  "drawing"
+ ],
+ "S_kurume2024S_05": [
+  "drawing"
+ ],
+ "S_kurume2025A_01": [
+  "drawing"
+ ],
+ "S_kurume2025A_02": [
+  "drawing"
+ ],
+ "S_kurume2025A_03": [
+  "drawing"
+ ],
+ "S_kurume2025A_04": [
+  "drawing"
+ ],
+ "S_kurume2025A_05": [
+  "drawing"
+ ],
+ "S_kurume2025S_01": [
+  "drawing"
+ ],
+ "S_kurume2025S_02": [
+  "drawing"
+ ],
+ "S_kurume2025S_03": [
+  "drawing"
+ ],
+ "S_kurume2025S_04": [
+  "drawing"
+ ],
+ "S_kurume2025S_05": [
+  "drawing"
+ ],
+ "S_kyorin2023A_01": [
+  "drawing"
+ ],
+ "S_kyorin2023A_02": [
+  "drawing"
+ ],
+ "S_kyorin2023A_03": [
+  "drawing"
+ ],
+ "S_kyorin2024A_01": [
+  "drawing"
+ ],
+ "S_kyorin2024A_02": [
+  "drawing"
+ ],
+ "S_kyorin2024A_03": [
+  "drawing"
+ ],
+ "S_nichii2024A_01": [
+  "drawing"
+ ],
+ "S_nichii2024A_02": [
+  "drawing"
+ ],
+ "S_nichii2024A_03": [
+  "drawing"
+ ],
+ "S_nichii2024A_04": [
+  "drawing"
+ ],
+ "S_nihon2024A1_01_01": [
+  "drawing"
+ ],
+ "S_nihon2024A1_01_02": [
+  "drawing"
+ ],
+ "S_nihon2024A1_01_03": [
+  "drawing"
+ ],
+ "S_nihon2024A1_01_04": [
+  "drawing"
+ ],
+ "S_nihon2024A1_01_05": [
+  "drawing"
+ ],
+ "S_nihon2024A1_02": [
+  "drawing"
+ ],
+ "S_nihon2024A1_03": [
+  "drawing"
+ ],
+ "S_nihon2024A1_04": [
+  "drawing"
+ ],
+ "S_nihon2024A1_05": [
+  "drawing"
+ ],
+ "S_nihon2024A1_06": [
+  "drawing"
+ ],
+ "S_saitamaika2024A_01_01": [
+  "drawing"
+ ],
+ "S_saitamaika2024A_01_02": [
+  "drawing"
+ ],
+ "S_saitamaika2024A_02": [
+  "drawing"
+ ],
+ "S_saitamaika2024A_03": [
+  "drawing"
+ ],
+ "S_saitamaika2024A_04": [
+  "drawing"
+ ],
+ "S_saitamaika2024C_01_01": [
+  "drawing"
+ ],
+ "S_saitamaika2024C_01_02": [
+  "drawing"
+ ],
+ "S_saitamaika2024C_02": [
+  "drawing"
+ ],
+ "S_saitamaika2024C_03": [
+  "drawing"
+ ],
+ "S_saitamaika2024C_04": [
+  "drawing"
+ ],
+ "S_saitamaika2025A_01_01": [
+  "drawing"
+ ],
+ "S_saitamaika2025A_01_02": [
+  "drawing"
+ ],
+ "S_saitamaika2025A_02": [
+  "drawing"
+ ],
+ "S_saitamaika2025A_03": [
+  "drawing"
+ ],
+ "S_saitamaika2025A_04": [
+  "drawing"
+ ],
+ "S_sangyo2024A_01": [],
+ "S_sangyo2024A_02_01": [],
+ "S_sangyo2024A_02_02": [],
+ "S_sangyo2024A_02_03": [],
+ "S_sangyo2024A_02_04": [],
+ "S_sangyo2024A_02_05": [],
+ "S_sangyo2024A_02_06": [
+  "drawing"
+ ],
+ "S_sangyo2024A_02_07": [],
+ "S_sangyo2024A_02_08": [
+  "drawing"
+ ],
+ "S_sangyo2024A_02_09": [],
+ "S_sangyo2024A_02_10": [],
+ "S_sangyo2024A_03": [
+  "drawing"
+ ],
+ "S_sangyo2024A_04": [],
+ "S_sangyo2024A_05": [],
+ "S_seimari2022A_01_01": [
+  "drawing"
+ ],
+ "S_seimari2023A_01_01": [
+  "drawing"
+ ],
+ "S_seimari2023A_01_02": [
+  "drawing"
+ ],
+ "S_seimari2023A_02": [
+  "drawing"
+ ],
+ "S_seimari2023A_03": [
+  "drawing"
+ ],
+ "S_seimari2023A_04": [
+  "drawing"
+ ],
+ "S_seimari2024A_01_01": [
+  "drawing"
+ ],
+ "S_seimari2024A_01_02": [
+  "drawing"
+ ],
+ "S_seimari2024A_01_03": [
+  "drawing"
+ ],
+ "S_seimari2024A_02": [
+  "drawing"
+ ],
+ "S_seimari2024A_03": [
+  "drawing"
+ ],
+ "S_seimari2024A_04": [
+  "drawing"
+ ],
+ "S_seimari2024C_01_01": [
+  "drawing"
+ ],
+ "S_seimari2024C_01_02": [
+  "drawing"
+ ],
+ "S_seimari2024C_01_03": [
+  "drawing"
+ ],
+ "S_seimari2024C_02": [
+  "drawing"
+ ],
+ "S_seimari2024C_03": [
+  "drawing"
+ ],
+ "S_seimari2024C_04": [
+  "drawing"
+ ],
+ "S_seimari2025A_01": [],
+ "S_seimari2025A_02": [
+  "drawing"
+ ],
+ "S_seimari2025A_03": [
+  "drawing"
+ ],
+ "S_seimari2025A_04": [
+  "drawing"
+ ],
+ "S_syouwa2024A_01_01": [],
+ "S_syouwa2024A_01_02": [],
+ "S_syouwa2024A_02": [
+  "drawing"
+ ],
+ "S_syouwa2024A_03": [],
+ "S_syouwa2024A_04": [],
+ "S_teikyo2024A1_01": [
+  "drawing"
+ ],
+ "S_teikyo2024A1_02_01": [
+  "drawing"
+ ],
+ "S_teikyo2024A1_02_02": [
+  "drawing"
+ ],
+ "S_teikyo2024A1_03_01": [
+  "drawing"
+ ],
+ "S_teikyo2024A1_03_02": [
+  "drawing"
+ ],
+ "S_teikyo2024A1_04_01": [
+  "drawing"
+ ],
+ "S_teikyo2024A1_04_02": [],
+ "S_teikyo2024A2_01_01": [
+  "drawing"
+ ],
+ "S_teikyo2024A2_01_02": [
+  "drawing"
+ ],
+ "S_teikyo2024A2_02": [
+  "drawing"
+ ],
+ "S_teikyo2024A2_03": [
+  "drawing"
+ ],
+ "S_teikyo2024A2_04": [
+  "drawing"
+ ],
+ "S_toho2020A_01": [
+  "drawing"
+ ],
+ "S_toho2020A_02": [
+  "drawing"
+ ],
+ "S_toho2020A_03": [
+  "drawing"
+ ],
+ "S_toho2020A_04": [
+  "drawing"
+ ],
+ "S_toho2020A_05": [
+  "drawing"
+ ],
+ "S_toho2020A_06": [
+  "drawing"
+ ],
+ "S_toho2020A_07": [
+  "drawing"
+ ],
+ "S_toho2020A_08": [
+  "drawing"
+ ],
+ "S_toho2020A_09": [
+  "drawing"
+ ],
+ "S_toho2020A_10": [
+  "drawing"
+ ],
+ "S_toho2021A_01": [
+  "drawing"
+ ],
+ "S_toho2021A_02": [
+  "drawing"
+ ],
+ "S_toho2021A_03": [
+  "drawing"
+ ],
+ "S_toho2021A_04": [
+  "drawing"
+ ],
+ "S_toho2021A_05": [
+  "drawing"
+ ],
+ "S_toho2021A_06": [
+  "drawing"
+ ],
+ "S_toho2021A_07": [
+  "drawing"
+ ],
+ "S_toho2021A_08": [
+  "drawing"
+ ],
+ "S_toho2021A_09": [
+  "drawing"
+ ],
+ "S_toho2021A_10": [
+  "drawing"
+ ],
+ "S_toho2022A_01": [
+  "drawing"
+ ],
+ "S_toho2022A_02": [
+  "drawing"
+ ],
+ "S_toho2022A_03": [
+  "drawing"
+ ],
+ "S_toho2022A_04": [
+  "drawing"
+ ],
+ "S_toho2022A_05": [
+  "drawing"
+ ],
+ "S_toho2022A_06": [
+  "drawing"
+ ],
+ "S_toho2022A_07": [
+  "drawing"
+ ],
+ "S_toho2022A_08": [
+  "drawing"
+ ],
+ "S_toho2022A_09": [
+  "drawing"
+ ],
+ "S_toho2022A_10": [
+  "drawing"
+ ],
+ "S_toho2023A_01": [
+  "drawing"
+ ],
+ "S_toho2023A_02": [
+  "drawing"
+ ],
+ "S_toho2023A_03": [
+  "drawing"
+ ],
+ "S_toho2023A_04": [
+  "drawing"
+ ],
+ "S_toho2023A_05": [
+  "drawing"
+ ],
+ "S_toho2023A_06": [
+  "drawing"
+ ],
+ "S_toho2023A_07": [
+  "drawing"
+ ],
+ "S_toho2023A_08": [
+  "drawing"
+ ],
+ "S_toho2023A_09": [
+  "drawing"
+ ],
+ "S_toho2023A_10": [
+  "drawing"
+ ],
+ "S_toho2024A_01": [
+  "drawing"
+ ],
+ "S_toho2024A_02": [
+  "drawing"
+ ],
+ "S_toho2024A_03": [
+  "drawing"
+ ],
+ "S_toho2024A_04": [
+  "drawing"
+ ],
+ "S_toho2024A_05": [
+  "drawing"
+ ],
+ "S_toho2024A_06": [
+  "drawing"
+ ],
+ "S_toho2024A_07": [
+  "drawing"
+ ],
+ "S_toho2024A_08": [
+  "drawing"
+ ],
+ "S_toho2024A_09": [
+  "drawing"
+ ],
+ "S_toho2024A_10": [
+  "drawing"
+ ],
+ "S_tohokuiyaku2023A_01": [
+  "drawing"
+ ],
+ "S_tohokuiyaku2023A_02": [
+  "drawing"
+ ],
+ "S_tohokuiyaku2023A_03": [
+  "drawing"
+ ],
+ "S_tohokuiyaku2024A_01": [
+  "drawing"
+ ],
+ "S_tohokuiyaku2024A_02": [
+  "drawing"
+ ],
+ "S_tohokuiyaku2024A_03": [
+  "drawing"
+ ],
+ "S_toui2021A_01_01": [
+  "drawing"
+ ],
+ "S_toui2021A_01_02": [
+  "drawing"
+ ],
+ "S_toui2021A_01_03": [
+  "drawing"
+ ],
+ "S_toui2021A_01_04": [
+  "drawing"
+ ],
+ "S_toui2021A_01_05": [
+  "drawing"
+ ],
+ "S_toui2021A_02": [
+  "drawing"
+ ],
+ "S_toui2021A_03": [
+  "drawing"
+ ],
+ "S_toui2021A_04": [
+  "drawing"
+ ],
+ "S_toui2024A_01_01": [
+  "drawing"
+ ],
+ "S_toui2024A_01_02": [
+  "drawing"
+ ],
+ "S_toui2024A_01_03": [
+  "drawing"
+ ],
+ "S_toui2024A_01_04": [
+  "drawing"
+ ],
+ "S_toui2024A_02": [
+  "drawing"
+ ],
+ "S_toui2024A_03": [
+  "drawing"
+ ],
+ "S_toui2024A_04": [
+  "drawing"
+ ],
+ "S_toujyoi2024A_01_01": [],
+ "S_toujyoi2024A_01_02": [],
+ "S_toujyoi2024A_02": [],
+ "S_toujyoi2024A_03": [],
+ "S_toujyoi2024A_04": [],
+ "S_toukai2021A1_01_01": [
+  "drawing"
+ ],
+ "S_toukai2021A1_01_02": [
+  "drawing"
+ ],
+ "S_toukai2021A1_01_03": [
+  "drawing"
+ ],
+ "S_toukai2021A1_01_04": [
+  "drawing"
+ ],
+ "S_toukai2021A1_01_05": [
+  "drawing"
+ ],
+ "S_toukai2021A1_02": [
+  "drawing"
+ ],
+ "S_toukai2021A1_03": [
+  "drawing"
+ ],
+ "S_toukai2021A2_01_01": [
+  "drawing"
+ ],
+ "S_toukai2021A2_01_02": [
+  "drawing"
+ ],
+ "S_toukai2021A2_01_03": [
+  "drawing"
+ ],
+ "S_toukai2021A2_01_04": [
+  "drawing"
+ ],
+ "S_toukai2021A2_01_05": [
+  "drawing"
+ ],
+ "S_toukai2021A2_01_06": [
+  "drawing"
+ ],
+ "S_toukai2021A2_02_01": [
+  "drawing"
+ ],
+ "S_toukai2021A2_02_02": [
+  "drawing"
+ ],
+ "S_toukai2021A2_03": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_01": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_02": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_03": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_04": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_05": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_06": [
+  "drawing"
+ ],
+ "S_toukai2023A1_01_07": [
+  "drawing"
+ ],
+ "S_toukai2023A1_02": [
+  "drawing"
+ ],
+ "S_toukai2023A1_03": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_01": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_02": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_03": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_04": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_05": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_06": [
+  "drawing"
+ ],
+ "S_toukai2024A1_01_07": [
+  "drawing"
+ ],
+ "S_toukai2024A1_02": [
+  "drawing"
+ ],
+ "S_toukai2024A1_03": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_01": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_02": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_03": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_04": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_05": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_06": [
+  "drawing"
+ ],
+ "S_toukai2025A1_01_07": [
+  "drawing"
+ ],
+ "S_toukai2025A1_02": [
+  "drawing"
+ ],
+ "S_toukai2025A1_03": [
+  "drawing"
+ ],
+ "S_toukai2025A2_01_01": [
+  "drawing"
+ ],
+ "S_toukai2025A2_01_02": [
+  "drawing"
+ ],
+ "S_toukai2025A2_01_03": [
+  "drawing"
+ ],
+ "S_toukai2025A2_01_04": [
+  "drawing"
+ ],
+ "S_toukai2025A2_01_05": [
+  "drawing"
+ ],
+ "S_toukai2025A2_01_06": [
+  "drawing"
+ ],
+ "S_toukai2025A2_02": [
+  "drawing"
+ ],
+ "S_toukai2025A2_03": [
+  "drawing"
+ ],
+ "X_boueiika2024A_01": [
+  "drawing"
+ ],
+ "X_boueiika2024A_02": [
+  "drawing"
+ ],
+ "X_boueiika2024A_03": [
+  "drawing"
+ ],
+ "X_boueiika2024A_04": [
+  "drawing"
+ ],
+ "X_boueiika2024A_05": [
+  "drawing"
+ ],
+ "X_boueiika2024A_06": [
+  "drawing"
+ ],
+ "X_boueiika2024A_07": []
+}

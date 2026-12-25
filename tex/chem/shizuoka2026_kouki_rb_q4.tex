@@ -1,0 +1,92 @@
+\noindent
+次の文章を読み，下の問いに答えよ。構造式は次の例にならって記せ。なお，立体異性体を区別して記す必要はない。（配点 $25\,\%$）
+
+\begin{center}
+（例）\quad \chemfig{NH_2-CH_2-CH(-[2]CH_3)-*6(=-=(-N=CH-CH(-[2]Cl)-COOH)-=-)}
+\end{center}
+
+\medskip
+フェノールは\textsubscript{(a)}\underline{ベンゼン}の水素の一つがヒドロキシ基で置換された化合物である。\textsubscript{(b)}\underline{現在，フェノー}\allowbreak \underline{ルの工業的な}\allowbreak \underline{合成には，}\allowbreak \underline{ \fbox{\strut (ア)} 法が}\allowbreak \underline{一般的に利用}\allowbreak \underline{されている。}すなわち，石油原料から容易に供給できるベンゼンとプロペンから \fbox{\strut (ア)} を合成し，これを酸化し，希硫酸などを用い分解することでフェノールを得ることができる。副生成物として得られる \fbox{\strut (イ)} は有機溶剤としても有用であるため，優れた合成法として現在も広く使われている。
+
+フェノール類は弱酸としての性質を示す。例えば，フェノールは \fbox{\strut (ウ)} によって中和され，\textsubscript{(c)}\underline{ナトリウムフェ}\allowbreak \underline{ノキシド}と水のみを与える。フェノールやクレゾールは \fbox{\strut (エ)} 水溶液を加えると青や紫など特有の呈色反応を示す。一方，クレゾールの構造異性体であり，ベンゼン環を有するアルコール化合物である \fbox{\strut (オ)} は， \fbox{\strut (エ)} 水溶液を加えても呈色しない。
+
+フェノールはベンゼンよりも置換反応が起こりやすい。フェノールのベンゼン環の水素原子がハロゲン原子に置換される反応は触媒無しでも進行する。例えば，フェノールと臭素は触媒無しで十分に反応し， \fbox{\strut (カ)} が得られる。一方，ベンゼンの水素原子がハロゲン原子に置換される反応には触媒が必要である。すなわち，ベンゼンと塩素分子は少量の \fbox{\strut (キ)} とともに反応させることで水素原子が塩素原子に置換される反応が効率よく進行する。このとき， \fbox{\strut (キ)} は塩素と反応して \fbox{\strut (エ)} を生成し，これが触媒として働く。また，ベンゼンと\textsubscript{(d)}\underline{混酸}を反応させると，ベンゼンの水素が一つ \fbox{\strut (ク)} 基に置換した生成物が得られる。一方，\textsubscript{(e)}\underline{ベンゼンでは}\allowbreak \underline{なくフェノー}\allowbreak \underline{ルに対して同}\allowbreak \underline{じ混酸を反応}\allowbreak \underline{させるとベン}\allowbreak \underline{ゼン環の複数}\allowbreak \underline{の水素原子が}\allowbreak \underline{ \fbox{\strut (ク)} 基に}\allowbreak \underline{置換されたピ}\allowbreak \underline{クリン酸}が得られる。
+
+フェノールを原料として作られる高分子化合物の一つに\textsubscript{(f)}\underline{フェノール樹}\allowbreak \underline{脂}がある。フェノールと \fbox{\strut (ケ)} が付加重合するとノボラックまたはレゾールという中間生成物が得られ，これを加圧・加熱することでフェノール樹脂が得られる。これは熱耐久性に優れるためフライパンの取っ手などに使われている。
+
+\medskip
+\noindent
+問1　空欄 \fbox{\strut (ア)} ～ \fbox{\strut (ケ)} に入る最も適切な語または物質名を記せ。
+
+\medskip
+\noindent
+問2　下線部(a)に関して次の(1)および(2)に答えよ。
+\begin{enumerate}
+\item[(1)] 白金触媒を用いてベンゼンに高圧の水素を十分に反応させ得られる化合物の名称を記せ。
+\item[(2)] ベンゼンと塩素の混合物に紫外線を照射し十分に反応させ得られる化合物の構造式を記せ。
+\end{enumerate}
+
+\medskip
+\noindent
+問3　下線部(b)に関して，この合成法が確立される以前に用いられていたフェノールの合成法を下の図に示す。この合成法に関して次の(1)および(2)に答えよ。
+\begin{enumerate}
+\item[(1)] 化合物A～Cの構造式を記せ。なお，空欄 \fbox{\strut (キ)} に入る語は問1と同じものである。
+\item[(2)] 化合物Bからナトリウムフェノキシドへの反応のように，水酸化ナトリウムのような固体の強塩基と融解状態で反応させる操作の名称を記せ。
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[font=\small]
+  % Left benzene
+  \node (bz) at (0,0) {\chemfig{[:30]*6(=-=-=-)}};
+  % Top path
+  \node[draw,minimum width=0.6cm,minimum height=0.55cm] (A) at (2.2,1.2) {A};
+  \node[draw,minimum width=0.6cm,minimum height=0.55cm] (B) at (5.0,1.2) {B};
+  \draw[->] (bz.north) |- (A.west) node[pos=0.75,above] {濃\,\ce{H2SO4}};
+  \draw[->] (A.east) -- (B.west) node[midway,above] {\ce{NaOH}\ aq};
+  % Right phenoxide & phenol
+  \node (phna) at (7.8,0) {\chemfig{[:30]*6(=-=(-ONa)-=-)}};
+  \node (phoh) at (11.2,0) {\chemfig{[:30]*6(=-=(-OH)-=-)}};
+  \draw[->] (B.east) -| (phna.north) node[pos=0.28,above] {\ce{NaOH}(固)，高温};
+  \draw[->] (phna.east) -- (phoh.west) node[midway,above] {\ce{CO2}，\ce{H2O}};
+  % Bottom path
+  \node[draw,minimum width=0.6cm,minimum height=0.55cm] (C) at (3.4,-1.2) {C};
+  \draw[->] (bz.south) |- (C.west) node[pos=0.72,above] {\ce{Cl2}，\fbox{\strut (キ)}};
+  \draw[->] (C.east) -| (phna.south) node[pos=0.25,above] {\ce{NaOH}\ aq，高温，高圧};
+\end{tikzpicture}
+\\
+\small 図　フェノールの合成法の例
+\end{center}
+
+\medskip
+\noindent
+問4　下線部(c)に関して，次の(1)～(3)に答えよ。
+\begin{enumerate}
+\item[(1)] ナトリウムフェノキシドから，サリチル酸を合成するためには，2段階の実験操作が必要である。次の(あ)～(か)から，第1段階目と第2段階目の操作を選び，所定の解答欄に記号で記せ。
+\begin{center}
+{\small\begin{tabular}{@{}l@{\hspace{1em}}l@{}}
+(あ) 水酸化ナトリウム水溶液を加える & (い) 極低温で二酸化炭素とともに撹拌する \\
+(う) 希硫酸を加える & (え) 高温・高圧下で二酸化炭素とともに撹拌する \\
+(お) 金属ナトリウムを加え撹拌する & (か) 常温・常圧下で二酸化炭素とともに撹拌する
+\end{tabular}}
+\end{center}
+\item[(2)] 酸を触媒としたサリチル酸と無水酢酸との反応式を記せ。
+\item[(3)] ナトリウムフェノキシドと化合物Dを反応させると橙赤色の $p$-ヒドロキシアゾベンゼン（$p$-フェニルアゾフェノールともいう）と塩化ナトリウムが生成した。化合物Dの名称を記せ。
+\end{enumerate}
+
+\medskip
+\noindent
+問5　下線部(d)に関して，混酸は二つの酸の混合物である。原料となる二つの酸の名称を記せ。
+
+\medskip
+\noindent
+問6　下線部(e)に関して，ある量のフェノールが完全に反応しピクリン酸が得られたとき，$16.2\,\mathrm{g}$ の水が生じた。反応したフェノールの質量〔$\mathrm{g}$〕を求めよ。所定の欄に計算過程を示し，有効数字2桁で答えよ。
+
+\medskip
+\noindent
+問7　下線部(f)に関して，フェノール樹脂と同様，熱硬化性樹脂に分類される樹脂を次の(き)～(し)から三つ選び記号で記せ。
+\begin{center}
+\begin{tabular}{lll}
+(き) メラミン樹脂 & (く) ポリエチレン & (け) フッ素樹脂（PTFE） \\
+(こ) 尿素樹脂 & (さ) アルキド樹脂 & (し) スチロール樹脂（ポリスチレン）
+\end{tabular}
+\end{center}

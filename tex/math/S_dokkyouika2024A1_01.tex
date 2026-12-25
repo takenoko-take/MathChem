@@ -1,0 +1,51 @@
+\begin{minipage}[t]{0.69\textwidth}
+\vspace{0pt}
+正八面体 \(\mathrm{P_1P_2P_3P_4P_5P_6}\) がある。\(1\) 個のさいころを投げて出た目が \(n\) のとき，頂点 \(\mathrm{P}_n\) に赤い印をつけるという試行をくり返す。この試行を \(k\) 回終えた時点で両端に赤い印がついている辺を赤色で塗ったとき，赤色で塗られた辺の総数を \(m_k\) で表す。
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.2em, labelsep=0.5em, itemsep=0.7em, topsep=0.7em]
+\item \(m_2 = 1\) となる確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{ア}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{イ}}}}}\) である。
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.29\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=0.78cm, y=0.78cm]
+  % Regular octahedron parallel projection
+  % center = (0, 0.2), u = (2.0, 0.15), v = (-0.52, 0.55), w = (0, 2.15)
+  \coordinate (P1) at (0, 2.35);
+  \coordinate (P6) at (0, -1.95);
+  \coordinate (P2) at (-2.0, 0.05);
+  \coordinate (P4) at (2.0, 0.35);
+  \coordinate (P5) at (-0.52, 0.75);
+  \coordinate (P3) at (0.52, -0.35);
+
+  % Equatorial square
+  \draw (P2) -- (P3) -- (P4) -- (P5) -- cycle;
+
+  % Edges from P1
+  \draw (P1) -- (P2);
+  \draw (P1) -- (P3);
+  \draw (P1) -- (P4);
+  \draw (P1) -- (P5);
+
+  % Edges from P6
+  \draw (P6) -- (P2);
+  \draw (P6) -- (P3);
+  \draw (P6) -- (P4);
+  \draw (P6) -- (P5);
+
+  % Vertex labels
+  \node[above left] at (P1) {\(\mathrm{P}_1\)};
+  \node[left] at (P2) {\(\mathrm{P}_2\)};
+  \node at (0.86, 0.18) {\(\mathrm{P}_3\)};
+  \node[right] at (P4) {\(\mathrm{P}_4\)};
+  \node at (-0.90, 0.34) {\(\mathrm{P}_5\)};
+  \node[below] at (P6) {\(\mathrm{P}_6\)};
+\end{tikzpicture}
+\end{minipage}
+
+\begin{enumerate}[label=(\arabic*), start=2, leftmargin=2.2em, labelsep=0.5em, itemsep=0.7em, topsep=0.5em]
+\item \(m_3 = 3\) となる確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{ウ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{エ}}}}}\)，\(m_3 = 1\) となる確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{オ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{カ}}}}}\) である。
+\item \(m_4 = 2\) となる確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{キ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{ク}}}}}\)，\(m_4 = 0\) となる確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[1.45em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{ケ}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.0em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{コサ}}}}}\) である。
+\item さいころを \(4\) 回投げる場合において，辺 \(\mathrm{P_1P_2}\) が赤色に塗られるとき，\(m_4 = 3\) である条件付き確率は \(\dfrac{\rule[-3.5pt]{0pt}{1pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.0em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{シス}}}}}{\rule{0pt}{16.5pt}\text{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{1.8pt}\fbox{\makebox[2.6em][c]{\rule[-0.2ex]{0pt}{2.1ex}\textbf{セソタ}}}}}\) である。
+\end{enumerate}

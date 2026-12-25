@@ -1,0 +1,29 @@
+\textbf{以下の文章の空欄に適切な数または式を入れて文章を完成させなさい。}
+
+\vspace{0.5em}
+\(n\) を自然数とする。\(\mathrm{A}\) 君と \(\mathrm{B}\) 君の \(2\) 人が以下の試合 \(\mathrm{T}\) を \(n\) セット行い，それぞれが得点をためていくとする。
+
+\vspace{0.6em}
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=black, line width=1.1pt, text width=0.78\textwidth, inner xsep=14pt, inner ysep=11pt] (box) {
+    \setlength{\lineskip}{3.5pt}\(2\) 人で腕ずもうを繰り返し行う。毎回，\(\mathrm{A}\) 君，\(\mathrm{B}\) 君のどちらも勝つ確率は \(\dfrac{1}{2}\) ずつである。どちらかが先に \(2\) 勝したら，腕ずもうを行うのをやめる。\(2\) 勝 \(0\) 敗の者は \(2\) 点を，\(2\) 勝 \(1\) 敗の者は \(1\) 点を得る。\(2\) 勝しなかった者の得点は \(0\) 点である。
+  };
+  \node[fill=white, inner xsep=4pt, inner ysep=1pt, anchor=west] at ([xshift=6pt]box.north west) {\textbf{試合 \(\mathrm{T}\)}};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.4em}
+\(\mathrm{A}\) 君が \(1\) セット目から \(n\) セット目までに得た点の合計を \(a_n\) とし，\(\mathrm{B}\) 君が \(1\) セット目から \(n\) セット目までに得た点の合計を \(b_n\) とする。
+
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.6em, itemsep=0.75em, topsep=0.6em]
+\item \(n = 1\) とする。\(a_1 = 2\) である確率は {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（あ）}}} であり，\(a_1 = 1\) である確率は {\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（い）}}} である。
+
+\item \(n \geqq 4\) とする。試合 \(\mathrm{T}\) を \(n\) セット行ううち，\(\mathrm{A}\) 君が \(2\) 点を得るのがちょうど \(2\) セット，かつ \(1\) 点を得るのがちょうど \(2\) セットである確率は \(\dfrac{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（う）}}}\,}{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（え）}}}\,}\) である。
+
+\item \(n \geqq 2\) とする。\(a_n = n + 2\) かつ \(b_n = 0\) である確率は \(\dfrac{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（お）}}}\,}{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（か）}}}\,}\) である。
+
+\item \(a_n = 2\) である確率は \(\dfrac{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（き）}}}\,}{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（く）}}}\,}\) である。
+
+\item \(n = 4\) とする。\(a_4 > b_4\) である確率は \(\dfrac{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（け）}}}\,}{\,{\setlength{\fboxrule}{0.45pt}\setlength{\fboxsep}{2pt}\fbox{\makebox[2.8em][c]{\rule[-0.2em]{0pt}{1.0em}（こ）}}}\,}\) である。
+\end{enumerate}

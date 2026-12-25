@@ -1,0 +1,84 @@
+次の文章(I)，(II)を読み，以下の問いに答えよ。
+
+(I) 2015年の第21回気候変動枠組条約締約国会議（COP21）で採択されたパリ協定には，今世紀後半に二酸化炭素やメタンなどの温室効果ガスの人為的な排出量を実質ゼロとするという目標が盛り込まれた。各国はこの目標を達成するために，温室効果ガスの中で特に排出量の多い二酸化炭素の排出量削減や資源化などの対策を進めている。日本では，石油・石炭・天然ガスといった化石燃料の燃焼反応で生じる熱エネルギーを用いて発電する火力発電の割合が大きく，発電時の二酸化炭素排出量を削減することが喫緊の課題となっている。
+
+\begin{description}
+\item[問（1）] 炭素とメタンはそれぞれ石炭と天然ガスの主成分である。炭素とメタンが完全燃焼するときの化学反応式をそれぞれ記せ。
+\item[問（2）] $25\,^\circ\mathrm{C}$，$1.013 \times 10^{5}\,\mathrm{Pa}$において，炭素とメタンの完全燃焼によって生じる熱エネルギーと生成する二酸化炭素の量について考える。生じる熱エネルギー$1\,\mathrm{kJ}$当たりで比較した場合，炭素はメタンに比べ何倍の二酸化炭素を生成するか。表1に示した生成エンタルピー，あるいは表2に示した生成熱を用いて有効数字2桁で記せ。計算過程も記すこと。
+\end{description}
+
+\begin{center}
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+表1\quad 各物質の生成エンタルピー\\
+$(25\,^\circ\mathrm{C}$，$1.013 \times 10^{5}\,\mathrm{Pa})$\par\vspace{2pt}
+\begin{tabular}{|c|c|}
+\hline
+物質 & \shortstack{生成エンタルピー\\$(\mathrm{kJ/mol})$} \\ \hline
+\ce{H2O}（液） & $-286$ \\ \hline
+\ce{CO2}（気） & $-394$ \\ \hline
+\ce{CH4}（気） & $-74.9$ \\ \hline
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+表2\quad 各物質の生成熱\\
+$(25\,^\circ\mathrm{C}$，$1.013 \times 10^{5}\,\mathrm{Pa})$\par\vspace{2pt}
+\begin{tabular}{|c|c|}
+\hline
+物質 & \shortstack{生成熱\\$(\mathrm{kJ/mol})$} \\ \hline
+\ce{H2O}（液） & $286$ \\ \hline
+\ce{CO2}（気） & $394$ \\ \hline
+\ce{CH4}（気） & $74.9$ \\ \hline
+\end{tabular}
+\end{minipage}
+\end{center}
+
+(II) ドライアイスは二酸化炭素分子が規則正しく配列してできた\fbox{\strut ア}結晶であり，分子を一つの粒子とみると，面心立方格子の配列となる。\fbox{\strut ア}結晶は，塩化ナトリウムなどの\fbox{\strut イ}結晶と比べて${}_{\text{(a)}}$\underline{融点が低く，}\allowbreak \underline{柔らかくもろ}\allowbreak \underline{いものが多い。}ドライアイスは生鮮食品の冷温保管・輸送などの保冷剤として用いられている。スーパーマーケットなどに設置されているドライアイス製造機では，${}_{\text{(b)}}$\underline{液体の二酸化}\allowbreak \underline{炭素（図1中}\allowbreak \underline{の状態L）を}\allowbreak \underline{ボンベから噴}\allowbreak \underline{出させてドラ}\allowbreak \underline{イアイスを製}\allowbreak \underline{造している（}\allowbreak \underline{図1中の状態S）。}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\draw (0,0) rectangle (4.6,3.8);
+% curves
+\draw (0,0.35) .. controls (0.7,0.7) and (1.0,0.85) .. (1.2,0.95) .. controls (1.5,1.2) and (1.8,1.6) .. (2.0,1.9);
+\draw (2.0,1.9) .. controls (2.8,2.2) and (3.9,2.7) .. (4.5,3.6);
+\draw (2.0,1.9) .. controls (2.2,2.7) and (2.3,3.3) .. (2.45,3.8);
+% dashed guides
+\draw[dashed] (0,3.6) -- (4.5,3.6);
+\draw[dashed] (0,1.9) -- (2.0,1.9);
+\draw[dashed] (0,0.95) -- (1.2,0.95);
+\draw[dashed] (1.2,0.95) -- (1.2,0);
+\draw[dashed] (2.0,1.9) -- (2.0,0);
+\draw[dashed] (4.5,3.6) -- (4.5,0);
+\fill (1.2,0.95) circle (0.1);
+\fill (3.85,3.35) circle (0.12);
+\fill (4.5,3.6) circle (0.03);
+\node at (1.6,0.95) {S};
+\node at (3.55,3.35) {L};
+\node[draw,inner sep=2pt] at (1.2,2.6) {固体};
+\node[draw,inner sep=2pt] at (3.2,3.0) {液体};
+\node[draw,inner sep=2pt] at (3.4,0.9) {気体};
+\node at (1.4,1.5) {三重点};
+\node[align=left,anchor=west] at (4.65,3.4) {臨\\界\\点};
+% axis labels
+\node[left] at (0,3.6) {74};
+\node[left] at (0,1.9) {5.18};
+\node[left] at (0,0.95) {1.013};
+\node[below] at (1.2,0) {$-78.5$};
+\node[below] at (2.1,-0.35) {$-56.4$};
+\node[below] at (4.5,0) {31.1};
+\node[anchor=south east] at (0,3.95) {\shortstack{$(\times 10^{5}$\\$\mathrm{Pa})$}};
+\node[rotate=90] at (-1.7,2.0) {圧\ 力};
+\node at (2.3,-1.0) {温\ 度\qquad\qquad $[^\circ\mathrm{C}]$};
+\end{tikzpicture}
+
+図1\quad 二酸化炭素の状態図
+\end{center}
+
+\begin{description}
+\item[問（3）] 文中の空欄\fbox{\strut ア}，\fbox{\strut イ}にあてはまる最も適切な語句を記せ。
+\item[問（4）] \fbox{\strut ア}結晶が下線部(a)の特徴をもつ理由を60字以内で記せ。
+\item[問（5）] ドライアイスの面心立方格子の1辺の長さを$a\,[\mathrm{cm}]$，1分子の二酸化炭素の質量を$w\,[\mathrm{g}]$とする。ドライアイスの密度$d\,[\mathrm{g/cm^3}]$を式で記せ。
+\item[問（6）] 下線部(b)でドライアイスが生成する理由を100字以内で記せ。
+\end{description}

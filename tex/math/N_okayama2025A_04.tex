@@ -1,0 +1,89 @@
+\hspace*{1em}下図のように，三角形 \(\mathrm{ABC}\) の外側で頂点または辺上の点からの距離が \(1\) 以内にある，長方形および扇形からなる領域を \(Z\) とする。さらに，\(\mathrm{AB} = \mathrm{AC} = 3\) とし，\(\angle\mathrm{ABC} = \theta\) とおく。また，\(Z\) の面積を \(S_{1}\) とする。以下の問いに答えよ。
+
+\begin{center}
+\begin{tikzpicture}[scale=0.92]
+  % AB = AC = 3, theta = 42 deg
+  % c = 3*cos(42) = 2.229434, h = 3*sin(42) = 2.007392
+  % nAB = (-sin42, cos42) = (-0.669131, 0.743145)  (angle 132)
+  % nAC = ( sin42, cos42) = ( 0.669131, 0.743145)  (angle 48)
+  % nBC = (0, -1)                                   (angle 270)
+  \coordinate (B) at (-2.2294, 0);
+  \coordinate (C) at (2.2294, 0);
+  \coordinate (A) at (0, 2.0074);
+  \coordinate (E) at (-0.6691, 2.7505);
+  \coordinate (D) at (0.6691, 2.7505);
+  \coordinate (F) at (-2.8986, 0.7431);
+  \coordinate (I) at (2.8986, 0.7431);
+  \coordinate (G) at (-2.2294, -1);
+  \coordinate (H) at (2.2294, -1);
+  % Fill region Z
+  \fill[black!35]
+    (D) arc[start angle=48, end angle=132, radius=1]
+    -- (F) arc[start angle=132, end angle=270, radius=1]
+    -- (H) arc[start angle=-90, end angle=48, radius=1]
+    -- cycle;
+  % Carve out triangle ABC
+  \fill[white] (A) -- (B) -- (C) -- cycle;
+  % Outer boundary and internal segments
+  \draw[line width=0.65pt]
+    (D) arc[start angle=48, end angle=132, radius=1]
+    -- (F) arc[start angle=132, end angle=270, radius=1]
+    -- (H) arc[start angle=-90, end angle=48, radius=1]
+    -- cycle;
+  \draw[line width=0.65pt] (A) -- (B) -- (C) -- cycle;
+  \draw[line width=0.65pt] (A) -- (E);
+  \draw[line width=0.65pt] (A) -- (D);
+  \draw[line width=0.65pt] (B) -- (F);
+  \draw[line width=0.65pt] (B) -- (G);
+  \draw[line width=0.65pt] (C) -- (H);
+  \draw[line width=0.65pt] (C) -- (I);
+  % Right-angle marks (size d = 0.22)
+  % Unit vectors: uBA=(0.7431,0.6691), uCA=(-0.7431,0.6691), uBC=(1,0)
+  % nAB=(-0.6691,0.7431), nAC=(0.6691,0.7431), nBC=(0,-1)
+  % Rectangle ABFE
+  \draw[line width=0.5pt]
+    ([shift={(-0.1635,-0.1472)}]A) -- ++(-0.1472,0.1635) -- ++(0.1635,0.1472);
+  \draw[line width=0.5pt]
+    ([shift={(0.1635,0.1472)}]B) -- ++(-0.1472,0.1635) -- ++(-0.1635,-0.1472);
+  \draw[line width=0.5pt]
+    ([shift={(-0.1635,-0.1472)}]E) -- ++(0.1472,-0.1635) -- ++(0.1635,0.1472);
+  \draw[line width=0.5pt]
+    ([shift={(0.1635,0.1472)}]F) -- ++(0.1472,-0.1635) -- ++(-0.1635,-0.1472);
+  % Rectangle ACID
+  \draw[line width=0.5pt]
+    ([shift={(0.1635,-0.1472)}]A) -- ++(0.1472,0.1635) -- ++(-0.1635,0.1472);
+  \draw[line width=0.5pt]
+    ([shift={(-0.1635,0.1472)}]C) -- ++(0.1472,0.1635) -- ++(0.1635,-0.1472);
+  \draw[line width=0.5pt]
+    ([shift={(0.1635,-0.1472)}]D) -- ++(-0.1472,-0.1635) -- ++(-0.1635,0.1472);
+  \draw[line width=0.5pt]
+    ([shift={(-0.1635,0.1472)}]I) -- ++(-0.1472,-0.1635) -- ++(0.1635,-0.1472);
+  % Rectangle BCHG
+  \draw[line width=0.5pt]
+    ([shift={(0.22,0)}]B) -- ++(0,-0.22) -- ++(-0.22,0);
+  \draw[line width=0.5pt]
+    ([shift={(-0.22,0)}]C) -- ++(0,-0.22) -- ++(0.22,0);
+  \draw[line width=0.5pt]
+    ([shift={(0.22,0)}]G) -- ++(0,0.22) -- ++(-0.22,0);
+  \draw[line width=0.5pt]
+    ([shift={(-0.22,0)}]H) -- ++(0,0.22) -- ++(0.22,0);
+  % Labels
+  \node[above left] at (E) {\(\mathrm{E}\)};
+  \node[above right] at (D) {\(\mathrm{D}\)};
+  \node[below, inner sep=4.5pt] at (A) {\(\mathrm{A}\)};
+  \node[above left] at (F) {\(\mathrm{F}\)};
+  \node[above right] at (I) {\(\mathrm{I}\)};
+  \node[above right, inner sep=1pt] at (-1.88,0.06) {\(\mathrm{B}\)};
+  \node[above left, inner sep=1pt] at (1.88,0.06) {\(\mathrm{C}\)};
+  \node[below] at (G) {\(\mathrm{G}\)};
+  \node[below] at (H) {\(\mathrm{H}\)};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.3\baselineskip}
+\begin{enumerate}[label=(\arabic*), leftmargin=2.4em, labelsep=0.8em, itemsep=0.5\baselineskip]
+\item \(S_{1}\) を求めよ。
+\item 三角形 \(\mathrm{ABC}\) の内接円の半径 \(r(\theta)\) を求めよ。
+\item \(0 < \theta \leqq \dfrac{\pi}{4}\) のとき，(2) の \(r(\theta)\) の最大値を求めよ。
+\item (2) の内接円の面積を \(S_{2}\) とする。\(0 < \theta \leqq \dfrac{\pi}{4}\) のとき，\(S_{1} > S_{2}\) を示せ。
+\end{enumerate}

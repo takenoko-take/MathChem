@@ -1,0 +1,90 @@
+問1～問6に記号で答えなさい。
+
+問1　物質には固体，液体，気体の3つの状態がある。物質を構成する粒子の状態に関する記述a～eのうち，液体について説明したものはどれか。1つ選びなさい。
+
+a　粒子が自由に空間を飛び回っている。\par
+b　粒子が規則正しく並んでいる。\par
+c　粒子が一定の位置で振動している。\par
+d　粒子は互いに引き合いながら運動し，位置を変える。\par
+e　粒子間には引力がほとんど働かない。
+
+問2　図は塩化カリウム \ce{KCl} の結晶の単位格子を示したものである。この単位格子に含まれるカリウムイオン \ce{K+} と塩化物イオン \ce{Cl-} の数の組合せのうち，正しいものはどれか。a～fから選びなさい。
+\begin{center}
+\begin{tikzpicture}[x={(13mm,0mm)},y={(5.6mm,2.85mm)},z={(0mm,13mm)}]
+\foreach \i in {0,1,2}{
+  \foreach \j in {0,1,2}{
+    \draw (\i,\j,0)--(\i,\j,2);
+    \draw (\i,0,\j)--(\i,2,\j);
+    \draw (0,\i,\j)--(2,\i,\j);
+  }
+}
+\foreach \j in {2,1,0}{
+  \foreach \i in {0,1,2}{
+    \foreach \k in {0,1,2}{
+      \pgfmathtruncatemacro{\ionparity}{mod(\i+\j+\k,2)}
+      \ifnum\ionparity=0
+        \fill (\i,\j,\k) circle[radius=2.15mm];
+      \else
+        \filldraw[fill=white] (\i,\j,\k) circle[radius=1.85mm];
+      \fi
+    }
+  }
+}
+\filldraw[fill=white] (3.75,0,1.04) circle[radius=2.8mm] node[right=3mm] {：\ce{K+}};
+\fill (3.75,0,.3) circle[radius=3.15mm] node[right=3mm] {：\ce{Cl-}};
+\end{tikzpicture}\par 図
+
+\medskip
+\begin{tabular}{|c|c|c|}
+\cline{2-3}
+\multicolumn{1}{c|}{} & \ce{K+}の数 & \ce{Cl-}の数 \\ \hline
+a & 3 & 3 \\ \hline
+b & 4 & 4 \\ \hline
+c & 5 & 5 \\ \hline
+d & 6 & 6 \\ \hline
+e & 7 & 7 \\ \hline
+f & 13 & 14 \\ \hline
+\end{tabular}
+\end{center}
+
+問3　酸素 \ce{O2} と一酸化炭素 \ce{CO} を $1:1$ の物質量の比で混合した気体がある。この混合気体を容積 $V$〔$\mathrm{L}$〕の真空の密閉容器に封入したところ，温度 $T$〔$\mathrm{K}$〕における密閉容器内の圧力は $P_1$〔$\mathrm{Pa}$〕であった。次に，この密閉容器内に封入した混合気体に点火し，\ce{CO} を完全燃焼させた後，温度 $T$〔$\mathrm{K}$〕における密閉容器内の圧力を測定したところ，$P_2$〔$\mathrm{Pa}$〕であった。$P_2$ は $P_1$ の何倍か。a～fから選びなさい。ただし，$T$〔$\mathrm{K}$〕において容器内の物質はすべて気体として存在し，いずれも理想気体としてふるまうものとする。
+\begin{center}
+\begin{tabular}{lll}
+a\quad 0.25倍 & b\quad 0.50倍 & c\quad 0.75倍 \\
+d\quad 1.0倍 & e\quad 1.5倍 & f\quad 1.8倍
+\end{tabular}
+\end{center}
+
+問4　次のa～eの各物質 $1\,\mathrm{g}$ を $100\,\mathrm{g}$ の水に溶かした水溶液のうち，同圧のもとで凝固点が最も低いのはどれか。1つ選びなさい。ただし，電解質は完全に電離しているものとする。また，各物質のかっこ内の数字は分子量または式量である。
+
+a　塩化カルシウム \ce{CaCl2}（111）\par
+b　スクロース \ce{C12H22O11}（342）\par
+c　尿素 \ce{CO(NH2)2}（60）\par
+d　硝酸カリウム \ce{KNO3}（101）\par
+e　硫酸ナトリウム \ce{Na2SO4}（142）
+
+問5　理想気体に関する記述a～eのうち，\textbf{誤っているもの}を1つ選びなさい。
+
+a　物質量 $n$〔$\mathrm{mol}$〕と体積 $V$〔$\mathrm{L}$〕が一定のとき，気体の圧力 $P$〔$\mathrm{Pa}$〕は温度 $T$〔$\mathrm{K}$〕に比例する。\par
+b　物質量 $n$〔$\mathrm{mol}$〕と圧力 $P$〔$\mathrm{Pa}$〕が一定のとき，気体の体積 $V$〔$\mathrm{L}$〕は温度 $T$〔$\mathrm{K}$〕に比例する。\par
+c　物質量 $n$〔$\mathrm{mol}$〕と温度 $T$〔$\mathrm{K}$〕が一定のとき，気体の圧力 $P$〔$\mathrm{Pa}$〕は体積 $V$〔$\mathrm{L}$〕に比例する。\par
+d　温度 $T$〔$\mathrm{K}$〕と圧力 $P$〔$\mathrm{Pa}$〕が一定のとき，気体の体積 $V$〔$\mathrm{L}$〕は物質量 $n$〔$\mathrm{mol}$〕に比例する。\par
+e　物質量 $n$〔$\mathrm{mol}$〕が一定のとき，気体の圧力 $P$〔$\mathrm{Pa}$〕と体積 $V$〔$\mathrm{L}$〕の積 $PV$〔$\mathrm{Pa{\cdot}L}$〕は温度 $T$〔$\mathrm{K}$〕に比例する。
+
+問6　次の文の \fbox{\strut ア} ～ \fbox{\strut ウ} に入る語の組合せa～hのうち，正しいものを1つ選びなさい。
+
+デンプンの水溶液は，\fbox{\strut ア} であることが知られている。このコロイド溶液に電極を入れ，直流電圧をかけると，コロイド粒子は陽極へ移動した。このため，デンプンのコロイド粒子は \fbox{\strut イ} に帯電していることがわかった。また，このコロイド溶液に少量の電解質を加えても沈殿は生じなかったが，多量の電解質を加えると沈殿が生じたため，このコロイドは \fbox{\strut ウ} であると考えられた。
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\cline{2-4}
+\multicolumn{1}{c|}{} & ア & イ & ウ \\ \hline
+a & 会合コロイド（ミセルコロイド） & 正 & 疎水コロイド \\ \hline
+b & 会合コロイド（ミセルコロイド） & 正 & 親水コロイド \\ \hline
+c & 会合コロイド（ミセルコロイド） & 負 & 疎水コロイド \\ \hline
+d & 会合コロイド（ミセルコロイド） & 負 & 親水コロイド \\ \hline
+e & 分子コロイド & 正 & 疎水コロイド \\ \hline
+f & 分子コロイド & 正 & 親水コロイド \\ \hline
+g & 分子コロイド & 負 & 疎水コロイド \\ \hline
+h & 分子コロイド & 負 & 親水コロイド \\ \hline
+\end{tabular}
+\end{center}

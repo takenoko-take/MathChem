@@ -1,0 +1,290 @@
+問1と問2に答えなさい。
+
+\medskip
+\noindent 問1\quad 核酸に関する記述を読み，（1）と（2）に答えなさい。
+
+生物の細胞に存在する高分子である核酸は，主に遺伝情報を保持するDNAと，その情報をもとにタンパク質の合成にかかわるRNAとに大別される。
+
+DNAとRNAの構成単位は \fbox{\strut ア} である。\fbox{\strut ア} は，糖と塩基からなるヌクレオシドに，リン酸がエステル結合した構造をもつ。DNAを構成する糖は \fbox{\strut イ}，塩基はアデニン（A），グアニン（G），シトシン（C），チミン（T）の4種類である。
+
+2本鎖DNAでは，2本の主鎖が逆平行に並び，向かい合う塩基同士が水素結合を介して塩基対を形成し，安定な \fbox{\strut ウ} 構造を維持している。この塩基対の組合せは，AとT，GとCのように決まっており，このような塩基間の関係を塩基の \fbox{\strut エ} という。図1に示すように，AとTは2本の水素結合で，GとCは3本の水素結合でそれぞれ結合している。また，図2はDNAの2本鎖構造の部分配列を表しており，7組の塩基対が連続して形成されている様子を模式的に示している。
+
+\begin{center}
+\begin{minipage}[b]{0.55\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.66, every node/.style={font=\scriptsize}]
+% Left DNA backbone bar
+\draw[line width=0.6pt] (-5.25,-4.95) rectangle (-4.60,4.0);
+\node[align=center, font=\footnotesize] at (-4.925,-0.475) {D\\N\\A\\の\\主\\鎖};
+% Right DNA backbone bar
+\draw[line width=0.6pt] (3.10,-4.95) rectangle (3.75,4.0);
+\node[align=center, font=\footnotesize] at (3.425,-0.475) {D\\N\\A\\の\\主\\鎖};
+
+% --- A - T pair ---
+\draw[line width=0.55pt] (-4.60,2.100) -- (-3.674,2.400);
+\draw[line width=0.55pt] (1.840,1.626) -- (3.10,1.270);
+\draw[line width=0.55pt] (-1.530,2.250) -- (-1.890,2.874);
+\draw[line width=0.55pt] (-1.890,2.874) -- (-2.610,2.874);
+\draw[line width=0.55pt] (-2.610,2.874) -- (-2.970,2.250);
+\draw[line width=0.55pt] (-2.970,2.250) -- (-2.610,1.626);
+\draw[line width=0.55pt] (-2.610,1.626) -- (-1.890,1.626);
+\draw[line width=0.55pt] (-1.890,1.626) -- (-1.530,2.250);
+\draw[line width=0.55pt] (-2.970,2.250) -- (-3.674,2.400);
+\draw[line width=0.55pt] (-3.674,2.400) -- (-3.750,3.116);
+\draw[line width=0.55pt] (-3.750,3.116) -- (-3.092,3.409);
+\draw[line width=0.55pt] (-3.092,3.409) -- (-2.610,2.874);
+\draw[line width=0.55pt] (-2.565,2.732) -- (-2.825,2.282);
+\draw[line width=0.55pt] (-3.613,3.056) -- (-3.138,3.267);
+\draw[line width=0.55pt] (-1.935,2.732) -- (-1.675,2.282);
+\draw[line width=0.55pt] (-1.990,1.736) -- (-2.510,1.736);
+\draw[line width=0.55pt] (2.200,2.250) -- (1.840,2.874);
+\draw[line width=0.55pt] (1.840,2.874) -- (1.120,2.874);
+\draw[line width=0.55pt] (1.120,2.874) -- (0.760,2.250);
+\draw[line width=0.55pt] (0.760,2.250) -- (1.120,1.626);
+\draw[line width=0.55pt] (1.120,1.626) -- (1.840,1.626);
+\draw[line width=0.55pt] (1.840,1.626) -- (2.200,2.250);
+\draw[line width=0.55pt] (2.055,2.282) -- (1.795,2.732);
+\draw[line width=0.55pt] (-1.890,2.874) -- (-1.890,3.494) -- (-2.310,3.914);
+\draw[line width=0.55pt] (-1.890,3.494) -- (-1.240,3.494);
+\draw[line width=0.55pt] (1.065,2.874) -- (1.065,3.494);
+\draw[line width=0.55pt] (1.175,2.874) -- (1.175,3.494);
+\draw[line width=0.55pt] (0.760,2.250) -- (0.080,2.250);
+\draw[line width=0.55pt] (1.175,1.626) -- (1.175,1.006);
+\draw[line width=0.55pt] (1.065,1.626) -- (1.065,1.006);
+\draw[line width=0.55pt] (1.840,2.874) -- (2.260,3.454);
+\draw[dashed, line width=1.1pt] (-1.000,3.494) -- (0.880,3.494);
+\draw[dashed, line width=1.1pt] (-1.290,2.250) -- (-0.160,2.250);
+\draw[->, line width=0.55pt] (0.220,4.634) -- (-0.060,3.614);
+\node[font=\footnotesize, anchor=south] at (0.260,4.664) {水素結合};
+\node[fill=white, inner sep=1.1pt] at (-1.530,2.250) {N};
+\node[fill=white, inner sep=1.1pt] at (-2.610,1.626) {N};
+\node[fill=white, inner sep=1.1pt] at (-3.674,2.400) {N};
+\node[fill=white, inner sep=1.1pt] at (-3.092,3.409) {N};
+\node[fill=white, inner sep=1.1pt] at (-1.890,3.494) {N};
+\node[fill=white, inner sep=1.1pt] at (-2.310,3.914) {H};
+\node[fill=white, inner sep=1.1pt] at (-1.240,3.494) {H};
+\node[fill=white, inner sep=1.1pt] at (0.760,2.250) {N};
+\node[fill=white, inner sep=1.1pt] at (1.840,1.626) {N};
+\node[fill=white, inner sep=1.1pt] at (1.120,3.494) {O};
+\node[fill=white, inner sep=1.1pt] at (0.080,2.250) {H};
+\node[fill=white, inner sep=1.1pt] at (1.120,1.006) {O};
+\node[fill=white, inner sep=1.1pt] at (2.260,3.454) {\ce{CH3}};
+\node[font=\footnotesize] at (-2.700,0.600) {アデニン(A)};
+\node[font=\footnotesize] at (1.530,0.430) {チミン(T)};
+
+% --- G - C pair ---
+\draw[line width=0.55pt] (-4.60,-2.300) -- (-3.674,-2.000);
+\draw[line width=0.55pt] (1.840,-2.774) -- (3.10,-3.130);
+\draw[line width=0.55pt] (-1.530,-2.150) -- (-1.890,-1.526);
+\draw[line width=0.55pt] (-1.890,-1.526) -- (-2.610,-1.526);
+\draw[line width=0.55pt] (-2.610,-1.526) -- (-2.970,-2.150);
+\draw[line width=0.55pt] (-2.970,-2.150) -- (-2.610,-2.774);
+\draw[line width=0.55pt] (-2.610,-2.774) -- (-1.890,-2.774);
+\draw[line width=0.55pt] (-1.890,-2.774) -- (-1.530,-2.150);
+\draw[line width=0.55pt] (-2.970,-2.150) -- (-3.674,-2.000);
+\draw[line width=0.55pt] (-3.674,-2.000) -- (-3.750,-1.284);
+\draw[line width=0.55pt] (-3.750,-1.284) -- (-3.092,-0.991);
+\draw[line width=0.55pt] (-3.092,-0.991) -- (-2.610,-1.526);
+\draw[line width=0.55pt] (-2.565,-1.668) -- (-2.825,-2.118);
+\draw[line width=0.55pt] (-3.613,-1.344) -- (-3.138,-1.133);
+\draw[line width=0.55pt] (-1.990,-2.664) -- (-2.510,-2.664);
+\draw[line width=0.55pt] (2.200,-2.150) -- (1.840,-1.526);
+\draw[line width=0.55pt] (1.840,-1.526) -- (1.120,-1.526);
+\draw[line width=0.55pt] (1.120,-1.526) -- (0.760,-2.150);
+\draw[line width=0.55pt] (0.760,-2.150) -- (1.120,-2.774);
+\draw[line width=0.55pt] (1.120,-2.774) -- (1.840,-2.774);
+\draw[line width=0.55pt] (1.840,-2.774) -- (2.200,-2.150);
+\draw[line width=0.55pt] (2.055,-2.118) -- (1.795,-1.668);
+\draw[line width=0.55pt] (1.165,-1.668) -- (0.905,-2.118);
+\draw[line width=0.55pt] (-1.945,-1.526) -- (-1.945,-0.906);
+\draw[line width=0.55pt] (-1.835,-1.526) -- (-1.835,-0.906);
+\draw[line width=0.55pt] (-1.530,-2.150) -- (-0.850,-2.150);
+\draw[line width=0.55pt] (-1.890,-2.774) -- (-1.890,-3.394) -- (-2.240,-3.844);
+\draw[line width=0.55pt] (-1.890,-3.394) -- (-1.240,-3.394);
+\draw[line width=0.55pt] (1.120,-1.526) -- (1.120,-0.906) -- (1.540,-0.486);
+\draw[line width=0.55pt] (1.120,-0.906) -- (0.470,-0.906);
+\draw[line width=0.55pt] (1.175,-2.774) -- (1.175,-3.394);
+\draw[line width=0.55pt] (1.065,-2.774) -- (1.065,-3.394);
+\draw[dashed, line width=1.1pt] (-1.650,-0.906) -- (0.230,-0.906);
+\draw[dashed, line width=1.1pt] (-0.610,-2.150) -- (0.520,-2.150);
+\draw[dashed, line width=1.1pt] (-1.000,-3.394) -- (0.880,-3.394);
+\node[fill=white, inner sep=1.1pt] at (-1.530,-2.150) {N};
+\node[fill=white, inner sep=1.1pt] at (-2.610,-2.774) {N};
+\node[fill=white, inner sep=1.1pt] at (-3.674,-2.000) {N};
+\node[fill=white, inner sep=1.1pt] at (-3.092,-0.991) {N};
+\node[fill=white, inner sep=1.1pt] at (-1.890,-0.906) {O};
+\node[fill=white, inner sep=1.1pt] at (-0.850,-2.150) {H};
+\node[fill=white, inner sep=1.1pt] at (-1.890,-3.394) {N};
+\node[fill=white, inner sep=1.1pt] at (-2.240,-3.844) {H};
+\node[fill=white, inner sep=1.1pt] at (-1.240,-3.394) {H};
+\node[fill=white, inner sep=1.1pt] at (0.760,-2.150) {N};
+\node[fill=white, inner sep=1.1pt] at (1.840,-2.774) {N};
+\node[fill=white, inner sep=1.1pt] at (1.120,-0.906) {N};
+\node[fill=white, inner sep=1.1pt] at (1.540,-0.486) {H};
+\node[fill=white, inner sep=1.1pt] at (0.470,-0.906) {H};
+\node[fill=white, inner sep=1.1pt] at (1.120,-3.394) {O};
+\node[font=\footnotesize] at (-2.700,-4.550) {グアニン(G)};
+\node[font=\footnotesize] at (1.530,-4.550) {シトシン(C)};
+\end{tikzpicture}
+
+\medskip
+図1
+\end{minipage}\hfill
+\begin{minipage}[b]{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.72, every node/.style={font=\footnotesize}]
+% Left DNA backbone bar
+\draw[line width=0.6pt] (-2.9,-3.45) rectangle (-2.3,3.45);
+\node[align=center, font=\footnotesize] at (-2.6,0) {D\\N\\A\\の\\主\\鎖};
+% Right DNA backbone bar
+\draw[line width=0.6pt] (2.3,-3.45) rectangle (2.9,3.45);
+\node[align=center, font=\footnotesize] at (2.6,0) {D\\N\\A\\の\\主\\鎖};
+
+% Helper rows from y=2.7 down to y=-2.7 step 0.9
+% Row 1: A - T (convex right / concave left)
+\draw[line width=0.55pt] (-2.3,2.7) -- (-1.8,2.7);
+\draw[line width=0.55pt] (-1.8,2.38) -- (-0.42,2.38) arc (-90:90:0.32) -- (-1.8,3.02) -- cycle;
+\node at (-1.1,2.7) {A};
+\draw[line width=0.55pt] (2.3,2.7) -- (1.8,2.7);
+\draw[line width=0.55pt] (1.8,2.38) -- (0.08,2.38) arc (-90:90:0.32) -- (1.8,3.02) -- cycle;
+\node at (1.1,2.7) {T};
+
+% Row 2: G - C (triangle tip right / V-notch left)
+\draw[line width=0.55pt] (-2.3,1.8) -- (-1.8,1.8);
+\draw[line width=0.55pt] (-1.8,1.48) -- (-0.42,1.48) -- (-0.08,1.8) -- (-0.42,2.12) -- (-1.8,2.12) -- cycle;
+\node at (-1.1,1.8) {G};
+\draw[line width=0.55pt] (2.3,1.8) -- (1.8,1.8);
+\draw[line width=0.55pt] (1.8,1.48) -- (0.06,1.48) -- (0.40,1.8) -- (0.06,2.12) -- (1.8,2.12) -- cycle;
+\node at (1.1,1.8) {C};
+
+% Row 3: C - G (V-notch right / triangle tip left)
+\draw[line width=0.55pt] (-2.3,0.9) -- (-1.8,0.9);
+\draw[line width=0.55pt] (-1.8,0.58) -- (-0.06,0.58) -- (-0.40,0.9) -- (-0.06,1.22) -- (-1.8,1.22) -- cycle;
+\node at (-1.1,0.9) {C};
+\draw[line width=0.55pt] (2.3,0.9) -- (1.8,0.9);
+\draw[line width=0.55pt] (1.8,0.58) -- (0.42,0.58) -- (0.08,0.9) -- (0.42,1.22) -- (1.8,1.22) -- cycle;
+\node at (1.1,0.9) {G};
+
+% Row 4: T - A (concave right / convex left)
+\draw[line width=0.55pt] (-2.3,0.0) -- (-1.8,0.0);
+\draw[line width=0.55pt] (-1.8,-0.32) -- (-0.08,-0.32) arc (270:90:0.32) -- (-1.8,0.32) -- cycle;
+\node at (-1.1,0.0) {T};
+\draw[line width=0.55pt] (2.3,0.0) -- (1.8,0.0);
+\draw[line width=0.55pt] (1.8,-0.32) -- (0.42,-0.32) arc (270:90:0.32) -- (1.8,0.32) -- cycle;
+\node at (1.1,0.0) {A};
+
+% Row 5: G - C
+\draw[line width=0.55pt] (-2.3,-0.9) -- (-1.8,-0.9);
+\draw[line width=0.55pt] (-1.8,-1.22) -- (-0.42,-1.22) -- (-0.08,-0.9) -- (-0.42,-0.58) -- (-1.8,-0.58) -- cycle;
+\node at (-1.1,-0.9) {G};
+\draw[line width=0.55pt] (2.3,-0.9) -- (1.8,-0.9);
+\draw[line width=0.55pt] (1.8,-1.22) -- (0.06,-1.22) -- (0.40,-0.9) -- (0.06,-0.58) -- (1.8,-0.58) -- cycle;
+\node at (1.1,-0.9) {C};
+
+% Row 6: C - G
+\draw[line width=0.55pt] (-2.3,-1.8) -- (-1.8,-1.8);
+\draw[line width=0.55pt] (-1.8,-2.12) -- (-0.06,-2.12) -- (-0.40,-1.8) -- (-0.06,-1.48) -- (-1.8,-1.48) -- cycle;
+\node at (-1.1,-1.8) {C};
+\draw[line width=0.55pt] (2.3,-1.8) -- (1.8,-1.8);
+\draw[line width=0.55pt] (1.8,-2.12) -- (0.42,-2.12) -- (0.08,-1.8) -- (0.42,-1.48) -- (1.8,-1.48) -- cycle;
+\node at (1.1,-1.8) {G};
+
+% Row 7: A - T
+\draw[line width=0.55pt] (-2.3,-2.7) -- (-1.8,-2.7);
+\draw[line width=0.55pt] (-1.8,-3.02) -- (-0.42,-3.02) arc (-90:90:0.32) -- (-1.8,-2.38) -- cycle;
+\node at (-1.1,-2.7) {A};
+\draw[line width=0.55pt] (2.3,-2.7) -- (1.8,-2.7);
+\draw[line width=0.55pt] (1.8,-3.02) -- (0.08,-3.02) arc (-90:90:0.32) -- (1.8,-2.38) -- cycle;
+\node at (1.1,-2.7) {T};
+\end{tikzpicture}
+
+\medskip
+図2
+\end{minipage}
+\end{center}
+
+\begin{enumerate}[label=（\arabic*）, leftmargin=2.4em, itemsep=0.6em]
+\item 空欄 \fbox{\strut ア}〜\fbox{\strut エ} にあてはまる語の組合せa〜hのうち，正しいものを選びなさい。
+
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{c|c|c|c|c|}
+\cline{2-5}
+ & ア & イ & ウ & エ \\
+\hline
+\multicolumn{1}{|c|}{a} & ポリペプチド & リボース & \(\beta\)-シート & 相補性 \\
+\hline
+\multicolumn{1}{|c|}{b} & ポリペプチド & デオキシリボース & 二重らせん & 相補性 \\
+\hline
+\multicolumn{1}{|c|}{c} & ポリペプチド & リボース & \(\alpha\)-ヘリックス & 配列性 \\
+\hline
+\multicolumn{1}{|c|}{d} & ポリペプチド & リボース & 二重らせん & 配列性 \\
+\hline
+\multicolumn{1}{|c|}{e} & ヌクレオチド & デオキシリボース & \(\alpha\)-ヘリックス & 配列性 \\
+\hline
+\multicolumn{1}{|c|}{f} & ヌクレオチド & デオキシリボース & 二重らせん & 相補性 \\
+\hline
+\multicolumn{1}{|c|}{g} & ポリペプチド & リボース & \(\beta\)-シート & 配列性 \\
+\hline
+\multicolumn{1}{|c|}{h} & ポリペプチド & リボース & 二重らせん & 相補性 \\
+\hline
+\end{tabular}
+\end{center}
+
+\item 図2のDNAの2本鎖構造の部分配列に含まれる水素結合の総数として，最も適切な数値をa〜fから1つ選びなさい。ただし，水素結合は図1に示した塩基対の組合せ以外は考えなくてよい。
+
+\medskip
+\noindent\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad 7 & b\quad 14 & c\quad 17 \\[4pt]
+d\quad 18 & e\quad 21 & f\quad 36 \\
+\end{tabular}
+\end{enumerate}
+
+\medskip
+\noindent 問2\quad 合成高分子化合物に関する（1）と（2）に答えなさい。
+
+\begin{enumerate}[label=（\arabic*）, leftmargin=2.4em, itemsep=0.6em]
+\item フェノール樹脂に関する記述a〜eのうち，\textbf{誤っているもの}を1つ選びなさい。
+
+\medskip
+\noindent\begin{tabular}{@{}l@{\quad}p{0.88\linewidth}@{}}
+a & フェノール樹脂は熱硬化性樹脂に分類され，一度固まると再び加熱してもやわらかくならない。 \\[3pt]
+b & ノボラックは，酸触媒を用いてフェノールとホルムアルデヒドを反応させることで得られるやわらかい固体である。 \\[3pt]
+c & レゾールは，塩基触媒を用いてフェノールとホルムアルデヒドを反応させることで得られる粘性の大きい液体である。 \\[3pt]
+d & ノボラックは，単独で加熱すると分子間に架橋構造が生じ，三次元網目状の立体構造が発達し，フェノール樹脂となる。 \\[3pt]
+e & フェノール樹脂は燃えにくく，電気絶縁性に優れるため，鍋などの加熱器具の部品やプリント配線基板，自動車用部品などに利用されている。 \\
+\end{tabular}
+
+\item 乳酸を加熱すると2分子が脱水縮合して環状のラクチドが生成し，これを開環重合することでポリ乳酸が得られる。このポリ乳酸は生分解性樹脂であり，微生物などによって最終的に水と二酸化炭素に分解される。
+
+乳酸 \(45\;\mathrm{g}\) を完全にポリ乳酸に変換し，その後このポリ乳酸が自然界で完全に二酸化炭素と水に分解されるとき，生じる二酸化炭素は何 \(\mathrm{g}\) か。最も適切な数値をa〜fから選びなさい。ただし，原子量は \(\mathrm{H}=1.0\)，\(\mathrm{C}=12\)，\(\mathrm{O}=16\) とする。
+
+\begin{center}
+{\setchemfig{atom sep=20pt, bond offset=1.2pt}
+\begin{tabular}{@{}c@{\hspace{0.55em}}c@{\hspace{0.55em}}c@{\hspace{0.55em}}c@{\hspace{0.55em}}c@{}}
+\chemfig{HO-CH(-[2]CH_3)-C(=[2]O)-OH}
+&
+\tikz[baseline=-0.6ex]\draw[->, line width=0.55pt] (0,0) -- node[above, font=\scriptsize] {脱水縮合} (1.15,0);
+&
+\chemfig{*6(C(-[3]H)(-[5]H_3C)-C(=[6]O)-O-C(-[1]CH_3)(-[0]H)-C(=[2]O)-O-)}
+&
+\tikz[baseline=-0.6ex]\draw[->, line width=0.55pt] (0,0) -- node[above, font=\scriptsize] {開環重合} (1.15,0);
+&
+\begin{tikzpicture}[baseline=-0.5ex]
+  \node[inner sep=0pt] (pol) {\chemfig{-[:0,0.75]O-CH(-[2]CH_3)-C(=[2]O)-[:0,0.75]}};
+  \draw[line width=0.6pt] ([xshift=6pt,yshift=4pt]pol.north west) -- ([xshift=2pt,yshift=4pt]pol.north west) -- ([xshift=2pt,yshift=-4pt]pol.south west) -- ([xshift=6pt,yshift=-4pt]pol.south west);
+  \draw[line width=0.6pt] ([xshift=-6pt,yshift=4pt]pol.north east) -- ([xshift=-2pt,yshift=4pt]pol.north east) -- ([xshift=-2pt,yshift=-4pt]pol.south east) -- ([xshift=-6pt,yshift=-4pt]pol.south east);
+  \node[font=\footnotesize, anchor=north west, inner sep=1pt] at ([xshift=-1pt,yshift=2pt]pol.south east) {$n$};
+\end{tikzpicture}
+\\[2.1em]
+乳酸 & & ラクチド & & ポリ乳酸
+\end{tabular}
+}
+\end{center}
+
+\medskip
+\noindent\begin{tabular}{@{}p{0.31\linewidth}p{0.31\linewidth}p{0.31\linewidth}@{}}
+a\quad 22 & b\quad 44 & c\quad 54 \\[4pt]
+d\quad 66 & e\quad 90 & f\quad 132 \\
+\end{tabular}
+\end{enumerate}

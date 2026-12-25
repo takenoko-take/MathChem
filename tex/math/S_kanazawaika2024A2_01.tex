@@ -1,0 +1,39 @@
+\begin{minipage}[t]{0.69\textwidth}
+図のような，\(6\) つの異なる点 \(\mathrm{O}\)，\(\mathrm{A}\)，\(\mathrm{B}\)，\(\mathrm{C}\)，\(\mathrm{D}\)，\(\mathrm{E}\) と \(9\) 本の線分がある。線分上を移動する点 \(\mathrm{P}\) は，点 \(\mathrm{O}\) を出発して，\(1\) 秒ごとに線分上の隣の点のどれかに \(\dfrac{1}{3}\) の確率で移動する。\(\mathrm{O}\) を出発後の \(\mathrm{P}\) の位置について，以下の問いに答えよ。
+\end{minipage}\hfill
+\begin{minipage}[t]{0.27\textwidth}
+\vspace{0pt}\centering
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (2.2,0);
+  \coordinate (D) at (2.2,2.2);
+  \coordinate (E) at (0,2.2);
+  \coordinate (O) at (1.1,0.72);
+  \coordinate (A) at (1.1,1.48);
+
+  \draw[line width=0.6pt] (B) -- (C) -- (D) -- (E) -- cycle;
+  \draw[line width=0.6pt] (B) -- (O) -- (C);
+  \draw[line width=0.6pt] (E) -- (A) -- (D);
+  \draw[line width=0.6pt] (O) -- (A);
+
+  \foreach \p in {O,A,B,C,D,E} {
+    \fill (\p) circle (2pt);
+  }
+
+  \node[below left] at (B) {\(\mathrm{B}\)};
+  \node[below right] at (C) {\(\mathrm{C}\)};
+  \node[above right] at (D) {\(\mathrm{D}\)};
+  \node[above left] at (E) {\(\mathrm{E}\)};
+  \node[below=1pt] at (O) {\(\mathrm{O}\)};
+  \node[above=1pt] at (A) {\(\mathrm{A}\)};
+\end{tikzpicture}
+\end{minipage}
+
+\medskip
+\begin{enumerate}[label={(\arabic*)},leftmargin=2.4em,itemsep=10pt,topsep=4pt,parsep=2pt]
+\item \(3\) 秒後に \(\mathrm{D}\) の位置にある確率は \(\dfrac{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[1.8em][c]{\text{ア}}}}}{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[1.8em][c]{\text{イ}}}}}\) である。
+\item \(3\) 秒後に \(\mathrm{B}\) の位置にある確率は \(\dfrac{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[1.8em][c]{\text{ウ}}}}}{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[1.8em][c]{\text{エ}}}}}\) である。
+\item \(4\) 秒後に \(\mathrm{E}\) の位置にある確率は \(\dfrac{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[2.2em][c]{\text{オカ}}}}}{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[2.2em][c]{\text{キク}}}}}\) である。
+\item 途中で同じ線分上を再び移動しないで，\(4\) 秒後に \(\mathrm{C}\) の位置にある確率は \(\dfrac{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[1.8em][c]{\text{ケ}}}}}{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[2.2em][c]{\text{コサ}}}}}\) である。
+\item \(5\) 秒後に \(\mathrm{O}\) の位置にある確率は \(\dfrac{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[2.2em][c]{\text{シス}}}}}{{\setlength{\fboxrule}{1.0pt}\setlength{\fboxsep}{2pt}\fbox{\strut\makebox[2.2em][c]{\text{セソ}}}}}\) である。
+\end{enumerate}

@@ -1,0 +1,100 @@
+\noindent 次の文章を読み，下の問いに答えよ。（$25\,\%$）
+
+\medskip
+イオン化傾向が大きい金属は，そのイオンを含む水溶液の電気分解では単体を得ることができないため，$\underset{\text{(a)}}{\underline{\text{その金属の}}}$\allowbreak \underline{酸化物などを}\allowbreak \underline{高温で融解して}\allowbreak \underline{液体にし，}\allowbreak \underline{水を含まない}\allowbreak \underline{状態で電気分解して}\allowbreak \underline{単体を得ている}。工業的なアルミニウムの精錬では，原料となる鉱石から得た純度の高い$\underset{\text{(b)}}{\underline{\text{酸化ア}}}$\allowbreak \underline{ルミニウム}を，加熱・融解した氷晶石に加えて溶かし，これを図のように$\underset{\text{(c)}}{\underline{\text{炭素電極を}}}$\allowbreak \underline{用いて電気分解}すると，溶融状態のアルミニウムの単体が得られる。
+
+$\underset{\text{(d)}}{\underline{\text{単体の}}}$\allowbreak \underline{アルミ}\allowbreak \underline{ニウムは}\allowbreak \underline{酸の水}\allowbreak \underline{溶液にも}\allowbreak \underline{強塩基の}\allowbreak \underline{水溶液}\allowbreak \underline{にも}\allowbreak \underline{溶ける}。また，$\underset{\text{(e)}}{\underline{\text{単体の}}}$\allowbreak \underline{アルミ}\allowbreak \underline{ニウムを}\allowbreak \underline{濃硝酸と}\allowbreak \underline{反応}\allowbreak \underline{させると}\allowbreak \underline{不動態}\allowbreak \underline{になる}。一方，$\underset{\text{(f)}}{\underline{\text{アルミ}}}$\allowbreak \underline{ニウムと}\allowbreak \underline{酸化鉄}\allowbreak \underline{($\mathrm{III}$)の}\allowbreak \underline{粉末を}\allowbreak \underline{混ぜて}\allowbreak \underline{点火す}\allowbreak \underline{ると，}\allowbreak \underline{激しく}\allowbreak \underline{反応して}\allowbreak \underline{融解し}\allowbreak \underline{た鉄が}\allowbreak \underline{得られる}。なお，硫酸アルミニウムと硫酸カリウムの混合水溶液を濃縮すると，$\underset{\text{(g)}}{\underline{\text{ミョウバン}}}$とよばれる正八面体の結晶が得られる。
+
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  % Molten aluminum layer (bottom inside cell)
+  \fill[gray!18] (0.4,0.4) rectangle (5.6,1.1);
+  % Molten Al2O3 + cryolite layer
+  \fill[gray!42] (0.4,1.1) rectangle (5.6,3.2);
+  \draw[thin] (0.4,1.1) -- (5.6,1.1);
+  \draw[thin, densely dashed] (0.4,3.2) -- (5.6,3.2);
+
+  % Carbon cathode (U-shaped cell)
+  \fill[black] (0,0) rectangle (6,0.4);
+  \fill[black] (0,0) rectangle (0.4,3.5);
+  \fill[black] (5.6,0) rectangle (6,3.5);
+
+  % Carbon anode (hanging block)
+  \fill[gray!75] (1.9,1.9) rectangle (4.1,4.0);
+  \draw[thick] (1.9,1.9) rectangle (4.1,4.0);
+
+  % Top busbar (+) and 3 rods
+  \draw[line width=2.5pt] (0.2,5.0) -- (5.4,5.0);
+  \node[left, font=\small] at (0.2,5.0) {$(+)$};
+  \draw[line width=2pt] (2.4,5.0) -- (2.4,2.5);
+  \draw[line width=2pt] (3.0,5.0) -- (3.0,2.5);
+  \draw[line width=2pt] (3.6,5.0) -- (3.6,2.5);
+
+  % Bottom busbar (-) and cathode leads
+  \draw[thick] (0,-0.6) rectangle (5.4,-0.5);
+  \node[left, font=\small] at (-0.1,-0.55) {$(-)$};
+  \foreach \x in {0.9,1.5,2.1,2.7,3.3,3.9,4.5,5.1} {
+    \draw[thick] (\x,-0.5) -- (\x,0.12);
+    \fill[white] (\x,0.12) circle (2.2pt);
+    \draw[thin] (\x,0.12) circle (2.2pt);
+  }
+
+  % Labels and leader lines
+  \draw[thin] (0.2,3.5) -- (0.2,3.8) -- (-1.3,3.8);
+  \node[above, font=\small] at (-0.55,3.8) {炭素陰極};
+
+  \draw[thin] (4.1,3.9) -- (6.8,3.9);
+  \node[above, font=\small] at (5.8,3.9) {炭素陽極};
+
+  \draw[thin] (4.8,2.6) -- (5.5,3.5) -- (6.8,3.5);
+  \node[right, align=left, font=\small] at (6.8,3.4) {酸化アルミニウムと\\氷晶石の溶融物};
+
+  \draw[thin] (5.2,0.75) -- (6.5,2.0) -- (10.3,2.0);
+  \node[above, font=\small] at (8.5,2.0) {融解したアルミニウム};
+\end{tikzpicture}
+
+\smallskip
+図　酸化アルミニウムの電気分解
+\end{center}
+
+\medskip
+\noindent 問 1　下線部(a)について，金属の酸化物などの固体を融解し，これを電気分解することによって金属の単体を得る方法を何というか。その名称を記せ。
+
+\medskip
+\noindent 問 2　下線部(b)について，次の(1)および(2)に答えよ。
+\begin{enumerate}
+  \item[(1)] 酸化アルミニウムと水酸化ナトリウム水溶液との反応を化学反応式で記せ。
+  \item[(2)] 酸化アルミニウムと塩酸との反応を化学反応式で記せ。
+\end{enumerate}
+
+\medskip
+\noindent 問 3　下線部(c)について，図の陰極では式①，陽極では式②および式③の反応がそれぞれ起こる。式①〜③を参考に，下の(1)および(2)に答えよ。
+\begin{align*}
+  \text{［陰極］}\quad & \ce{Al^3+ + 3e- -> Al} && \text{①} \\
+  \text{［陽極］}\quad & \ce{C + 2O^2- -> CO2 + 4e-} && \text{②} \\
+  & \ce{C + O^2- -> CO + 2e-} && \text{③}
+\end{align*}
+\begin{enumerate}
+  \item[(1)] 図に示すように，炭素電極を用いて，$1.93\,\mathrm{kA}$ の電流を $10.0$ 時間流し，酸化アルミニウムと氷晶石の溶融物を電気分解した。このとき，陰極で生じるアルミニウムの質量〔$\mathrm{kg}$〕を求めよ。所定の欄に計算過程を示し，有効数字 $2$ 桁で答えよ。
+  \item[(2)] アルミニウムを $630\,\mathrm{g}$ 析出させたとき，炭素陽極の質量は $300\,\mathrm{g}$ 減少した。このとき発生した二酸化炭素と一酸化炭素の物質量〔$\mathrm{mol}$〕をそれぞれ求めよ。所定の欄に計算過程を示し，有効数字 $2$ 桁で答えよ。ただし，陽極で減少した炭素のすべてが電気分解によって二酸化炭素と一酸化炭素になったものとする。
+\end{enumerate}
+
+\medskip
+\noindent 問 4　下線部(d)について，次の(1)および(2)に答えよ。
+\begin{enumerate}
+  \item[(1)] 酸の水溶液にも強塩基の水溶液にも溶ける性質をもつ金属を何というか。その名称を記せ。
+  \item[(2)] 単体のアルミニウムは，酸の水溶液にも強塩基の水溶液にも，ある同じ気体を発生して溶ける。この気体の分子式を記せ。
+\end{enumerate}
+
+\medskip
+\noindent 問 5　下線部(e)について，アルミニウムが濃硝酸と反応し不動態になる理由を簡潔に記せ。
+
+\medskip
+\noindent 問 6　下線部(f)のアルミニウムと酸化鉄($\mathrm{III}$)との反応を化学反応式で記せ。
+
+\medskip
+\noindent 問 7　下線部(g)について，次の(1)および(2)に答えよ。
+\begin{enumerate}
+  \item[(1)] ミョウバン \ce{AlK(SO4)2.12H2O} の水溶液にアンモニア水を少量加えたところ，白色沈殿が生成した。この沈殿を構成する化合物の化学式を記せ。
+  \item[(2)] ミョウバン \ce{AlK(SO4)2.12H2O} の固体 $4.74\,\mathrm{g}$ を純水に完全に溶解させた。この水溶液に十分な量の塩化バリウム水溶液を加えると，硫酸バリウムの白色沈殿が生じた。その後，この沈殿をろ過，洗浄したのち，十分に乾燥させた。得られた硫酸バリウムの質量〔$\mathrm{g}$〕を求めよ。所定の欄に計算過程を示し，有効数字 $2$ 桁で答えよ。ただし，すべての硫酸イオンは硫酸バリウムとして沈殿し，洗浄による硫酸バリウムの水への溶解は無視できるものとする。
+\end{enumerate}
