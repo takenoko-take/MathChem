@@ -525,7 +525,6 @@
     }
     if (filters.subjects.length && filters.subjects.indexOf(q.subject) === -1) return false;
     if (filters.universities.length && filters.universities.indexOf(q.university) === -1) return false;
-    if (filters.faculties.length && filters.faculties.indexOf(q.faculty) === -1) return false;
     if (filters.fields.length && filters.fields.indexOf(q.field) === -1) return false;
     if (filters.difficulties.length && filters.difficulties.indexOf(q.difficulty) === -1) return false;
     if (filters.kinds.length && filters.kinds.indexOf(q.kind) === -1) return false;

@@ -38,7 +38,6 @@
       universities: [],
       yearFrom: '',
       yearTo: '',
-      faculties: [],
       fields: [],
       difficulties: [],
       kinds: [],
@@ -127,7 +126,7 @@
     [
       'appShell', 'appHeader', 'workspace', 'searchPanel', 'openSearchBtn', 'closeSearchBtn', 'drawerOverlay',
       'drawerApplyBtn', 'drawerApplyCount', 'searchScroll', 'keywordInput', 'keywordClearBtn', 'keywordHelp',
-      'subjectFilters', 'courseFilters', 'universityFilters', 'facultyFilters', 'fieldFilters', 'difficultyFilters', 'kindFilters', 'onlyKomonFilter',
+      'subjectFilters', 'courseFilters', 'universityFilters', 'fieldFilters', 'difficultyFilters', 'kindFilters', 'onlyKomonFilter',
       'yearFrom', 'yearTo', 'sortSelect', 'activeCount', 'filterToggleCount', 'resetFiltersBtn',
       'resultsPanel', 'resultsHeading', 'resultsCount', 'resultsScroll', 'resultsList', 'resultsEmpty',
       'resultsAnnouncer', 'emptyTitle', 'emptyText', 'emptyNewBtn', 'emptyNewLabel', 'emptyResetBtn',
@@ -1271,7 +1270,6 @@
     // 存在しなくなった選択肢を選択状態から外す
     var filter = state.filters;
     filter.universities = filter.universities.filter(function (v) { return universities.indexOf(v) !== -1; });
-    filter.faculties = filter.faculties.filter(function (v) { return faculties.indexOf(v) !== -1; });
     filter.fields = filter.fields.filter(function (v) { return allFields.indexOf(v) !== -1; });
     filter.subjects = filter.subjects.filter(function (v) { return Object.prototype.hasOwnProperty.call(C.SUBJECTS, v); });
     filter.kinds = filter.kinds.filter(function (v) { return Object.prototype.hasOwnProperty.call(C.KINDS, v); });
@@ -1292,10 +1290,6 @@
       return {value: value, label: value};
     }));
     buildChipGroup(dom.universityFilters, 'universities', universities.map(function (value) {
-      return { value: value, label: value };
-    }));
-
-    buildChipGroup(dom.facultyFilters, 'faculties', faculties.map(function (value) {
       return { value: value, label: value };
     }));
 
@@ -1344,7 +1338,7 @@
   }
 
   function syncFilterControls() {
-    var containers = [dom.subjectFilters, dom.courseFilters, dom.universityFilters, dom.facultyFilters, dom.fieldFilters, dom.difficultyFilters, dom.kindFilters];
+    var containers = [dom.subjectFilters, dom.courseFilters, dom.universityFilters, dom.fieldFilters, dom.difficultyFilters, dom.kindFilters];
     containers.forEach(function (container) {
       Array.prototype.forEach.call(container.querySelectorAll('input[type="checkbox"]'), function (input) {
         var key = input.dataset.filterKey;
@@ -1368,7 +1362,6 @@
     if (f.subjects.length) count += 1;
     if (f.universities.length) count += 1;
     if (f.yearFrom !== '' || f.yearTo !== '') count += 1;
-    if (f.faculties.length) count += 1;
     if (f.fields.length) count += 1;
     if (f.difficulties.length) count += 1;
     if (f.kinds.length) count += 1;
@@ -1531,10 +1524,6 @@
         : (f.yearFrom !== '' ? f.yearFrom + '年〜' : '〜' + f.yearTo + '年');
       dom.activeFilters.appendChild(activeFilterChip('年度', yearText, function () { removeActiveFilter('year'); }));
     }
-    f.faculties.forEach(function (value) {
-      hasAny = true;
-      dom.activeFilters.appendChild(activeFilterChip('学部・日程', value, function () { removeActiveFilter('faculties', value); }));
-    });
     f.fields.forEach(function (value) {
       hasAny = true;
       dom.activeFilters.appendChild(activeFilterChip('分野', value, function () { removeActiveFilter('fields', value); }));
