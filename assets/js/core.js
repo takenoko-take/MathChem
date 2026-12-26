@@ -478,6 +478,7 @@
       q.university,
       q.faculty,
       q.field,
+      canonicalFields(q).join(' '),
       q.source,
       SUBJECTS[q.subject] ? SUBJECTS[q.subject].label : '',
       KINDS[q.kind] ? KINDS[q.kind].label : '',
@@ -489,11 +490,139 @@
     ].filter(Boolean).join('\n').normalize('NFKC').toLowerCase();
   }
 
+  // 体系的な分野マスタ（現行課程の科目・単元順）
+  var FIELD_TAXONOMY = {
+    math: [
+      { id: 'math-1', label: '数学Ⅰ', course: 'Ⅰ', fields: ['数と式', '集合と命題', '2次関数', '図形と計量', 'データの分析'] },
+      { id: 'math-a', label: '数学A', course: 'A', fields: ['場合の数・確率', '図形の性質', '整数'] },
+      { id: 'math-2', label: '数学Ⅱ', course: 'Ⅱ', fields: ['式と証明', '複素数と方程式', '図形と方程式', '三角関数', '指数・対数関数', '微分・積分（数Ⅱ）'] },
+      { id: 'math-b', label: '数学B', course: 'B', fields: ['数列', '統計的な推測'] },
+      { id: 'math-3', label: '数学Ⅲ', course: 'Ⅲ', fields: ['極限', '微分法（数Ⅲ）', '積分法（数Ⅲ）'] },
+      { id: 'math-c', label: '数学C', course: 'C', fields: ['ベクトル', '複素数平面', '式と曲線'] }
+    ],
+    chemistry: [
+      { id: 'chem-theory', label: '理論化学', fields: ['物質の構成・化学結合', '物質量・溶液', '物質の状態・気体', '化学反応と熱', '反応速度・化学平衡', '酸と塩基', '酸化還元・電気化学'] },
+      { id: 'chem-inorg', label: '無機化学', fields: ['無機化学'] },
+      { id: 'chem-org', label: '有機・高分子化学', fields: ['有機化学', '天然有機化学', '高分子化学'] },
+      { id: 'chem-misc', label: '実験・総合', fields: ['化学実験・分析', '化学基礎・総合'] }
+    ]
+  };
+
+  var MATH_FIELD_RULES = [
+    { name: '数と式', re: /数と式/ },
+    { name: '集合と命題', re: /集合|命題|論証/ },
+    { name: '2次関数', re: /[12一二]次関数/ },
+    { name: '図形と計量', re: /図形と計量|三角比/ },
+    { name: 'データの分析', re: /データの分析/ },
+    { name: '場合の数・確率', re: /確率(?!と統計)|場合の数|組合せ/ },
+    { name: '図形の性質', re: /図形の性質|平面図形|空間図形|平面幾何/ },
+    { name: '整数', re: /整数|数学と人間/ },
+    { name: '式と証明', re: /式と証明/ },
+    { name: '複素数と方程式', re: /複素数と方程式|整式|高次方程式/ },
+    { name: '図形と方程式', re: /図形と方程式/ },
+    { name: '三角関数', re: /三角関数/ },
+    { name: '指数・対数関数', re: /指数|対数/ },
+    { name: '微分・積分（数Ⅱ）', re: /^微分[・･]?積分(?:（数Ⅱ）|\(数Ⅱ\))?$/ },
+    { name: '数列', re: /数列(?!の極限)/ },
+    { name: '統計的な推測', re: /統計的推|統計的推移|数学と社会/ },
+    { name: '極限', re: /極限|^関数$/ },
+    { name: '微分法（数Ⅲ）', re: /^微分法|微分積分法/ },
+    { name: '積分法（数Ⅲ）', re: /^積分法|微分積分法/ },
+    { name: 'ベクトル', re: /ベクトル|空間座標|座標空間/ },
+    { name: '複素数平面', re: /複素数平面/ },
+    { name: '式と曲線', re: /式と曲線|[2二]次曲線/ }
+  ];
+
+  var CHEM_FIELD_RULES = [
+    { name: '物質の構成・化学結合', re: /物質の構成|化学結合/ },
+    { name: '物質量・溶液', re: /物質量|溶液/ },
+    { name: '物質の状態・気体', re: /物質の状態|気体/ },
+    { name: '化学反応と熱', re: /化学反応と熱/ },
+    { name: '反応速度・化学平衡', re: /反応速度|化学平衡/ },
+    { name: '酸と塩基', re: /酸と塩基/ },
+    { name: '酸化還元・電気化学', re: /酸化還元|電気化学/ },
+    { name: '無機化学', re: /無機化学|無機物質/ },
+    { name: '有機化学', re: /(?:^|[・\s、,／/])有機化学|有機化合物/ },
+    { name: '天然有機化学', re: /天然有機/ },
+    { name: '高分子化学', re: /高分子/ },
+    { name: '化学実験・分析', re: /化学実験|分析/ }
+  ];
+
+  var MATH_FIELD_TO_COURSE = Object.create(null);
+  FIELD_TAXONOMY.math.forEach(function (cat) {
+    cat.fields.forEach(function (f) { MATH_FIELD_TO_COURSE[f] = cat.course; });
+  });
+
+  var MATH_FIELD_ORDER = [];
+  FIELD_TAXONOMY.math.forEach(function (cat) {
+    cat.fields.forEach(function (f) { MATH_FIELD_ORDER.push(f); });
+  });
+
+  var fieldExceptions = {
+    N_kyusyu2021A_05: ['整数'],
+    N_kagawa2024A_01: ['式と証明'],
+    N_kagawa2024A_02: ['図形と方程式'],
+    N_kagawa2024A_03: ['数列'],
+    N_kagawa2024A_04: ['積分法（数Ⅲ）']
+  };
+
+  function canonicalFields(q) {
+    if (!q) return [];
+    if (q.catalog && q.subject === 'math' && fieldExceptions[q.catalogId]) {
+      return fieldExceptions[q.catalogId].slice();
+    }
+    var raw = String(q.field || '').normalize('NFKC').trim();
+    if (!raw || raw === '未設定') return [];
+    var matched = Object.create(null);
+    var result = [];
+
+    if (q.subject === 'chemistry') {
+      if (raw === '物質の構成・物質の変化' ||
+          raw === '物質の状態と平衡・化学反応と平衡・無機物質・有機化合物・高分子化合物' ||
+          raw === '化学基礎・総合') {
+        return ['化学基礎・総合'];
+      }
+      CHEM_FIELD_RULES.forEach(function (rule) {
+        if (rule.re.test(raw) && !matched[rule.name]) {
+          matched[rule.name] = true;
+          result.push(rule.name);
+        }
+      });
+      return result.length ? result : [raw];
+    }
+
+    if (q.subject === 'math') {
+      // 複合名「微分・積分（数Ⅱ）」を「・」分割前に保護して判定
+      var hasMath2Calc = /微分[・･]?積分(?!法)/.test(raw);
+      var cleaned = raw.replace(/微分[・･]?積分\s*[（(]数[Ⅱ2][）)]/g, ' ');
+      var tokens = cleaned.split(/[\s・、,／/]+/).filter(Boolean);
+      if (hasMath2Calc) matched['微分・積分（数Ⅱ）'] = true;
+      MATH_FIELD_RULES.forEach(function (rule) {
+        if (matched[rule.name]) return;
+        if (tokens.some(function (tok) { return rule.re.test(tok); })) {
+          matched[rule.name] = true;
+        }
+      });
+      MATH_FIELD_ORDER.forEach(function (name) {
+        if (matched[name]) result.push(name);
+      });
+      return result.length ? result : [raw];
+    }
+
+    return [raw];
+  }
+
+  function formatCanonicalFields(q) {
+    var list = canonicalFields(q);
+    if (list.length) return list.join('・');
+    return q && q.field ? q.field : '未設定';
+  }
+
   // 現行課程の分野に対応。旧課程の整数は数学Aの数学と人間の活動として扱う。
   var courseRules = {
     'Ⅰ': /数と式|集合|命題|論証|[12一二]次関数|図形と計量|データの分析|三角比/,
-    'A': /確率(?!と統計的推)|場合の数|整数|平面図形|空間図形|平面幾何|組合せ|図形の性質|数学と人間/,
-    'Ⅱ': /式と証明|複素数と方程式|図形と方程式|指数|対数|三角関数|^微分積分$|整式|高次方程式/,
+    'A': /確率(?!と統計)|場合の数|整数|平面図形|空間図形|平面幾何|組合せ|図形の性質|数学と人間/,
+    'Ⅱ': /式と証明|複素数と方程式|図形と方程式|指数|対数|三角関数|^微分[・･]?積分(?:（数Ⅱ）|\(数Ⅱ\))?$|整式|高次方程式/,
     'B': /数列(?!の極限)|統計的推|数学と社会/,
     'Ⅲ': /極限|微分法|積分法|微分積分法|^関数$/,
     'C': /ベクトル|複素数平面|[2二]次曲線|式と曲線|空間座標|座標空間|数学的な表現/
@@ -505,6 +634,20 @@
   function mathCourses(q) {
     if (q.subject !== 'math') return [];
     if (q.catalog && courseExceptions[q.catalogId]) return courseExceptions[q.catalogId];
+    var cFields = canonicalFields(q);
+    var seen = Object.create(null);
+    var courses = [];
+    cFields.forEach(function (cf) {
+      var c = MATH_FIELD_TO_COURSE[cf];
+      if (c && !seen[c]) {
+        seen[c] = true;
+        courses.push(c);
+      }
+    });
+    if (courses.length) {
+      var order = ['Ⅰ', 'A', 'Ⅱ', 'B', 'Ⅲ', 'C'];
+      return order.filter(function (k) { return seen[k]; });
+    }
     var fields = String(q.field || '').normalize('NFKC').split(/[\s・、,／/]+/);
     if (!q.catalog) fields = fields.concat(q.tags || []);
     return Object.keys(courseRules).filter(function (k) {
@@ -525,7 +668,10 @@
     }
     if (filters.subjects.length && filters.subjects.indexOf(q.subject) === -1) return false;
     if (filters.universities.length && filters.universities.indexOf(q.university) === -1) return false;
-    if (filters.fields.length && filters.fields.indexOf(q.field) === -1) return false;
+    if (filters.fields.length) {
+      var qFields = canonicalFields(q);
+      if (!filters.fields.some(function (f) { return qFields.indexOf(f) !== -1; })) return false;
+    }
     if (filters.difficulties.length && filters.difficulties.indexOf(q.difficulty) === -1) return false;
     if (filters.kinds.length && filters.kinds.indexOf(q.kind) === -1) return false;
     if (filters.onlyKomon && !q.isKomon && (q.tags || []).indexOf('小問集合') === -1) return false;
@@ -666,6 +812,7 @@
     DIFFICULTIES: DIFFICULTIES,
     LIMITS: LIMITS,
     FIELD_LABELS: FIELD_LABELS,
+    FIELD_TAXONOMY: FIELD_TAXONOMY,
     h: h,
     icon: icon,
     clear: clear,
@@ -683,6 +830,8 @@
     createBackup: createBackup,
     normalizeBackup: normalizeBackup,
     getKeywordTerms: getKeywordTerms,
+    canonicalFields: canonicalFields,
+    formatCanonicalFields: formatCanonicalFields,
     mathCourses: mathCourses,
     matchesFilters: matchesFilters,
     sortQuestions: sortQuestions,

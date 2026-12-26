@@ -1256,21 +1256,37 @@
     var questions = allQuestions();
     var universities = C.uniqueSorted(questions.map(function (q) { return q.university; }));
     var faculties = C.uniqueSorted(questions.map(function (q) { return q.faculty; }));
-    var fieldsBySubject = { math: [], chemistry: [] };
+    var presentBySubject = { math: Object.create(null), chemistry: Object.create(null) };
     questions.forEach(function (q) {
-      if (!fieldsBySubject[q.subject]) fieldsBySubject[q.subject] = [];
-      fieldsBySubject[q.subject].push(q.field);
+      if (!presentBySubject[q.subject]) presentBySubject[q.subject] = Object.create(null);
+      C.canonicalFields(q).forEach(function (cf) {
+        presentBySubject[q.subject][cf] = true;
+      });
     });
-    fieldsBySubject.math = C.uniqueSorted(fieldsBySubject.math);
-    fieldsBySubject.chemistry = C.uniqueSorted(fieldsBySubject.chemistry);
-    var allFields = C.uniqueSorted(questions.map(function (q) { return q.field; }));
+
+    var taxonomySet = { math: Object.create(null), chemistry: Object.create(null) };
+    var allCanonicalFields = [];
+    ['math', 'chemistry'].forEach(function (subjectKey) {
+      var cats = (C.FIELD_TAXONOMY && C.FIELD_TAXONOMY[subjectKey]) || [];
+      var present = presentBySubject[subjectKey] || Object.create(null);
+      cats.forEach(function (cat) {
+        cat.fields.forEach(function (f) {
+          taxonomySet[subjectKey][f] = true;
+          if (present[f] && allCanonicalFields.indexOf(f) === -1) allCanonicalFields.push(f);
+        });
+      });
+      var extras = Object.keys(present).filter(function (f) { return !taxonomySet[subjectKey][f]; });
+      C.uniqueSorted(extras).forEach(function (f) {
+        if (allCanonicalFields.indexOf(f) === -1) allCanonicalFields.push(f);
+      });
+    });
     var years = C.uniqueSorted(questions.map(function (q) { return String(q.year); }))
       .sort(function (a, b) { return Number(a) - Number(b); });
 
     // 存在しなくなった選択肢を選択状態から外す
     var filter = state.filters;
     filter.universities = filter.universities.filter(function (v) { return universities.indexOf(v) !== -1; });
-    filter.fields = filter.fields.filter(function (v) { return allFields.indexOf(v) !== -1; });
+    filter.fields = filter.fields.filter(function (v) { return allCanonicalFields.indexOf(v) !== -1; });
     filter.subjects = filter.subjects.filter(function (v) { return Object.prototype.hasOwnProperty.call(C.SUBJECTS, v); });
     filter.kinds = filter.kinds.filter(function (v) { return Object.prototype.hasOwnProperty.call(C.KINDS, v); });
     filter.difficulties = filter.difficulties.filter(function (v) { return v >= 1 && v <= 5; });
@@ -1293,14 +1309,16 @@
       return { value: value, label: value };
     }));
 
-    // 分野は教科ごとに見出しを付けて並べる
+    // 分野は教科＞科目・大区分＞単元の階層で体系的に並べる
     clear(dom.fieldFilters);
-    if (!allFields.length) {
+    if (!allCanonicalFields.length) {
       dom.fieldFilters.appendChild(h('p', { class: 'field-empty', text: '選択肢はまだありません。' }));
     } else {
       ['math', 'chemistry'].forEach(function (subjectKey) {
-        var fields = fieldsBySubject[subjectKey];
-        if (!fields.length) return;
+        var present = presentBySubject[subjectKey] || Object.create(null);
+        var presentKeys = Object.keys(present);
+        if (!presentKeys.length) return;
+        var cats = (C.FIELD_TAXONOMY && C.FIELD_TAXONOMY[subjectKey]) || [];
         var group = h('div', { class: 'field-subgroup' },
           h('p', { class: 'field-subgroup__label' },
             h('span', {
@@ -1308,13 +1326,31 @@
               text: C.SUBJECTS[subjectKey].mark
             }),
             C.SUBJECTS[subjectKey].label
-          ),
-          h('div', { class: 'chip-group' })
+          )
         );
-        var chipContainer = group.querySelector('.chip-group');
-        buildChipGroup(chipContainer, 'fields', fields.map(function (value) {
-          return { value: value, label: value };
-        }));
+        cats.forEach(function (cat) {
+          var activeFields = cat.fields.filter(function (f) { return !!present[f]; });
+          if (!activeFields.length) return;
+          var chipContainer = h('div', { class: 'chip-group' });
+          buildChipGroup(chipContainer, 'fields', activeFields.map(function (value) {
+            return { value: value, label: value };
+          }));
+          group.appendChild(h('div', { class: 'field-category' },
+            h('p', { class: 'field-category__label', text: cat.label }),
+            chipContainer
+          ));
+        });
+        var customFields = C.uniqueSorted(presentKeys.filter(function (f) { return !taxonomySet[subjectKey][f]; }));
+        if (customFields.length) {
+          var otherContainer = h('div', { class: 'chip-group' });
+          buildChipGroup(otherContainer, 'fields', customFields.map(function (value) {
+            return { value: value, label: value };
+          }));
+          group.appendChild(h('div', { class: 'field-category' },
+            h('p', { class: 'field-category__label', text: 'その他' }),
+            otherContainer
+          ));
+        }
         dom.fieldFilters.appendChild(group);
       });
     }
@@ -1332,7 +1368,7 @@
 
     fillDatalist(dom.universityList, universities);
     fillDatalist(dom.facultyList, faculties);
-    fillDatalist(dom.fieldList, allFields);
+    fillDatalist(dom.fieldList, allCanonicalFields);
 
     dom.sortSelect.value = state.sort;
   }
@@ -1629,7 +1665,7 @@
         q.bookletNumber ? h('span', { class: 'card-meta__item', text: q.bookletNumber }) : null
       ),
       h('span', { class: 'card-foot' },
-        h('span', { class: 'card-field', text: C.mathCourses(q).map(function (c) { return '数学' + c; }).concat([q.field]).join(' · ') }),
+        h('span', { class: 'card-field', text: C.mathCourses(q).map(function (c) { return '数学' + c; }).concat([C.formatCanonicalFields(q)]).join(' · ') }),
         q.tags.length
           ? h('span', { class: 'card-tags' }, highlightedNodes(q.tags.slice(0, 3).join('・') + (q.tags.length > 3 ? ' …' : ''), keyword))
           : null
@@ -1843,7 +1879,7 @@
       h('div', { class: 'meta-item' }, h('dt', { text: '問題番号' }), h('dd', { text: q.number || '—' })),
       q.bookletNumber ? h('div', { class: 'meta-item' }, h('dt', { text: '冊子・試験区分' }), h('dd', { text: q.bookletNumber + (q.bookletQuestionCount ? '（全' + q.bookletQuestionCount + '問）' : '') })) : null,
       q.questionLabel && q.questionLabel !== q.number ? h('div', { class: 'meta-item' }, h('dt', { text: '冊子内表記' }), h('dd', { text: q.questionLabel })) : null,
-      h('div', { class: 'meta-item' }, h('dt', { text: '分野' }), h('dd', { text: q.field })),
+      h('div', { class: 'meta-item' }, h('dt', { text: '分野' }), h('dd', { text: C.formatCanonicalFields(q) })),
       h('div', { class: 'meta-item' }, h('dt', { text: '形式' }), h('dd', { text: q.format || '—' })),
       h('div', { class: 'meta-item' },
         h('dt', { text: q.sourceKey === 'math-uee' ? '難易度（U-mathDB表記）' : '難易度' }),
@@ -2307,7 +2343,7 @@
       h('div', { class: 'meta-item' }, h('dt', { text: '大学' }), h('dd', { text: q.university })),
       h('div', { class: 'meta-item' }, h('dt', { text: '年度' }), h('dd', { text: q.year + '年度' })),
       h('div', { class: 'meta-item' }, h('dt', { text: '学部・日程' }), h('dd', { text: q.faculty })),
-      h('div', { class: 'meta-item' }, h('dt', { text: '分野' }), h('dd', { text: q.field })),
+      h('div', { class: 'meta-item' }, h('dt', { text: '分野' }), h('dd', { text: C.formatCanonicalFields(q) })),
       h('div', { class: 'meta-item' },
         h('dt', { text: '難易度' }),
         h('dd', null, h('span', { class: 'meta-level' },
