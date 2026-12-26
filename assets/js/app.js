@@ -130,7 +130,7 @@
       'yearFrom', 'yearTo', 'sortSelect', 'activeCount', 'filterToggleCount', 'resetFiltersBtn',
       'resultsPanel', 'resultsHeading', 'resultsCount', 'resultsScroll', 'resultsList', 'resultsEmpty',
       'resultsAnnouncer', 'emptyTitle', 'emptyText', 'emptyNewBtn', 'emptyNewLabel', 'emptyResetBtn',
-      'loadMoreWrap', 'loadMoreBtn', 'resultsFootnote', 'catalogNotice', 'catalogNoticeText', 'activeFilters',
+      'loadMoreWrap', 'loadMoreBtn', 'resultsFootnote', 'activeFilters',
       'detailPanel', 'detailScroll', 'detailContent', 'detailBackBtn', 'headerCount', 'helpBtn', 'newQuestionBtn',
       'storageNotice', 'storageNoticeText', 'toastRegion',
       'backupBtn', 'restoreBtn', 'restoreFileInput',
@@ -1703,17 +1703,6 @@
     if (chemUnivCount) countParts.push('化学・大学 ' + chemUnivCount + '問（' + chemBookletCount + '冊子）');
     if (chemCenterCount) countParts.push('化学・センター ' + chemCenterCount + '冊子');
     dom.headerCount.title = countParts.join('／');
-    dom.catalogNotice.hidden = state.catalog.length === 0;
-    if (state.catalog.length) {
-      var catalogParts = [];
-      if (ueeCount) catalogParts.push('U-mathDB ' + ueeCount + '件');
-      if (mathExtraCount) catalogParts.push('数学・追加 ' + mathExtraCount + '件');
-      if (chemUnivCount) catalogParts.push('化学・大学 ' + chemUnivCount + '問（' + chemBookletCount + '冊子）');
-      if (chemCenterCount) catalogParts.push('化学・センター ' + chemCenterCount + '冊子');
-      setText(dom.catalogNoticeText, '読み取り専用の過去問カタログ（' + catalogParts.join('・') + '）は、解答・解説を含みません。個人データとは分けて扱い、OneDriveへの保存やJSONバックアップには含めません。化学の大学過去問は大問ごとに分割して収録し、冊子情報・大問番号・分野・キーワードを大問単位で検索できます。化学の複数ページ問題はページ移動・拡大表示・全ページ印刷に対応し、ページ画像が未登録の場合は出典ページと問題PDFのリンクのみ利用できます。');
-    } else {
-      setText(dom.catalogNoticeText, '');
-    }
     dom.backupBtn.disabled = state.questions.length === 0;
   }
 
