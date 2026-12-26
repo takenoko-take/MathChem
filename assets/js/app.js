@@ -274,10 +274,30 @@
     if (/やや易|やややさ|やさしめ/.test(text)) return 2;
     if (/やや難|ややむずか/.test(text)) return 4;
     if (/標準|普通|ふつう|standard|average/.test(text)) return 3;
-    if (/基礎|基本|易し|やさし|簡単|easy/.test(text)) return 1;
+    if (/基礎|基本|易し|易$|やさし|簡単|easy/.test(text)) return 1;
     if (/難関|発展|難しい|むずか|難$|hard|advanced/.test(text)) return 5;
     if (/難/.test(text)) return 4;
     return 0;
+  }
+
+  var DIFFICULTY_SOURCE_LABELS = {
+    ev: 'Evolton評価',
+    ct: '平均点・講評推定',
+    hs: '偏差値・問題推定'
+  };
+
+  function resolveCatalogDifficulty(rawId, rawDifficulty) {
+    var direct = C.singleLine(rawDifficulty);
+    if (direct) return { raw: direct, source: '' };
+    var table = window.DIFFICULTY_EXTRA;
+    if (table && Object.prototype.hasOwnProperty.call(table, rawId)) {
+      var entry = table[rawId];
+      if (Array.isArray(entry) && entry[0]) {
+        var code = entry[1] || '';
+        return { raw: C.singleLine(entry[0]), source: DIFFICULTY_SOURCE_LABELS[code] || '' };
+      }
+    }
+    return { raw: '', source: '' };
   }
 
   function catalogDifficultyText(q) {
@@ -305,7 +325,9 @@
       var format = C.singleLine(raw.format);
       var content = multilineText(raw.content);
       var field = C.singleLine(raw.field);
-      var difficultyRaw = C.singleLine(raw.difficulty);
+      var diffInfo = resolveCatalogDifficulty(rawId, raw.difficulty);
+      var difficultyRaw = diffInfo.raw;
+      var difficultySource = diffInfo.source;
       var difficulty = mapCatalogDifficulty(difficultyRaw);
       var tags = normalizeCatalogTags(raw.tags);
       var url = safeExternalUrl(raw.url);
@@ -345,6 +367,7 @@
         field: field || '未設定',
         difficulty: difficulty,
         difficultyRaw: difficultyRaw,
+        difficultySource: difficultySource,
         source: 'U-mathDB',
         tags: tags,
         question: searchText,
@@ -383,7 +406,9 @@
       var format = C.singleLine(raw.format);
       var content = multilineText(raw.content);
       var field = C.singleLine(raw.field);
-      var difficultyRaw = C.singleLine(raw.difficulty);
+      var diffInfo = resolveCatalogDifficulty(rawId, raw.difficulty);
+      var difficultyRaw = diffInfo.raw;
+      var difficultySource = diffInfo.source;
       var difficulty = mapCatalogDifficulty(difficultyRaw);
       var tags = normalizeCatalogTags(raw.tags);
       var url = safeExternalUrl(raw.url);
@@ -437,6 +462,7 @@
         field: field || '未設定',
         difficulty: difficulty,
         difficultyRaw: difficultyRaw,
+        difficultySource: difficultySource,
         source: config.label,
         tags: tags,
         question: searchText,
@@ -477,7 +503,9 @@
       var format = C.singleLine(raw.format);
       var content = multilineText(raw.content);
       var field = C.singleLine(raw.field);
-      var difficultyRaw = C.singleLine(raw.difficulty);
+      var diffInfo = resolveCatalogDifficulty(rawId, raw.difficulty);
+      var difficultyRaw = diffInfo.raw;
+      var difficultySource = diffInfo.source;
       var difficulty = mapCatalogDifficulty(difficultyRaw);
       var tags = normalizeCatalogTags(raw.tags);
       var url = safeExternalUrl(raw.url);
@@ -519,6 +547,7 @@
         field: field || '未設定',
         difficulty: difficulty,
         difficultyRaw: difficultyRaw,
+        difficultySource: difficultySource,
         source: sourceLabel,
         tags: tags,
         bodyText: bodyText,
@@ -1858,7 +1887,7 @@
 
     var diffText = catalogDifficultyText(q);
     var difficultyDd = q.difficultyRaw
-      ? h('span', { class: 'meta-level' }, levelDots(q.difficulty), h('span', { text: diffText }))
+      ? h('span', { class: 'meta-level' }, levelDots(q.difficulty), h('span', { text: diffText + (q.difficultySource ? '（' + q.difficultySource + '）' : '') }))
       : h('span', { class: 'meta-level meta-level--empty', text: '未設定' });
     var meta = h('dl', { class: 'detail-meta' },
       h('div', { class: 'meta-item' }, h('dt', { text: '大学' }), h('dd', { text: q.university })),
@@ -1871,7 +1900,7 @@
       h('div', { class: 'meta-item' }, h('dt', { text: '分野' }), h('dd', { text: C.formatCanonicalFields(q) })),
       h('div', { class: 'meta-item' }, h('dt', { text: '形式' }), h('dd', { text: q.format || '—' })),
       h('div', { class: 'meta-item' },
-        h('dt', { text: q.sourceKey === 'math-uee' ? '難易度（U-mathDB表記）' : '難易度' }),
+        h('dt', { text: q.sourceKey === 'math-uee' && !q.difficultySource ? '難易度（U-mathDB表記）' : '難易度' }),
         h('dd', null, difficultyDd)
       ),
       h('div', { class: 'meta-item meta-item--wide' },
