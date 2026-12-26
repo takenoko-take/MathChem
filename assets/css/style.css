@@ -4325,10 +4325,8 @@ mark {
 .tp-notes {
   position: absolute;
   left: 32.1mm;
-  /* 折り返しは testpdf.js 側で <br> によりサンプル冊子と同じ位置に固定。
-     そのため box は最長行（サンプル実測 ink 右端 514.9pt）が収まる幅だけ確保する。
-     box 右端 516pt = 右 27.93mm。先頭行のテキスト容量 = 516-91 = 425pt。 */
-  right: 27.93mm;
+  /* 折り返しは testpdf.js 側の <br> で制御。n4（45文字）が palt 無効環境でも1行に収まるよう右余白を確保する。 */
+  right: 20mm;
   margin: 0;
   padding: 0;
   list-style: none;
